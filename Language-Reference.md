@@ -13,4 +13,9 @@
 ## Tools
 * [Composer - Dependency Manager for PHP](https://getcomposer.org/)
 
-# JavaScript
+# Web
+* [Standards - W3C](https://www.w3.org/standards/)
+* [W3Schools Online Web Tutorials](https://www.w3schools.com/)
+
+## Javascript
+* [10个最佳的JavaScript风格指南.md](http://www.jianshu.com/p/72e318848de8)
