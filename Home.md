@@ -1,4 +1,4 @@
-# Legacy Knowledge-base Portal
+# Legacy Knowledge-base Portals
 ```
 ## eef hosts
 192.168.0.20  op.local.eefocus.com dev.local.eefocus.com
@@ -9,7 +9,7 @@
 * DokuWiki - From 2016 To 2017
   * http://192.168.0.8:8080/doku.php
 
-# Project
+# Projects
 * [[Project Process Specification|Project-Process-Specification]]
 
 # Members
@@ -17,3 +17,7 @@
 * DEV
 * OP
 * QA
+
+# [[Language Reference | Language-Reference]]
+
+# Servers
