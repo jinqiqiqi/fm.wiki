@@ -22,9 +22,10 @@
         * 高保真原型图
             * [线框图和原型图的区别是什么？](https://www.zhihu.com/question/24412529)
             * [什么叫高保真原型图？](https://www.zhihu.com/question/31609683)
+        * 设计图
 * 开发阶段
     * 需求分析
-      * 技术选型
+        * 技术选型
     * 系统设计
         * 模块功能设计
         * 关键流程设计
@@ -66,7 +67,7 @@
         * 软件环境
         * 负载性能
         * 服务可用性
-    * 代码安全扫描
+    * 安全扫描
         * [常见的安全代码扫描工具](https://www.sec-wiki.com/topic/41)
         * [网络入侵检测相关的库和产品](https://www.sec-wiki.com/topic/73)
     * 保持开发/QA/生产环境的一致性
@@ -75,17 +76,18 @@
         * 监控报告
 
 # Tools
-  * Microsoft Visio
-  * XMind
-  * MySQLWorkbench
-  * VirtualBox
-  * Markdown
-    * MacDown
-    * Mou
-  * AxureRP
-  * Selenium
+    * Microsoft Visio
+    * XMind
+    * AxureRP
+    * MySQLWorkbench
+    * Swagger
+    * VirtualBox
+    * Markdown
+        * MacDown
+        * Mou
+    * Selenium
 
 # Github
-  * [如何高效利用GitHub](http://www.yangzhiping.com/tech/github.html)
-  * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
-  * [GitHub中Issue的使用](http://www.jianshu.com/p/5ba1e7f5ad70)
+    * [如何高效利用GitHub](http://www.yangzhiping.com/tech/github.html)
+    * [GitHub中Issue的使用](http://www.jianshu.com/p/5ba1e7f5ad70)
+    * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
