@@ -76,18 +76,18 @@
         * 监控报告
 
 # Tools
-    * Microsoft Visio
-    * XMind
-    * AxureRP
-    * MySQLWorkbench
-    * Swagger
-    * VirtualBox
-    * Markdown
-        * MacDown
-        * Mou
-    * Selenium
+* Microsoft Visio
+* XMind
+* AxureRP
+* MySQLWorkbench
+* Swagger
+* VirtualBox
+* Markdown
+    * MacDown
+    * Mou
+* Selenium
 
 # Github
-    * [如何高效利用GitHub](http://www.yangzhiping.com/tech/github.html)
-    * [GitHub中Issue的使用](http://www.jianshu.com/p/5ba1e7f5ad70)
-    * [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
+* [如何高效利用GitHub](http://www.yangzhiping.com/tech/github.html)
+* [GitHub中Issue的使用](http://www.jianshu.com/p/5ba1e7f5ad70)
+* [GitHub Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
