@@ -84,6 +84,8 @@
     * Mou
   * AxureRP
   * Selenium
-  * Github
-    * Issues
-    * Wiki
+
+# Github
+  * [如何高效利用GitHub](http://www.yangzhiping.com/tech/github.html)
+  * [GitHub Cheatsheet](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md)
+  * [GitHub中Issue的使用](http://www.jianshu.com/p/5ba1e7f5ad70)
