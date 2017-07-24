@@ -9,10 +9,15 @@ TBD
 
 ## 路由器/wifi
 
-TBD
+无线路由器	169.254.1.1	admin/eefocus_admin	eefocus eefocus_5G 无线密码 eefocus=2017<br>
+无线路由器	169.254.1.2	admin/eefocus_admin	eefocus eefocus_5G 无线密码 eefocus=2017<br>
+无线路由器	169.254.1.3	admin/eefocus_admin	eefocus_yd eefocus_yd_5G 无线密码 eefocus=2017<br>
+无线路由器	169.254.1.4	admin/eefocus_admin	eefocus_yd eefocus_yd_5G 无线密码 eefocus=2017<br>
+
 
 ## 电话
 TBD
 
 ## 公司VPN
-TBD
+host:218.4.165.170<br>
+host:182.92.237.186<br>
