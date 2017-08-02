@@ -14,8 +14,10 @@
 
 # 开发
 * 项目列表
-	* [[外部项目]]
-	* [[内部项目]]
+    * [[外部项目]]
+    * [[内部项目]]
+* [[Project Process Specification | Project-Process-Specification]]
+* [[Language Reference | Language-Reference]]
 
 # 运维
 * [[运维准则]]
@@ -37,5 +39,4 @@ TBD
 * [[新人手册]]
 
 
-# [[Language Reference | Language-Reference]]
 
