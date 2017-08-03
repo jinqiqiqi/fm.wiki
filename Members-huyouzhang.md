@@ -1,7 +1,7 @@
 * [d5](https://github.com/eefocus/datasheet5/wiki)
-* Discuz升级
+* [Discuz升级](http://192.168.0.8:8080/doku.php?id=%E7%BD%91%E7%AB%99:%E6%96%B0%E7%A4%BE%E5%8C%BA:start) -- 公司内网
 * sso
 * sendy改动
-* openhw 
-* stepfpga 
+* [openhw](https://github.com/eefocus/openhw/wiki) 
+* [stepfpga](https://github.com/eefocus/stepfpga/wiki) 
 * 
