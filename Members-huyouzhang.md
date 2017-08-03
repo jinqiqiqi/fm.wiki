@@ -5,3 +5,7 @@
 * [openhw](https://github.com/eefocus/openhw/wiki) 
 * [stepfpga](https://github.com/eefocus/stepfpga/wiki) 
 * [new_cms](https://github.com/eefocus/new_cms/wiki)
+* 线上 phpMyadmin (只有readonly账号能查看，无法修改)
+  
+  HOST： 61.155.217.120 select.eefocus.com
+  
