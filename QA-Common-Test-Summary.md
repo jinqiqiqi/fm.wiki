@@ -29,6 +29,6 @@
 这一块暂时没有，后面会去尝试。
 
 ### 6.其他： ###
-页面代码相关：url是否正确，跟需求提出来的一致；title keywords description 是否正确。
+页面代码相关：url是否正确，跟需求提出来的一致；title keywords description seo GA代码 移动端适配是否正确。
 
 
