@@ -9,3 +9,6 @@
   
   HOST： 61.155.217.120 select.eefocus.com
   
+* 本地 代码更新到开发环境测试（自动化）
+  
+  192.168.0.8 update.c      (访问请务必  http://update.c)
