@@ -11,6 +11,7 @@
 
 # 技术部
 * [成员名单](Members)
+* [入职指南](Getting-Started-Guide)
 
 # 开发
 * 项目列表
