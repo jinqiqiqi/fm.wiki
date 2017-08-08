@@ -9,7 +9,7 @@
         * eeboard
         * cirmall
         * moore8
-        * __硬来
+        * __硬来__
         * datasheet5
         * bom2buy
     * 创建文件上传规则.txt
