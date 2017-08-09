@@ -17,8 +17,8 @@
 
 #### 2017/08/08
 * 参与[2017 Mouser线下研讨会](/eefocus/eeboard/wiki/Event-Mouser-Seminar-2017)，试行新的项目流程
-    * 整理完善需求，形成产品需求文档
-    * 切分任务并转化成Issues，尝试通过[GitHub Projects](/eefocus/eeboard/projects/1)的Kanban管理项目进度
+    * __整理完善需求，形成产品需求文档__
+    * __切分任务并转化成Issues，尝试通过[GitHub Projects](/eefocus/eeboard/projects/1)的Kanban管理项目进度__
 * 筛选简历
 
 #### 2017/08/07
