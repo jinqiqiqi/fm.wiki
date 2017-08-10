@@ -11,3 +11,7 @@
            Chrome顺序：onclick -> href -> target；
            IE和Firefox顺序：onclick -> target -> href
          * 解决办法：1.直接`<a target=”_blank”>hahah</a>`； 2.通过onclick阻止浏览器默认事件；
+
+* 修改半导体大赛-长三角地区edm
+    * 主要是更换文字，图片，布局并未做多大改变；
+    * 统一了整体风格、文字；
