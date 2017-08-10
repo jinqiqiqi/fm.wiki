@@ -10,4 +10,4 @@
          * 原因：火狐和IE解决顺序与谷歌不同
            Chrome顺序：onclick -> href -> target；
            IE和Firefox顺序：onclick -> target -> href
-         * 解决办法：1.直接'<a target=”_blank”>...</a>'； 2.通过onclick阻止浏览器默认事件；
+         * 解决办法：1.直接`<a target=”_blank”>hahah</a>`； 2.通过onclick阻止浏览器默认事件；
