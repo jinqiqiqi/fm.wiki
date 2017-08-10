@@ -2,5 +2,6 @@
 * [冯瑞琴](Members-fengruiqin)
 * [刘卓](Members-liuzhuo)
 * [杨涛](Members-yangtao)
+* [陈烨](Members-chenye)
 
 [Leaving Office Members](Leaving-Office-Members)
