@@ -11,6 +11,13 @@
 
 # Log Book
 
+#### 2017/08/11
+* 安排Wiki文档整理工作（没来得及安排，推迟）
+    * 开发
+    * 运维
+* 跟进[2017 Mouser线下研讨会](/eefocus/eeboard/wiki/Event-Mouser-Seminar-2017)
+* 跟**微微**、**红云**、**瑞琴**讨论近期商业项目规划
+
 #### 2017/08/10
 * 规划Wiki结构
     * 创建例会记录页面[[Weekly-Meetings]]
