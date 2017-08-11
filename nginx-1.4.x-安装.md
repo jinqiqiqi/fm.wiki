@@ -123,3 +123,5 @@ server {
     error_log  /var/log/nginx/www.eefocus.com/error.log;
 }
 ```
+### 注意事项
+1. 方便起见, 可以使用 yum 安装，然后根据需要安装扩展。
