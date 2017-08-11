@@ -3,5 +3,6 @@
 * [刘卓](Members-liuzhuo)
 * [杨涛](Members-yangtao)
 * [陈烨](Members-chenye)
+* [张佳慧](Members-zhangjiahui)
 
 [Leaving Office Members](Leaving-Office-Members)
