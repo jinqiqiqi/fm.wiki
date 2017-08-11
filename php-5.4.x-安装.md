@@ -20,8 +20,7 @@ mkdir -p /var/log/php/
 
 ### 注意事项
 1. 安装过程中可能提示某些依赖包缺失，比如:
-
-   ```bash
+ ```bash
 yum install libxml2 libxml2-devel -y
 yum install bzip2 bzip2-devel
 yum install curl curl-devel
