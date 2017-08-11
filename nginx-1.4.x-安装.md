@@ -53,7 +53,7 @@ server {
         rewrite ^/(sso(.*))$    /$1 last;
         # Default app route
         rewrite ^/(.+)$         /app.php    last;
- }
+    }
 
     # Integrated with simplesamlphp
     location ~ ^/sso/(.+\.php.*)$ {
@@ -87,16 +87,15 @@ server {
                include  fastcgi_params;
         }
     }
-location ~ ^/module/forum/(data|config)/.*\.(php|htm|html|shtml) {
-                deny all;
-        }
-
-        location ~ ^/module/forum/(uc_server|uc_client)/data/.*\.(php|htm|html|shtml) {
-                    deny all;
+    location ~ ^/module/forum/(data|config)/.*\.(php|htm|html|shtml) {
+        deny all;
     }
 
-        location ~ ^/asset/.*\.php {
-                        deny all;
+    location ~ ^/module/forum/(uc_server|uc_client)/data/.*\.(php|htm|html|shtml) {
+        deny all;
+    }
+    location ~ ^/asset/.*\.php {
+        deny all;
     }
 
 
@@ -119,10 +118,8 @@ location ~ ^/module/forum/(data|config)/.*\.(php|htm|html|shtml) {
 
     location ~* \.(eot|ttf|woff)$ {
         add_header Access-Control-Allow-Origin *;
-}
-
+    }
     access_log /var/log/nginx/www.eefocus.com/access.log access;
-
-error_log  /var/log/nginx/www.eefocus.com/error.log;
+    error_log  /var/log/nginx/www.eefocus.com/error.log;
 }
 ```
