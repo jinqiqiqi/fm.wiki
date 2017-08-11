@@ -1,4 +1,4 @@
-###安装步骤
+### 安装步骤
 ```bash
  wget http://nginx.org/download/nginx-1.4.2.tar.gz
  tar xzf nginx-1.4.2.tar.gz
@@ -16,7 +16,7 @@
 ```
 
 ### 配置
-####nginx.conf模板
+#### nginx.conf模板
 ```
 server {
     listen 80;
