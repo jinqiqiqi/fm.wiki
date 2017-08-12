@@ -2,6 +2,7 @@
 * 更新上一周项目表中技术人员统计（日报）
 * 写本周项目周报
 * 更新个人wiki
+* 整理[例会内容](https://github.com/eefocus/DevOps/wiki/2017-8)
 
 #### 2017/08/11
 * eefocus老主站后台权限开通
