@@ -51,7 +51,7 @@
         * mouser大赛北京站banner设计
         * mouser大赛北京站PC页面设计图
         * mouser大赛北京站推广banner
-        * * mouser大赛北京站edm设计
+        * mouser大赛北京站edm设计
         * 8-16~18共3天设计mouser线上大赛第一版
         * 后续mouser大赛深圳站和北京站周边产品设计
     * 赵贵
