@@ -1,8 +1,10 @@
 >MarkDown小提示：
 * 无序列表
-    * 可使用* -
+    * 可使用*** ---
 * 有序列表
-    * 1. 2. 3.
+    1. aaa
+    2. bbb
+    3. ccc
 * 强调
     * *强调*
     * _强调_
@@ -12,7 +14,7 @@
     * [链接](http:www.baidu.com "baidu一下")
     * <http://example.com/>
 * image
-    * ![alt text\](/path/to/img.jpg)
+    * ![alt text](/path/to/img.jpg)
     
 # Log Book
 
