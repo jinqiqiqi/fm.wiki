@@ -51,7 +51,7 @@
     * [链接](http:www.baidu.com "baidu一下")
     * <http://example.com/>
 * image
-    * ![alt text](/path/to/img.jpg)
+    * ![图片说明](http://www.eeboard.com/wp-content/themes/eeboard/images/activities/fpga-contest/home-qq.jpg)
 * 分割线
     ***
     ---
