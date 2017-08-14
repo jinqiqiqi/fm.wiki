@@ -1,21 +1,3 @@
->MarkDown小提示：
-* 无序列表
-    * 可使用*** ---
-* 有序列表
-    1. aaa
-    2. bbb
-    3. ccc
-* 强调
-    * *强调*
-    * _强调_
-    * **强调加粗**
-    * __强调__
-* link
-    * [链接](http:www.baidu.com "baidu一下")
-    * <http://example.com/>
-* image
-    * ![alt text](/path/to/img.jpg)
-    
 # Log Book
 
 #### 2017/08/14
@@ -52,3 +34,24 @@
 * FPGA万人大赛添加活动公告及获奖名单
     * 星宇给予数据，完善功能；
 * 了解并使用Wiki
+***
+>MarkDown小提示：
+* 无序列表
+    * 可使用*** ---
+* 有序列表
+    1. aaa
+    2. bbb
+    3. ccc
+* 强调
+    * *em*
+    * _em_
+    * **strong**
+    * __strong__
+* link
+    * [链接](http:www.baidu.com "baidu一下")
+    * <http://example.com/>
+* image
+    * ![alt text](/path/to/img.jpg)
+* 分割线
+    ***
+    ---
