@@ -109,3 +109,5 @@ vi /etc/init.d/httpd
 chkconfig --add /etc/init.d/httpd  
 service httpd start 
 ```  
+### 注意事项
+1. 方便起见, 可以使用 yum 安装，然后根据需要安装扩展。
