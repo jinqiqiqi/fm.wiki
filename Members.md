@@ -5,5 +5,6 @@
 * [陈烨](Members-chenye)
 * [张佳慧](Members-zhangjiahui)
 * [郑文娜](Members-zhengwenna)
+* [范美琴](Members-fanmeiqin)
 
 [Leaving Office Members](Leaving-Office-Members)
