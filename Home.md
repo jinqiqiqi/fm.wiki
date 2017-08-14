@@ -9,12 +9,11 @@
 * DokuWiki - From 2016 To 2017
   * http://192.168.0.8:8080/doku.php
 
-**[Documenting Plan](Documenting-Plan)**
-
 # 技术部
-* [成员名单](Members)
+* [成员列表](Members)
 * [入职指南](Getting-Started-Guide)
 * [例会](Weekly-Meetings)
+* __[Documenting Plan](Documenting-Plan)__
 
 # 开发
 * 项目列表
