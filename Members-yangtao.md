@@ -1,18 +1,18 @@
 >MarkDown小提示：
 * 无序列表
-    * 可使用\* \-
+    * 可使用* -
 * 有序列表
-    * \1. \2. \3.
+    * 1. 2. 3.
 * 强调
-    * \*强调\*
-    * \_强调\_
-    * \*\*强调加粗\*\*
-    * \__强调\__
+    * *强调*
+    * _强调_
+    * **强调加粗**
+    * __强调__
 * link
-    * \[链接\]\(http:www.baidu.com "baidu一下"\)
-    * \<http://example.com/\>
+    * [链接](http:www.baidu.com "baidu一下")
+    * <http://example.com/>
 * image
-    * !\[alt text\]\(/path/to/img.jpg\)
+    * ![alt text\](/path/to/img.jpg)
     
 # Log Book
 
