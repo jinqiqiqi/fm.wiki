@@ -90,3 +90,9 @@ log-file /var/log/pmta/log
 </acct-file>  
 
 spool /var/spool/pmta  
+
+### 启动  
+/etc/init.d/pmta start  
+
+### 卸载    
+rpm -e PowerMTA-3.5r16-201012281926.x86_64
