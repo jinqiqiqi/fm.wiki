@@ -12,7 +12,7 @@
 
 #### 2017/08/14
 * TI Download Minisite项目需求整理和任务安排
-    * [需求](https://github.com/eefocus/deploy/wiki/TI-Download-Minisite#%E5%8F%B3%E4%BE%A7%E5%8C%BA%E5%9D%97)整理
+    * [需求](https://github.com/eefocus/deploy/wiki/TI-Download-Minisite)整理
     * [任务](https://github.com/eefocus/deploy/projects/1)安排 
 * mouser大赛深圳站北京站进度跟踪
     * 深圳站页面未上线，还有bug未修复
