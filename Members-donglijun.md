@@ -17,6 +17,9 @@
 * 部门例会
 * 跟进[2017 Mouser线下研讨会](/eefocus/eeboard/wiki/Event-Mouser-Seminar-2017)
 * 继续主站文章详情页性能优化
+* 和**瑞琴**过一遍[Ti Download Minisite](/eefocus/deploy/wiki/TI-Download-Minisite)项目文档
+    * 确保需求文档阐述清楚无歧义
+    * 细化[Projects](/eefocus/deploy/projects/1)中的任务分配
 
 #### 2017/08/15
 * 完善[[2017/08/12 所有网站无法访问事故 | Accident-Reports#20170812-%E6%89%80%E6%9C%89%E7%BD%91%E7%AB%99%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE%E4%BA%8B%E6%95%85]]
