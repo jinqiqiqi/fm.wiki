@@ -9,18 +9,19 @@
 * 在电脑上添加打印机
 	* 系统偏好 -> 打印机和扫描仪
 	* 点 "+"  -> 添加打印机
+	![安装1](http://ourn452f7.bkt.clouddn.com/printermac1.png)
 	* 根据图中内容输入参数 -> 完成
-	![安装1](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/Sxn7wNGiaqSxhX9/printer2.png)
+	![安装2](http://ourn452f7.bkt.clouddn.com/printermac2.png)
 
 	
 ### Word设置黑白打印
 * 打开打印界面 (文件 -> 打印)
 * 点击份数与页数那个下拉菜单，选择 "图像品质"
-![黑白1](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/1mL8c4gGFnPTNRG/1.png)
+![黑白1](http://ourn452f7.bkt.clouddn.com/heibai1.png)
 * "颜色选择" 选 "Gary Scale"
-![黑白2](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/CZjwlJU176wd4aM/2.png)
+![黑白2](http://ourn452f7.bkt.clouddn.com/heibai2.png)
 * 点开 "预置" 下拉菜单，然后点击 "将当前设置存储为预置"。
-![黑白3](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/zJeD26o6bGubh9c/3.png)
+![黑白3](http://ourn452f7.bkt.clouddn.com/heibai3.png)
 * 保存这个设置，所以下次就默认是黑白打印了。
 * 打印
 
