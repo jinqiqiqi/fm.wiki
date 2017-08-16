@@ -10,7 +10,7 @@
 * 将license.data 上传到目录/usr/local/diamond/3.7_x64/license  
 
 ### license.dat 要新增加项目  
-
+![license配置](http://ourn452f7.bkt.clouddn.com/license.jpg)
 * SERVER localhost.localdomain 1234abcd 1710 –localhost.localdomain为主机名 1710为应用端口号  
 
 * DAEMON lattice daemon_path  
