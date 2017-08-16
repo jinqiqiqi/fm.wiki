@@ -1,3 +1,16 @@
+#### 2017/08/16
+* 2017mouser-contest需求整理和任务安排
+    * [需求](https://github.com/eefocus/deploy/wiki/2017mouser-contest)整理
+    * [任务](https://github.com/eefocus/deploy/projects/2)安排
+* TI Download Minisite项目需求和projects优化
+* 树莓派3大赛活动
+    * 需求会议，讨论具体需求和开发实现 
+* 面试UI设计师
+* 技术部例会
+* 项目管理与安排
+    * 电路城导航栏设计需求项目安排
+    * 爱板网移动端bug安排
+
 #### 2017/08/15
 * 2017mouser大赛
     * 需求会议，讨论具体需求和开发实现
