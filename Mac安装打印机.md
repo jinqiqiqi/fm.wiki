@@ -9,7 +9,7 @@
 * 在电脑上添加打印机
 	* 系统偏好 -> 打印机和扫描仪
 	* 点 "+"  -> 添加打印机
-	![安装1](http://ourn452f7.bkt.clouddn.com/printermac1.png)
+	![安装1](http://ourn452f7.bkt.clouddn.com/printermac.png)
 	* 根据图中内容输入参数 -> 完成
 	![安装2](http://ourn452f7.bkt.clouddn.com/printermac2.png)
 
