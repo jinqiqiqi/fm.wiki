@@ -10,7 +10,7 @@
 	* 系统偏好 -> 打印机和扫描仪
 	* 点 "+"  -> 添加打印机
 	* 根据图中内容输入参数 -> 完成
-	![安装1](http://192.168.0.8:8080/lib/exe/fetch.php?cache=&w=900&h=574&tok=2eb358&media=%E8%BF%90%E7%BB%B4:%E4%B8%9A%E5%8A%A1%E7%9B%B8%E5%85%B3:%E6%89%93%E5%8D%B0%E6%9C%BA%E5%8F%8A%E6%89%AB%E6%8F%8F%E4%BB%AA%E9%85%8D%E7%BD%AE:printer1.png)
+	![安装1](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/Sxn7wNGiaqSxhX9/printer2.png)
 
 	
 ### Word设置黑白打印
