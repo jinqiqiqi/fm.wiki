@@ -13,10 +13,23 @@
 
 # Log Book
 
-#### 2017/08/16
-* 部门例会
+#### 2017/08/17
+* 和老板讨论未来的产品改进计划
 * 跟进[2017 Mouser线下研讨会](/eefocus/eeboard/wiki/Event-Mouser-Seminar-2017)
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+* 整理发送[[2017/08/12 所有网站无法访问事故 | Accident-Reports#20170812-%E6%89%80%E6%9C%89%E7%BD%91%E7%AB%99%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE%E4%BA%8B%E6%95%85]]的通报邮件
+
+#### 2017/08/16
+* 部门例会
+    * 近期工作进展互相介绍
+    * 确定工作日报记录在wiki，从下周一开始执行
+        * **卢朋**用Python实现抓取每周日报内容并形成聚合页的工具
+        * 建议实习同学实现用Javascript抓取每周日报内容并形成聚合页的工具，作为练习项目
+    * 宣布办公设备申领规格和流程
+        * 个人可根据需要申请第二台显示器，给**卢朋**发邮件，抄送**董利军**
+    * 针对8.12网站事故做内部总结
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * 安排**美琴**使用`ab`工具，做文章详情页的压力测试
 * 和**瑞琴**过一遍[Ti Download Minisite](/eefocus/deploy/wiki/TI-Download-Minisite)项目文档
     * 确保需求文档阐述清楚无歧义
     * 细化[Projects](/eefocus/deploy/projects/1)中的任务分配
