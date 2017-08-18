@@ -11,13 +11,20 @@
     * 跟进技术部工作流程优化工作，解决遇到的具体问题
     * 文章详情页优化
     * 解决爱板论坛头像同步问题
+    * 整理运维文档
 
 # Log Book
 
+#### 2017/08/18
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+
+
 #### 2017/08/17
 * 和老板讨论未来的产品改进计划
+    * **考虑如何打通多款产品之间的数据**
 * 跟进[2017 Mouser线下研讨会](/eefocus/eeboard/wiki/Event-Mouser-Seminar-2017)
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * 根据`EXPLAIN`命令观察SQL语句的索引效果，尝试调整，更多细节需要搜索解决
 * 整理发送[[2017/08/12 所有网站无法访问事故 | Accident-Reports#20170812-%E6%89%80%E6%9C%89%E7%BD%91%E7%AB%99%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE%E4%BA%8B%E6%95%85]]的通报邮件
 
 #### 2017/08/16
