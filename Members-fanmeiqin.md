@@ -1,3 +1,13 @@
+#### 2017/08/18
+* **issues里的bug整理**  
+  
+    * 对eeboard cirmall oe datasheet几个站issues里面的bug整理了下，把部分已经改完，还没关掉的bug关闭了。  
+
+* **deploy下需求理解**  
+  
+    * 对[TI Download Minisite](https://github.com/eefocus/deploy/wiki/TI-Download-Minisite) [2017mouser contest](https://github.com/eefocus/deploy/wiki/2017mouser-contest) 这两个项目，wiki上的需求文档了解了下，为后面的测试做准备。
+
+
 #### 2017/08/17
 * **文章页ab压力测试**  
 
