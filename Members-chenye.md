@@ -1,5 +1,5 @@
 ## 2017/08/18
-* 了解自动化测试工具selenium IDE,selenium webdriver
+* 研究自动化测试工具selenium IDE,selenium webdriver,拿与非主站的一些功能作为练手，问题较多
 ## 2017/08/17
 * 参加电路城移动端适配需求会议，了解运营提出的需求
 * FPGA第三周限时题及相关需求修改测试
