@@ -8,9 +8,8 @@
 * 半导体英文版移动端（2d）; 
 
 _Primary Task_
-* 半导体大赛英文PC端 
+* 半导体大赛英文PC端（90%）
 
-_Secondary Task_
 
 #### 2017/08/17
 _Primary Task_
