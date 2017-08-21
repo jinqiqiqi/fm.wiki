@@ -6,5 +6,6 @@
 * [张佳惠](Members-zhangjiahui)
 * [郑文娜](Members-zhengwenna)
 * [范美琴](Members-fanmeiqin)
+* [赵贵](Members-zhaogui)
 
 [Leaving Office Members](Leaving-Office-Members)
