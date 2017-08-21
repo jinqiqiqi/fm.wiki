@@ -7,5 +7,6 @@
 * [郑文娜](Members-zhengwenna)
 * [范美琴](Members-fanmeiqin)
 * [赵贵](Members-zhaogui)
+* [季星宇](Members-jixingyu)
 
 [Leaving Office Members](Leaving-Office-Members)
