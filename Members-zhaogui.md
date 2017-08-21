@@ -1,21 +1,12 @@
-##<font color=#FF8100 size=4 face=".Ping Fang sc">8.21-8.25</font> 
-
-###<font color=#666 size=3 face=".Ping Fang sc ">8.21</font> 
-<font color=#555555 size=3 face=".Ping Fang sc"> 
-
->  * 树莓派3创意设计大赛-第一稿（100%）
- * TI download 推广 banner （100%）
- * 行政发起-新员工照片处理（100%）
- * 半导体大赛英文 banner（100%）
-<font color=#4990E2 size=4 face=".Ping Fang sc">
- * 【修改】树莓派3创意设计大赛修改（20%）
-<font color=#666666 size=3 face=".Ping Fang sc">
-
-   * 【修改】树莓派3创意设计大赛修改（20%）
-     * 大赛jianjie 更换京东券（jd.com官网样式券）
-     * 主办方 logo 颜色更换（彩色）
-     * 树莓派3项目和资料下加“了解更多树莓派3资料” button
-
+## 8.21
+* 树莓派3创意设计大赛-第一稿（100%）
+* TI download 推广 banner （100%）
+* 行政发起-新员工照片处理（100%）
+* 半导体大赛英文 banner（100%）
+* 修改】树莓派3创意设计大赛修改（20%）
+  * 大赛jianjie 更换京东券（jd.com官网样式券）
+  * 主办方 logo 颜色更换（彩色）
+  * 树莓派3项目和资料下加“了解更多树莓派3资料” button
 
 ### 2017/08/14——2017/08/18
 #### 2017-08-14
