@@ -15,9 +15,15 @@
 
 # Log Book
 
+#### 2017/08/21
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+* 例会
+* 简历筛选
+
 #### 2017/08/18
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
-
+    * 已完成4个点的定位和分析，包含部分优化前后的测试数据
+    * 确定了基本的优化策略
 
 #### 2017/08/17
 * 和老板讨论未来的产品改进计划
