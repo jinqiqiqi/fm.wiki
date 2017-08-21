@@ -1,3 +1,15 @@
+#### 2017/08/21
+* 项目管理与安排
+    * Chrome 将在 http://www.eeboard.com 上显示安全警告和Chrome 将在 http://www.eefocus.com 上显示安全警告
+    * 爱板网移动端bug安排
+    * 社区微信分享图文问题安排测试验证
+* TI Download Minisite项目进度跟踪（下午提交测试申请，明天准备上线）
+* 2017mouser-contest项目进度跟踪（第一版设计图已完成，等待反馈修改）
+* 寻找基于树莓派3的创意解决方案大赛项目进度跟踪（第一版设计图已经完成，目前已有反馈，安排贵贵明天开始修改）
+* 更新上一周项目表中技术人员统计（日报）
+    * 目前已经有部分人员把日报从邮件转移到wiki上了
+* 写本周项目周报
+
 #### 2017/08/16
 * 2017mouser-contest需求整理和任务安排
     * [需求](https://github.com/eefocus/deploy/wiki/2017mouser-contest)整理
