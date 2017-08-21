@@ -8,5 +8,7 @@
 * [范美琴](Members-fanmeiqin)
 * [赵贵](Members-zhaogui)
 * [季星宇](Members-jixingyu)
+* [殷管中](Members-guanzhong)
+* [吕怀舒](Members-huaishu)
 
 [Leaving Office Members](Leaving-Office-Members)
