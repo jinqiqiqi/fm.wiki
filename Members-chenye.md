@@ -1,5 +1,6 @@
 ## 2017/08/21
 * TI Download PC端测试（3h）
+* 了解从后台导csv文件
 ## 2017/08/18
 * 研究自动化测试工具selenium IDE,selenium webdriver,拿与非主站的一些功能作为练手，问题较多
 ## 2017/08/17
