@@ -1,14 +1,27 @@
-* [董利军](Members-donglijun)
-* [冯瑞琴](Members-fengruiqin)
-* [刘卓](Members-liuzhuo)
-* [杨涛](Members-yangtao)
-* [陈烨](Members-chenye)
-* [张佳惠](Members-zhangjiahui)
-* [郑文娜](Members-zhengwenna)
-* [范美琴](Members-fanmeiqin)
-* [赵贵](Members-zhaogui)
-* [季星宇](Members-jixingyu)
-* [殷管中](Members-guanzhong)
-* [吕怀舒](Members-huaishu)
+* --
+    * [董利军](Members-donglijun)
+* 项目管理
+    * [冯瑞琴](Members-fengruiqin)
+* 产品设计
+    * [郑文娜](Members-zhengwenna)
+    * [赵贵](Members-zhaogui)
+* 前端开发
+    * [杨涛](Members-yangtao)
+    * [吕怀舒](Members-huaishu)
+* 后端开发
+    * [刘卓](Members-liuzhuo)
+    * [季星宇](Members-jixingyu)
+    * [殷管中](Members-guanzhong)
+* QA
+    * [陈烨](Members-chenye)
+    * [张佳惠](Members-zhangjiahui)
+    * [范美琴](Members-fanmeiqin)
+* 运维
+    * [徐晓诗](Members-xuxiaoshi)
+    * [卢朋](Members-lupeng)
+
+
+
+
 
 [Leaving Office Members](Leaving-Office-Members)
