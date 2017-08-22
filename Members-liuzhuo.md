@@ -1,3 +1,15 @@
+#### 2017/08/22
+* 部门例会（1H）
+  * 讨论了TI的进度
+* TI页面
+  * BUG修改 （3H）（已完成）
+  * 部署上线 （2H）（已完成）
+* 协助美琴查找文章后台调用接口
+  * 文章后台会有远程调用主站接口的情况，如下链接：http://main.eefocus.com/api/provider/widget/get/name/widget-micro-topic
+  * 代码位置为/usr/module/provider/src/Controller/Api/WidgetController.php
+  * 代码逻辑是调用主站main后台设置的widget区块，链接里name对应的widget-micro-topic就是区块名字
+  
+
 #### 2017/08/21
 * TI静态页面拿到，进行对接接口（已完成）
   * 修改TI BUG（进行中）
