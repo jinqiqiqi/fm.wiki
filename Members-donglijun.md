@@ -15,6 +15,11 @@
 
 # Log Book
 
+#### 2017/08/22
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+* 例会
+* 简历筛选
+
 #### 2017/08/21
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 修改了两个区块类文件中的逻辑代码，添加了缓存支持，需要经过功能和压力测试再上线
