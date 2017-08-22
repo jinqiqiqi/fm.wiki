@@ -1,3 +1,15 @@
+#### 2017/08/22
+* 技术部例会
+    * TI Download Minisite项目确定今天必须上线。 
+* 项目管理与安排
+    * ST社区资料下载专区排序需求（上一次社区通用需求6修改内容，安排测试验证之后分配给星宇修改）
+    * 与非网首页及文章详情页区块内容调整（标题两行显示不全用...显示，跟星宇确认过两行溢出显示...实现不了）
+
+* TI Download Minisite项目同步[需求](https://github.com/eefocus/deploy/wiki/TI-Download-Minisite)，进度跟踪（下午已上线，数据已导入，目前遗留线上移动端样式问题和IE8和IE9样式问题）
+* 2017mouser-contest项目同步[需求](https://github.com/eefocus/deploy/wiki/2017mouser-contest)，进度跟踪（设计图修改阶段）
+* *寻找基于树莓派3的创意解决方案大赛*项目同步[需求](https://github.com/eefocus/deploy/wiki/%E5%AF%BB%E6%89%BE%E5%9F%BA%E4%BA%8E%E6%A0%91%E8%8E%93%E6%B4%BE3%E7%9A%84%E5%88%9B%E6%84%8F%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E5%A4%A7%E8%B5%9B)，进度跟踪（设计图修改阶段）
+* *2017 Mouser线下研讨会*项目同步[需求](https://github.com/eefocus/eeboard/wiki/event-mouser-seminar-2017)，进度跟踪（深圳站页面和edm全部完成，北京站页面和edm设计图修改阶段）
+
 #### 2017/08/21
 * 项目管理与安排
     * Chrome 将在 http://www.eeboard.com 上显示安全警告和Chrome 将在 http://www.eefocus.com 上显示安全警告
