@@ -8,3 +8,15 @@
     * 微信分享：需要申请公众号，对接sdk
     * qq分享：目前通用头部用了一张300*300的二维码，缩小二维码比例即可自动从文章中抓取
 * stepfpga 通用头尾，侧边栏交互开发（进行中）
+
+#### 2017/08/22
+* discuz 分类多选调研
+  * 插件方式：discuz插件中心已有类似插件，但存在一定问题，需要购买之后再做修改，分类单独创建，非主题分类（http://addon.discuz.com/?@xj_sort.plugin）
+  * 分类信息方式：discuz自带功能，可自定义分类及表单值，默认只展示大分类。发贴分tab展示，用户可能不会去选，需要修改发贴相关流程，自定义帖子列表模板进行筛选(template/default/forum/forumdisplay.htm)，参考：http://www.discuz.net/thread-2688424-1-1.html
+* discuz 插件安装问题
+  * 问题：购买的插件安装后部分文件删除，无法二次开发或复用
+  * 解决：注释插件相关删除代码，source/admincp/admincp_plugins.php
+  ```
+  //478行注释即可 
+  //cloudaddons_clear('plugin', $dir);
+  ```
