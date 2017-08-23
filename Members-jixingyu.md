@@ -25,6 +25,7 @@
 * 测试环境st下载文档打开报错( Thread stack overrun )
   * 解决：修改mysql配置，同线上一致 thread_stack设置为512K
 * st社区下载文档排序问题，做了特殊处理：按左侧分类排序，其它社区均按时间排序
-* 主站作者列表评估，模板可在tag页基础上稍做改动，移动端需在nginx另做配置，参考tag配置 /etc/nginx/sites-enabled/eefocus_mobile_rule
-* discuz论坛多分类插件：理解插件代码（进行中）
+* 主站作者列表评估，模板可在tag页基础上稍做改动，移动端自动跳转(/m)需在nginx另做配置，参考tag配置 /etc/nginx/sites-enabled/eefocus_mobile_rule
+* discuz论坛多分类插件
+  * 理解插件代码（进行中）
   * 后续：主题分类与插件分类筛选冲突问题需要解决，展示根据编辑的需求做调整
