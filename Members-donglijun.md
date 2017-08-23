@@ -17,6 +17,10 @@
 
 #### 2017/08/23
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+* 运维工作讨论
+    * Web日志，记录用户信息
+    * 全站HTTPS解决方案
+    * 与非搜索
 
 #### 2017/08/22
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
