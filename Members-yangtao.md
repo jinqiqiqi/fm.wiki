@@ -6,6 +6,7 @@
     * [首页](http://www.eefocus.com/activity/semiconductor)、[简介](http://www.eefocus.com/activity/semiconductor/)、[命题](http://www.eefocus.com/activity/semiconductor/proposition)
 #### 2017/08/22
 * 半导体大赛英文版PC端+移动端（100%），申请测试+已上线；(6h)
+    * [首页](http://en.iasic.com.cn/)、[简介](http://en.iasic.com.cn/introduction)
 * 第三代半导体创新创业大赛-长三角赛区页面;
 
 #### 2017/08/21
