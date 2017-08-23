@@ -6,6 +6,7 @@
     * [郑文娜](Members-zhengwenna)
     * [赵贵](Members-zhaogui)
 * 前端开发
+    * [赵蜜](Members-zhaomi)
     * [杨涛](Members-yangtao)
     * [吕怀舒](Members-huaishu)
 * 后端开发
