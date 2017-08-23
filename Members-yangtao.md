@@ -1,5 +1,9 @@
 # Log Book 
 
+#### 2017/08/23
+* 第三代半导体创新创业大赛-长三角赛区页面（100%）；(8h)
+    * PC+移动端已完成，已申请测试；
+    * [首页](http://www.eefocus.com/activity/semiconductor)、[简介](http://www.eefocus.com/activity/semiconductor/)、[命题](http://www.eefocus.com/activity/semiconductor/proposition)
 #### 2017/08/22
 * 半导体大赛英文版PC端+移动端（100%），申请测试+已上线；(6h)
 * 第三代半导体创新创业大赛-长三角赛区页面;
