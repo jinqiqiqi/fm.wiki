@@ -29,3 +29,14 @@
 * discuz论坛多分类插件
   * 理解插件代码（进行中）
   * 后续：主题分类与插件分类筛选冲突问题需要解决，展示根据编辑的需求做调整
+
+#### 2017/08/24
+* eeboard 下载页面需求梳理
+  * 之前开发到一半，卡在前端，现在前端重新开始，时间间隔太久，需求及开发进度需要重新梳理
+  * 部署了开发环境 ( 0.37 ) ，发现线下数据被重置过，使用脚本修改下载插件短代码数据
+  * 补充文档 https://github.com/eefocus/eeboard/wiki/plugin-download-monitor
+* discuz论坛多分类插件
+  * 发现问题：展示帖子列表时，二次查询组装帖子列表，覆盖全局变量，每次展示列表discuz内部逻辑依然会执行，大范围使用影响性能
+* 用户行为记录 - JS追踪 (准备开始)
+  * 通用JS
+    * http://global.stats.eefocus.com/asset/js/api.js insertAccessRecord
