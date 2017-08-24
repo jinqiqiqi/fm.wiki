@@ -1,3 +1,13 @@
+#### 2017/08/23 
+* 项目管理与安排
+    * 资料频道附件下载功能优化的前端工作一直在排队，分配给小蜜处理
+    * 主站作者列表页制作，样式参考主站tag页，不用设计，直接开始。估算时间1.5d
+
+* TI Download Minisite项目同步[需求](https://github.com/eefocus/deploy/wiki/TI-Download-Minisite)，进度跟踪（PC端和移动端全部上线并且改完bug，头部banner轮播没有实现）
+* 2017mouser-contest项目同步[需求](https://github.com/eefocus/deploy/wiki/2017mouser-contest)，进度跟踪（设计图修改阶段，没有反馈）
+* *寻找基于树莓派3的创意解决方案大赛*项目同步[需求](https://github.com/eefocus/deploy/wiki/%E5%AF%BB%E6%89%BE%E5%9F%BA%E4%BA%8E%E6%A0%91%E8%8E%93%E6%B4%BE3%E7%9A%84%E5%88%9B%E6%84%8F%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E5%A4%A7%E8%B5%9B)，进度跟踪（设计图修改阶段，修改了页面文案）
+* *2017 Mouser线下研讨会*项目同步[需求](https://github.com/eefocus/eeboard/wiki/event-mouser-seminar-2017)，进度跟踪（北京站页面确定，安排前端开始，在深圳站基础上替换文字和图片）
+
 #### 2017/08/22
 * 技术部例会
     * TI Download Minisite项目确定今天必须上线。 
