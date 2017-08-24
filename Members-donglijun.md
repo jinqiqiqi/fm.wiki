@@ -15,6 +15,11 @@
 
 # Log Book
 
+#### 2017/08/24
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * 发现`engine.eefocus.com/admin`后台也有部分区块没有设置缓存，已协同**高扬**处理
+
+
 #### 2017/08/23
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 发现文章的管理后台有两个：`engine.eefocus.com/admin`，`main.eefocus.com/admin`，前者的区块都有`30min`的缓存时间，后者的区块都没有用缓存，有很大的性能瓶颈
