@@ -18,6 +18,8 @@
 #### 2017/08/24
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 发现`engine.eefocus.com/admin`后台也有部分区块没有设置缓存，已协同**高扬**处理
+* 文档整理
+    * 主要是与非北京时期的工作文档，包括开发、运维、设计、测试、项目管理等
 
 
 #### 2017/08/23
