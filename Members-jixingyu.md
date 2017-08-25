@@ -2,6 +2,20 @@
 
 # Log Book
 
+#### 2017/08/25
+* D5器件厂商数据导出脚本 (0.36)
+```
+/opt/vhosts/www.datasheet5.com/xingyu/datasheet5/deployments/mfr_script/part/mfr.php
+```
+* 用户行为记录 - JS追踪
+    * git仓库
+        * 数据中心(center.eefocus.com)，线上代码是20130709，更新脚本是svn，可能不是git仓库 https://github.com/eefocus/data-platform
+        * 数据中心处理脚本 https://github.com/eefocus/tools
+    * 使用方法
+        * 引用js http://global.stats.eefocus.com/asset/js/api.js
+        * 调用js方法insertAccessRecord， 参数(page,action,type,param1,param2,param3,uid)
+    * 下周准备在用户中心wiki中补充相关处理文档 https://github.com/eefocus/data-platform/wiki
+
 #### 2017/08/24
 * eeboard 下载页面需求梳理
     * 之前开发到一半，卡在前端，现在前端重新开始，时间间隔太久，需求及开发进度需要重新梳理
