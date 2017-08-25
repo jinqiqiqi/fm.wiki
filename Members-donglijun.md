@@ -18,7 +18,8 @@
 #### 2017/08/25
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 分析多页面压测结果，查找是否有新的性能瓶颈点
-    * 继续优化`primary`分支的文章代码
+        * 发现仍然有大量区块未设置缓存，跟**高扬**商量确认，把所有无缓存的区块统一设置`5min`缓存，晚上继续压测
+    * 继续优化`primary`分支的文章代码，已完成`activity`, `tag`, `forum`, `extendres`区块的缓存支持
 
 #### 2017/08/24
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
