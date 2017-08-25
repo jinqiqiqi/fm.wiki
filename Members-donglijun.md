@@ -15,12 +15,17 @@
 
 # Log Book
 
+#### 2017/08/25
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * 分析多页面压测结果，查找是否有新的性能瓶颈点
+    * 继续优化`primary`分支的文章代码
+
 #### 2017/08/24
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 发现`engine.eefocus.com/admin`后台也有部分区块没有设置缓存，已协同**高扬**处理
+    * 优化`primary`分支的文章代码，已完成`article`和`blog`区块的缓存支持
 * 文档整理
     * 主要是与非北京时期的工作文档，包括开发、运维、设计、测试、项目管理等
-
 
 #### 2017/08/23
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
