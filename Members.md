@@ -17,6 +17,7 @@
     * [殷管中](Members-guanzhong)
 * 实习生
     * [刘雷](Members-liulei)
+    * [齐雪媛](Members-liulei)
 * QA
     * [陈烨](Members-chenye)
     * [张佳惠](Members-zhangjiahui)
