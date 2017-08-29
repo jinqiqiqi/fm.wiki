@@ -21,3 +21,6 @@
      ssl_certificate /etc/letsencrypt/live/www.datasheet5.com/fullchain.pem;  
      ssl_certificate_key /etc/letsencrypt/live/www.datasheet5.com/privkey.pem;  
      ssl_trusted_certificate /etc/letsencrypt/live/www.datasheet5.com/chain.pem;  
+
+####证书续约 
+     ./certbot-auto renew --quiet
