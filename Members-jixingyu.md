@@ -2,6 +2,20 @@
 
 # Log Book
 
+#### 2017/08/29
+* 补充数据中心文档
+    * 数据中心处理 https://github.com/eefocus/tools/wiki/data-platform
+	* js追踪使用 https://github.com/eefocus/data-platform/wiki
+* 爱板网周末无法打开问题
+    * 主题目录字段：stylesheet（缓存使用memcache）
+* 例会，座位调整
+* stepfpga
+    * 标签输入框自动提示功能
+
+#### 2017/08/28
+* 爱板网周末无法打开问题讨论排查
+    * 空白页问题：主题禁用（sso相关引用写在了主题中）
+
 #### 2017/08/25
 * D5器件厂商数据导出脚本 (0.36)
 ```
