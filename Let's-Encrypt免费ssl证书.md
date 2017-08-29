@@ -7,7 +7,7 @@
       make install  
       mv /usr/bin/python  /usr/bin/python.2.6.bak  
       ln -s /usr/local/python2.7/bin/python  /usr/bin/python  
-###### 注因为系统安装需要使用到python原来的版本所以需要将yum头部更改  
+###### 注因为系统安装软件需要使用到python原来的版本所以需要将yum头部更改  
       vim /usr/bin/yum  
       #!/usr/bin/python2.6.bak
 
