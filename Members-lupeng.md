@@ -10,10 +10,10 @@
     
 #### 2017/08/28
 * **相关工作**
-    * 排查爱板网日志  
+    * 排查爱板网  apache  access.log error.log   mysqlbinlog  
     * 填写事故报告  
-    * 筛选邮件发送日志 
-    * 安装office软件   
+    * 筛选mail.eefocus.com 发送错误日志,及失败原因代码
+    * 给员工安装office2013软件   
     * 更新线上代码 
     * 配合测试人员测试线下测试环境    
     * 更改EEboard相应代码   
