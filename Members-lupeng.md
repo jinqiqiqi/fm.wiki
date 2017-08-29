@@ -12,6 +12,9 @@
     * 刷新线上d5广告索引 
     * 记录免费ssl证书操作流程 [SSL证书获取流程](https://github.com/eefocus/DevOps/wiki/Let%27s-Encrypt%E5%85%8D%E8%B4%B9ssl%E8%AF%81%E4%B9%A6)
     * 员工离职回收电脑
+    * 为测试人员找回win10测试环境
+       - 长时间不使用导致无法连接到win10
+
 
 #### 2017/08/28
 * **相关工作**
