@@ -8,8 +8,8 @@
        - 发现cirmall的访问量莫名地大，每分钟约2000个请求，看了下单个页面的请求数比较多，没什么问题。
     * 更新线上爱板网关于 **2017Mouser线下研讨会（北京站）报名页面** 代码 
     * 配合刘卓替换线上让站一些代码文件
-    * 刷新线上d5广告索引 [SSL证书获取流程](https://github.com/eefocus/DevOps/wiki/Let%27s-Encrypt%E5%85%8D%E8%B4%B9ssl%E8%AF%81%E4%B9%A6)
-    * 记录免费ssl证书操作流程
+    * 刷新线上d5广告索引 
+    * 记录免费ssl证书操作流程 [SSL证书获取流程](https://github.com/eefocus/DevOps/wiki/Let%27s-Encrypt%E5%85%8D%E8%B4%B9ssl%E8%AF%81%E4%B9%A6)
     * 员工离职回收电脑
 
 #### 2017/08/28
