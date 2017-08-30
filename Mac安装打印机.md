@@ -35,7 +35,6 @@
 ![单双1](http://ourn452f7.bkt.clouddn.com/printer3.png)
 * 找到打印方式，选择单面或者双面
 ![单双2](http://ourn452f7.bkt.clouddn.com/printer4.png)
-* 完成
 * 点开 "预置" 下拉菜单，然后点击 "将当前设置存储为预置"。
 * 保存这个设置，所以下次就默认是单面/双面打印了。
 * 打印
