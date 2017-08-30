@@ -60,7 +60,7 @@ touch /opt/vhosts/xhprof.eefocus.com/inject.php
 
 ```php
 <?php
-$odds = isset($_SERVER['XHPROF_ODDS']) ? (int)$_SERVER['XHPROF_SOURCE'] : 1;
+$odds = isset($_SERVER['XHPROF_ODDS']) ? (int)$_SERVER['XHPROF_ODDS'] : 1;
 
 if (mt_rand(1, $odds) == 1) {
     define(XHPROF_PATH, '/opt/vhosts/xhprof.eefocus.com/xhprof');
