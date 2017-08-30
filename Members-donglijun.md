@@ -15,6 +15,12 @@
 
 # Log Book
 
+#### 2017/08/30
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * 性能分析
+* 周六爱板网无法访问事故跟踪分析
+    * 阶段性报告
+
 #### 2017/08/29
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * **美琴**开始`article`代码的功能测试，测试完先上线；`primary`代码后测，第二批次上线
