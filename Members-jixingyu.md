@@ -2,6 +2,10 @@
 
 # Log Book
 
+#### 2017/08/30
+* stepfpga 通用部分及编辑器页面改版
+    * 弹框及一些细节的部分外包页面没有给出，先做记录，最后统一修改样式
+
 #### 2017/08/29
 * 补充数据中心文档
     * 数据中心处理 https://github.com/eefocus/tools/wiki/data-platform
