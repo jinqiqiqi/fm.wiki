@@ -11,11 +11,11 @@
 	* 点 "+"  -> 添加打印机
 	![安装1](http://ourn452f7.bkt.clouddn.com/printermac.png)
 	* 根据图中内容输入参数
-        * 选择软件
-        ![安装2](http://ourn452f7.bkt.clouddn.com/printer1.png)
-        * 选 KONICA MINOLTA C360 PS
+	* 选择软件
+	![安装2](http://ourn452f7.bkt.clouddn.com/printer1.png)
+	* 选 KONICA MINOLTA C360 PS
 	![安装3](http://ourn452f7.bkt.clouddn.com/printer2.png)
-        * 完成
+	* 完成
 
 	
 ### Word设置黑白打印
