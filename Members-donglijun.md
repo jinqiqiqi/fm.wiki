@@ -17,9 +17,10 @@
 
 #### 2017/08/30
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
-    * 性能分析
+    * 合并`article-donglijun`分支到`aritcle`，并上线新版本
+    * [性能分析](PHP-Performance-Profiling)
 * 周六爱板网无法访问事故跟踪分析
-    * 阶段性报告
+    * 完成[阶段性报告](2017-08-26-爱板网无法访问)
 
 #### 2017/08/29
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
@@ -30,6 +31,7 @@
         * 依照公平公正公开的基本原则
         * 提高整体效率为目的
         * 照顾大多数人的意愿
+* 和三位实习同学讨论确定未来工作安排
 
 #### 2017/08/28
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
