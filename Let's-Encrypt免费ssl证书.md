@@ -15,6 +15,7 @@
       ![证书生成脚本](http://ourn452f7.bkt.clouddn.com/certbot-auto)  
 
      ./certbot-auto certonly --webroot -w /opt/vhosts/www.datasheet5.com/www/htdocs -d www.datasheet5.com
+        需要安装一个依赖包 确认输入
 
 ###### 看到如下信息,表明证书生成成功  
      IMPORTANT NOTES:  
