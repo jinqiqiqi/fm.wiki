@@ -2,6 +2,12 @@
 
 # Log Book
 
+#### 2017/08/31
+* 继续 stepfpga 编辑页交互修改
+    * 编辑器展示及光标位置问题：字体不兼容 Yahei
+    * 多文件tab展示时tab宽度自适应待解决（js）
+    * 编辑器主题筛选 https://github.com/ajaxorg/ace-builds/tree/master/src
+
 #### 2017/08/30
 * stepfpga 通用部分及编辑器页面改版
     * 弹框及一些细节的部分外包页面没有给出，先做记录，最后统一修改样式
