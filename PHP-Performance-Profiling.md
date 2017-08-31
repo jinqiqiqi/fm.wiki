@@ -115,3 +115,13 @@ if (mt_rand(1, $odds) == 1) {
 ```
 
 #### 结果分析
+![xhprof-callgraph-article-with-block-cache](https://user-images.githubusercontent.com/610037/29913457-de670238-8e67-11e7-8945-d82f8597f8ed.png)
+
+性能瓶颈点包括：
+* PDO创建数据库连接
+    * 硬消耗，无法避免
+* 数十次MySQL查询
+    * 一部分是框架机制限制，难以避免
+    * 一部分是程序设计和逻辑，可以尝试重构和优化，工作量较大
+* 数十次Memcache查询
+    * 使用框架机制，优化余地不大
