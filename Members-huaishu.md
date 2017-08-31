@@ -1,4 +1,51 @@
 **[>返回成员列表](Members)**
+#### 2017/08/31
+* 爱板网头部新增链接，修改文件整理；
+
+***
+
+* 爱板网PC端修改头部需要的文件（包含首页，资讯及详情，评测及详情，拆解及详情，专题及详情，资料及详情）
+
+  * \\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\includes\eeb_login.php 头部文件
+
+  * \\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\css\topernew.css 样式表
+
+  * \\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\images 图片
+
+
+* 爱板网移动端修改头部需要的文件（包含首页，经验，资讯及详情，评测及详情，拆解及详情）
+（移动端使用的是非与网移动端的样式，需要到与非主站primary分支中去修改文件，与非测试环境中无权限的，需要到先到开发环境中去修改，再更新到测试环境）
+
+  * \\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\plugins\wptouch-pro-3\themes\classic-redux\default\header-bottom.php 头部文件
+
+  * \\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\default\asset\css\article-mobile.css 样式表
+
+  * \\192.168.0.31\vhosts\www.eefocus.com\release\www\asset\theme-default\image 图片
+
+***
+
+* 爱板经验PC
+
+  * \\192.168.0.37\dev\jingyan.eeboard.com\www\eeboard\views\common\_head.php 文件
+
+  * \\192.168.0.37\dev\jingyan.eeboard.com\www\assets\css\topernew.css 样式
+
+  * \\192.168.0.37\dev\jingyan.eeboard.com\www\assets\img 图片
+
+* 爱板经验移动端（开发环境更改）---- 样式图片同PC端
+
+  * \\192.168.0.37\dev\jingyan.eeboard.com\www\eeboard\views\common\_head.php 
+  * 同PC端是同一个文件，在文件下半部分，需要修改样式名；
+
+***
+
+* 爱板论坛（开发环境更改）
+  * \\192.168.0.37\dev\www.eeboard.com\bbs\template\eeb_style\common\header.htm;
+
+* 爱板论坛移动端（开发环境更改）
+  * \\192.168.0.37\dev\www.eeboard.com\bbs\template\eeb_style\mobile\common\header.htm
+  * 样式和图片使用的是与非网的样式表，在文件中有引用地址。
+
 #### 2017/08/30
 * TI网站轮播效果，布署到测试环境，申请测试；0.5h
 * mouser线下活动页面的场地选择导航栏固定在头部效果修改; 1h
