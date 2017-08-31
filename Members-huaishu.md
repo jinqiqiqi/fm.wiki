@@ -46,6 +46,7 @@
   * \\192.168.0.37\dev\www.eeboard.com\bbs\template\eeb_style\mobile\common\header.htm
   * 样式和图片使用的是与非网的样式表，在文件中有引用地址。
 
+* mouser北京站edm制作 1h
 #### 2017/08/30
 * TI网站轮播效果，布署到测试环境，申请测试；0.5h
 * mouser线下活动页面的场地选择导航栏固定在头部效果修改; 1h
