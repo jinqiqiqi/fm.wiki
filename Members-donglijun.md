@@ -15,12 +15,23 @@
 
 # Log Book
 
+#### 2017/08/31
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * [性能分析](PHP-Performance-Profiling)
+
 #### 2017/08/30
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 合并`article-donglijun`分支到`aritcle`，并上线新版本
     * [性能分析](PHP-Performance-Profiling)
+    * 额外增加了一个虚拟机实例，压测表明处理能力提升
 * 周六爱板网无法访问事故跟踪分析
     * 完成[阶段性报告](2017-08-26-爱板网无法访问)
+* 部门主管例会
+    * 近期人员变动情况
+    * 个人公积金变化
+    * 员工手册即将调整部分内容
+    * 员工离职，需要交接各种账号
+    * 整理废弃掉的社区
 
 #### 2017/08/29
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
