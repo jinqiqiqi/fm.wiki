@@ -18,6 +18,25 @@
 #### 2017/08/31
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * [性能分析](PHP-Performance-Profiling)
+* 运维工作讨论
+    * 低访问频次虚拟机可以把部分CPU核心调剂给性能需求高的网站`eefocus`、`eeboard`
+    * 排查NFS的磁盘占用情况
+        * session - 可能的话，各程序迁移到`Redis`
+        * cache - 可能的话，各程序迁移到`Memcache`
+        * assets - 各种用户上传的附件、图片，不能动
+        * d5
+            * pdf - 用户下载内容，不能动
+            * html预览内容 - 已经不在用了，打包备份，移走
+        * backup - 近期的保留，时间久的也移走
+            * 办公室内部可以保存一份
+            * 阿里云文件存储可以保存一份
+    * 在阿里云搭建一套测试环境，解决本地环境性能低下无法做压力测试的问题
+        * 需要购买`ECS`和`RDS`，保证性能匹配生产环境的实例
+        * 优先部署主站文章和爱板网的环境
+    * 搭建环境测试程序升级到PHP7的兼容性
+        * 测试`extension`的兼容性
+        * 测试代码的兼容性
+        * 优先测试主站文章和爱板网
 
 #### 2017/08/30
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
