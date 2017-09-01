@@ -1,4 +1,7 @@
 **[>返回成员列表](Members)**
+#### 2017/09/01
+* mouser线下活动页内容修改；
+* 与非，爱板头部内容修改；
 #### 2017/08/31
 *  [Git与SourceTree使用详细指南](http://blog.csdn.net/u011904605/article/details/51927003)
 
