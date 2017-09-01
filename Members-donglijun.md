@@ -17,6 +17,18 @@
 
 #### 2017/08/31
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+* UI新同事入职
+    * 开通必要权限
+    * 介绍工作环境和规范
+* 讨论项目进度
+    * 商业项目 - 近期两个都卡在UI设计阶段，一直在修改，没能定稿
+    * 摩尔吧GA事件跟踪埋点 - 确认GA后台展示效果能满足需求
+    * 小脚丫网站 - 缺少产品设计和主导
+
+***
+
+#### 2017/08/31
+* 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * [性能分析](PHP-Performance-Profiling)
 * 运维工作讨论
     * 低访问频次虚拟机可以把部分CPU核心调剂给性能需求高的网站`eefocus`、`eeboard`
