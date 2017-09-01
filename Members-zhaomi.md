@@ -1,4 +1,17 @@
 **[>返回成员列表](Members)**
+
+#### 2017/09/01
+* moore8/yl/cirmall 添加头部fpga的logo,已确认fpga的谷歌分析链接的需求(http://www.stepfpga.com/?utm_campaign=dianzixinxigang&amp;utm_medium=navi&amp;utm_source=cirmall&amp;utm_content=stepfpga&amp;utm_term=stepfpga),其中source需要根据来源站相应修改 ,已经提交到github,并新建了分支，oe-->master-head-0831 ;master-cirmall-mi:master-cirmall-mi 等待测试  【80%】（4h）
+* 学习vue.js
+
+
+#### 2017/08/30
+* 爱板 bbs 上线前最后测试调整 【100%】（2h）
+* cirmal添加头部fpga的logo,已经在本地修改，需要确认fpga的谷歌分析链接的需求   【80%】（3h）
+* 学习vue.js
+
+
+
 #### 2017/08/29
 * 爱板bbs 新增需求，属于discusz论坛优化以及提交留言bug等，页面前端样式微调了一下，优化和bug修改需要等刘卓卓来了之后看。【5%】(1h)
 * 学习vue.js
