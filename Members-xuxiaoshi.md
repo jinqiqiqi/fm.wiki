@@ -1,3 +1,4 @@
+### 日志
 #### 2017/09/01
 * 在阿里云上弄一个压力测试的环境
     * ECS 400RMB + RDS 400RMB
@@ -74,3 +75,8 @@ SET foreign_key_checks = 1; --Remember to enable foreign key checks when procedu
 * 测试环境跳转客户网站
 * puppet继续学习
 * 所有站点拦路虎调整至13秒
+
+### TODO
+#### 用puppet配置新站
+* Apache
+* Nginx + php-fpm    
