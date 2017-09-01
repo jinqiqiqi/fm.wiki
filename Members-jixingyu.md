@@ -2,6 +2,19 @@
 
 # Log Book
 
+#### 2017/09/01
+* 继续 stepfpga 编辑页交互修改
+    * 多文件tab展示
+* Moore8 ga统计事件追踪wiki整理
+    * 用户行为和流失情况
+        * behavior flow：以page流的形式展示
+        * event flow：以事件流的形式展示
+    * 页面访问情况可根据正则筛选url
+    * 网页跟踪（已有）：ga('send', 'pageview');
+    * 事件跟踪（待添加）：ga('send', 'event', [eventCategory], [eventAction], [eventLabel], [eventValue], [fieldsObject])；
+        * category、action 为必填
+        * 详细说明：https://support.google.com/analytics/answer/1033068#Anatomy
+
 #### 2017/08/31
 * 继续 stepfpga 编辑页交互修改
     * 编辑器展示及光标位置问题：字体不兼容 Yahei
