@@ -1,4 +1,4 @@
-**[>返回成员列表](Members)**
+**[>返回成员列表](Memb---ers)**
 
 # Schedule
 * Long term
@@ -15,8 +15,9 @@
 
 # Log Book
 
-#### 2017/08/31
+#### 2017/09/01
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
+    * 合并`primary-donglijun`分支到`primary`，并上线新版本
 * UI新同事入职
     * 开通必要权限
     * 介绍工作环境和规范
@@ -25,7 +26,7 @@
     * 摩尔吧GA事件跟踪埋点 - 确认GA后台展示效果能满足需求
     * 小脚丫网站 - 缺少产品设计和主导
 
-***
+---
 
 #### 2017/08/31
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
@@ -88,7 +89,7 @@
         * **一个账号，一个密码，杜绝共享账号，杜绝同一个密码**
         * **保证密码复杂度，杜绝简单密码**
 
-***
+---
 
 #### 2017/08/25
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
@@ -143,7 +144,7 @@
 * ~~例会（推迟）~~
 * 简历筛选
 
-***
+---
 
 #### 2017/08/18
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
@@ -186,7 +187,7 @@
 * 对8.12网站无法访问事故做技术分析和改进方案
     * **形成事故报告[[2017/08/12 所有网站无法访问事故 | Accident-Reports#20170812-%E6%89%80%E6%9C%89%E7%BD%91%E7%AB%99%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE%E4%BA%8B%E6%95%85]]**
 
-***
+---
 
 #### 2017/08/11
 * 安排Wiki文档整理工作
@@ -239,7 +240,7 @@
 * 面试
     * __产品经理x1（思路比较清晰，语速快吞字容易听不清，待定备选）__
 
-***
+---
 
 #### 2017/08/04
 * 面试
