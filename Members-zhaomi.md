@@ -1,11 +1,14 @@
 **[>返回成员列表](Members)**
 
 #### 2017/09/01
+
 * moore8/yl/cirmall 添加头部fpga的logo,已确认fpga的谷歌分析链接的需求(http://www.stepfpga.com/?utm_campaign=dianzixinxigang&amp;utm_medium=navi&amp;utm_source=cirmall&amp;utm_content=stepfpga&amp;utm_term=stepfpga),其中source需要根据来源站相应修改 ,已经提交到github,跟新到测试环境，并新建了分支， 等待测试  【80%】（6h）
 moore8  -->   master-head-0831
 datasheet5   -->  master-head-20170901
 cndzz    -->master-cirmall-mi
-*着手经验频道的改版项目
+
+* 着手经验频道的改版项目
+
 * 学习vue.js
 
 
