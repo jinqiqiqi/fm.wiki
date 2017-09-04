@@ -1,6 +1,35 @@
 **[>返回成员列表](Members)**
 
 # Log Book 
+#### 2017/09/04
+* 2017 Mouser 大赛页面【5h】(40%)
+    * 整体页面新建，导入常用静态资源，并且整体布局，需要考虑移动端布局，所以使用了Bootstrap
+    * 通用导航，一二级菜单栏，使用组件化创建
+* 关于**leads表单添加移动端适配**（之前在摩尔吧活动做过此功能，现整理如下）
+    * `<script src="http://www.moore8.com/assets/js/aq_iframe_phone.js"></script>`
+    * `aq_iframe_phone.js` 中包含了之前的方法 `aq_iframe_create(data)` ，所以使用 `aq_iframe_phone_create(data)` 对之前的方法调用也不会有影响
+    * 是否创建 `iframe` 的 `width` 和 `height` ，改版之后可设置PC大小，移动端会自适应；也可不设置，如下代码
+```
+//new
+aq_iframe_phone_create({
+    id:"test",
+    url:"<?php echo isset($iframe_url)?$iframe_url:'';?>"
+});
+
+//old
+aq_iframe_create({
+    id:"test",
+    width:596,
+    height:707,
+    background:"url('<?php echo base_url('assets/img/survey-iframe-bg.png')?>')",
+    url:"<?php echo isset($iframe_url)?$iframe_url:'';?>"
+});
+
+
+```
+
+* 例会
+****
 #### 2017/09/03（加班）
 * 半导体大赛需求更改（已完成）（4h）
     * [大企业命题](http://iasic.com.cn/proposition)页面以下需求，影响移动端
