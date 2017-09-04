@@ -7,9 +7,13 @@
 
 * 爱板网头部新增链接，修改文件整理；
 
-| 频道 | 链接 |
+频道|[文件](\\192.168.0.31\vhosts\www.eefocus.com\release\www\asset\theme-default\image)|样式|图片
+-|-|-|-
+爱板网PC端修改头部需要的文件（包含首页，资讯及详情，评测及详情，拆解及详情，专题及详情，资料及详情）|\\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\includes\eeb_login.php|\\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\css\topernew.css|\\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\images
+爱板网移动端修改头部需要的文件（包含首页，经验，资讯及详情，评测及详情，拆解及详情）|\\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\plugins\wptouch-pro-3\themes\classic-redux\default\header-bottom.php|\\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\default\asset\css\article-mobile.css|\\192.168.0.31\vhosts\www.eefocus.com\release\www\asset\theme-default\image
+小陆|男|92
 
-* 爱板网PC端修改头部需要的文件（包含首页，资讯及详情，评测及详情，拆解及详情，专题及详情，资料及详情）
+* 
 
   * \\192.168.0.37\dev\www.eeboard.com\wordpress\wp-content\themes\eeboard\includes\eeb_login.php 头部文件
 
