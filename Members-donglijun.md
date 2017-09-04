@@ -12,6 +12,8 @@
     * 文章详情页优化
     * 解决爱板论坛头像同步问题
     * 整理运维文档
+    * 解决个人开发环境难以建立、开发和QA环境难以维护的问题
+    * 解决爱板网链接随机跳主页的问题
 
 # Log Book
 
@@ -19,8 +21,6 @@
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 合并`primary-donglijun`分支到`primary`，并上线新版本
 * 部门例会
-
----
 
 #### 2017/09/01
 * UI新同事入职
