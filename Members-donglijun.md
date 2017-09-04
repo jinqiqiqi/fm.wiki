@@ -15,9 +15,14 @@
 
 # Log Book
 
-#### 2017/09/01
+#### 2017/09/04
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
     * 合并`primary-donglijun`分支到`primary`，并上线新版本
+* 部门例会
+
+---
+
+#### 2017/09/01
 * UI新同事入职
     * 开通必要权限
     * 介绍工作环境和规范
