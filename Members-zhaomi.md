@@ -1,5 +1,10 @@
 **[>返回成员列表](Members)**
 
+#### 2017/09/04
+* 经验频道改版，开始进行，开分支experience-gaiban20170901 【20%】（5.5）
+  * 已修改经验文章详情页下方的评论样式，其中回复需要加@“评论人”，文章详情页需要加相关推荐文章，需要星宇配合调用；
+  * 已修改经验头部手机端样式，要求和爱板首页手机端相同，因为是不同环境搭建的，所以只能使用隐藏div的方式实现；
+
 #### 2017/09/01
 
 * moore8/yl/cirmall 添加头部fpga的logo,已确认fpga的谷歌分析链接的需求(http://www.stepfpga.com/?utm_campaign=dianzixinxigang&amp;utm_medium=navi&amp;utm_source=cirmall&amp;utm_content=stepfpga&amp;utm_term=stepfpga),其中source需要根据来源站相应修改 ,已经提交到github,跟新到测试环境，并新建了分支， 等待测试  【80%】（6h）
