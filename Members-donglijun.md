@@ -35,7 +35,7 @@
             * 登录授权后，会要求绑定与非账号
             * 没有找到管理绑定关系的入口
     * 优化需求
-        * 
+* 开发环境优化方案调研
 
 #### 2017/09/04
 * 继续[主站文章详情页性能优化](/eefocus/deploy/wiki/Article-Module-Performance-Optimization)
