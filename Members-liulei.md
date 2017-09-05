@@ -7,3 +7,4 @@
 * [2017-09-05推荐系统笔记（二）reccon引擎](https://github.com/ray1121/My-Blog/wiki/基于Nodejs-Redis-reccon推荐引擎的推荐系统总结)
 基于Nodejs-Redis-reccon推荐引擎的推荐系统总结
 * [2017-09-05  recommender模块](https://github.com/ray1121/My-Blog/wiki/推荐系统相关的node第三方处理模块)  实现几种主流推荐算法的node模块，算法使用C++编写提供JS接口
+* [2017-09-05  ger模块](https://github.com/grahamjenson/ger)   可裁剪性强
