@@ -4,3 +4,5 @@
 ## 推荐系统相关
  [2017-09-04推荐系统总结笔记（一）](https://github.com/ray1121/My-Blog/wiki/推荐系统知识调研总结1)
 下一步将着重调研豆瓣的推荐系统实现方式，以及一些基于标签的推荐系统
+[2017-09-05推荐系统笔记（二）reccon引擎](https://github.com/ray1121/My-Blog/wiki/基于Nodejs-Redis-reccon推荐引擎的推荐系统总结)
+基于Nodejs-Redis-reccon推荐引擎的推荐系统总结
