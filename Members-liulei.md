@@ -6,3 +6,4 @@
 下一步将着重调研豆瓣的推荐系统实现方式，以及一些基于标签的推荐系统
 * [2017-09-05推荐系统笔记（二）reccon引擎](https://github.com/ray1121/My-Blog/wiki/基于Nodejs-Redis-reccon推荐引擎的推荐系统总结)
 基于Nodejs-Redis-reccon推荐引擎的推荐系统总结
+* [2017-09-05  recommender模块](https://github.com/ray1121/My-Blog/wiki/recommender模块)  实现几种主流推荐算法的node模块，算法使用C++编写提供JS接口
