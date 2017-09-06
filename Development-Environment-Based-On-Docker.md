@@ -1,4 +1,10 @@
 ### 参考资料
+* [Docker运维之最佳实践](http://geek.csdn.net/news/detail/191112)
+* [Docker多容器连接-以Nginx+PHP为例](http://www.ituring.com.cn/article/199033?utm_source=tuicool)
+* [对PHP项目在Docker上运行的一些探索](https://segmentfault.com/a/1190000004464865)
+* [Docker在PHP项目开发环境中的应用](http://www.lmyw.net.cn/?p=1037)
+* [Docker部署WordPress LNMP(Nginx PHP MySQL)环境实践](https://yq.aliyun.com/articles/69584)
+* [Docker搭建可一键部署的多域名LNMP环境](https://www.awaimai.com/2120.html)
 
 ### Docker基础命令
 ```
