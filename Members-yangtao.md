@@ -1,6 +1,34 @@
 **[>返回成员列表](Members)**
 
 # Log Book 
+#### 2017/09/07
+* 2017mouser大赛立即报名完善功能（30%）
+    * 个人报名表单判断功能晚上，团队报名表单逐步制作
+    * 选择开发平台内容填充，由四大类新增为五大类 
+
+* 2017年最新手机号码号段及座机验证
+```
+jQuery.validator.addMethod("phone", function(value, element) {
+  var phone_no = /^(0|86|17951)?(13[0-9]|14[5678]|15[0-9]|166|17[0135678]|18[0-9]|19[89])[0-9]{8}$/;
+  var tel_no = /^\d{3}-\d{8}|\d{4}-\d{7}$/; //电话号码格式010-12345678
+  return this.optional(element) || (phone_no.test(value) || tel_no.test(value));
+});
+
+```
+* 座机验证
+
+```
+ jQuery.validator.addMethod("telNumber", function(value, element) {
+    var tel_no = /\d{3}-\d{8}|\d{4}-\d{7}/;
+    return this.optional(element) || tel_no.test(value);
+  });
+
+```
+* 主站活动跳转登录页面设置 
+```
+location.href = '/saml/index/login/?redirect=http://www.eefocus.com/activity/mouser2017_contest/signup';
+
+```
 #### 2017/09/06
 * 2017mouser大赛 
     * 三大类之间切换功能已实现，使用了Bootstrap中的[标签Tab](http://www.runoob.com/bootstrap/bootstrap-tab-plugin.html)插件，重新书写了样式
