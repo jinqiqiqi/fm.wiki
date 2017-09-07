@@ -1,6 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/9/6
+* bom2buy兼容性测试 Safari in OS X
+* 前端将首页从webpack里面移出来了，测试网站，提交bug至github
+* 看新功能微信登录的UI设计图
+
 #### 2017/9/5
 * bom2buy兼容性测试，IE11
 * 自动化资料搜索整理
