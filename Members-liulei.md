@@ -8,3 +8,5 @@
 基于Nodejs-Redis-reccon推荐引擎的推荐系统总结
 * [2017-09-05  recommender模块](https://github.com/ray1121/My-Blog/wiki/推荐系统相关的node第三方处理模块)  实现几种主流推荐算法的node模块，算法使用C++编写提供JS接口
 * [2017-09-05  ger模块](https://github.com/grahamjenson/ger)   可裁剪性强
+
+* [2017-09-06至2017-09-08]  熟悉Node8.4.0最新官方文档API,了解两大基于node的web框架（express，koa）的不同，熟悉python语法和基本功能，补充网络方面相关知识同源限制以及跨域数据请求访问相关方式方法
