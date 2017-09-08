@@ -1,6 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/9/8
+* bom2buy 兼容性测试继续测试
+* bom2buy注册登录页面测试用例更新
+* js学习
+
 #### 2017/9/7
 * bom2buy 复测前端首页的bug，并且测试首页bom显示的数据，发现首页显示的具体数据和bomlist页面的数据不一致，有待查找与原因
 * bom2buy兼容性测试 IE10 in windows7，提交bug
