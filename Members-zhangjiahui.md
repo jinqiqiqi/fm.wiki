@@ -1,6 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/9/7
+* bom2buy 复测前端首页的bug，并且测试首页bom显示的数据，发现首页显示的具体数据和bomlist页面的数据不一致，有待查找与原因
+* bom2buy兼容性测试 IE10 in windows7，提交bug
+* bom2buy后台兼容性测试 IE11 in windows7，提交bug
+
 #### 2017/9/6
 * bom2buy兼容性测试 Safari in OS X
 * 前端将首页从webpack里面移出来了，测试网站，提交bug至github
