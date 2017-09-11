@@ -12,4 +12,4 @@
 * [2017-09-06至2017-09-08]  熟悉Node8.4.0最新官方文档API,了解两大基于node的web框架（express，koa）的不同，熟悉python语法和基本功能，补充网络方面相关知识同源限制以及跨域数据请求访问相关方式方法
 
 * [2017-09-11 Node与Python协同开发的方法总结](https://github.com/ray1121/My-Blog/wiki/Node与Python协同开发的方法总结)
-* [2017-09-11 豆瓣相关推荐实际案例](https://github.com/ray1121/My-Blog/wiki/豆瓣推荐案例)
+* [2017-09-11 豆瓣相关推荐实际案例](https://github.com/ray1121/My-Blog/wiki/豆瓣推荐案例)  用户个性化推荐单独拿出来做了一个“豆瓣猜”
