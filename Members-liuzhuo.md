@@ -1,6 +1,9 @@
 **[>返回成员列表](Members)**
 #### 2017/09/11
 * 爱板Mouser活动BUG修改
+* 注册系统发邮件代码查询
+  * 已经找到代码位置：/usr/module/user/src/Controller/Front/RegisterController 565行处
+  * 准备在发送失败的位置，增加一个向数据库添加的操作
 
 #### 2017/09/08
 * 爱板商城Mouser专区显示未上架板卡问题
