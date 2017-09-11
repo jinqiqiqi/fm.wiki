@@ -17,12 +17,22 @@
 
 # Log Book
 
+#### 2017/09/11
+* 部门例会
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+
+---
 
 #### 2017/09/07
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * GitHub仓库有很多利用分支做仓库的用例，难以平衡开发便利性和部署便利性，需要取舍或者寻求更优方案
+* 电路城优化改版讨论
+    * 提出了少量功能点改进，一些移动端优化意见
+    * 等运营内部继续讨论改版需求，再确定改版范围和力度
 
 #### 2017/09/06
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 寻找基于Docker的实践案例做参考
 
 #### 2017/09/05
 * 分析业务部门**优化注册和登录流程**的需求
