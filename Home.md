@@ -14,6 +14,7 @@
 * [入职指南](Getting-Started-Guide)
 * [例会](Weekly-Meetings)
 * __[Documenting Plan](Documenting-Plan)__
+* [知识分享](Knowledge-Sharing)
 
 # 开发
 * 项目列表
