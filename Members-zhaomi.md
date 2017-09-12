@@ -1,5 +1,17 @@
 **[>返回成员列表](Members)**
 
+#### 2017/09/12
+* 主站pc端缩放样式调试 【95%】（3.5）
+  * 主站样式修改会涉及主站首页，博客页，博客内页，以及文章系统（需要切换到article分支）
+  * 本次修改顺便解决了之前线上的一个遗留问题，article主页的搜索框消失的问题
+* 表单模板样式调整 【5%】（3.5） 一共有20~30个模板，需要一个一个调试
+  * 229/233  --》leads notification   
+  * 239  --》eeboard forum leads notification
+  * 模板地址--
+    * D:\GIT\deploy\usr\custom\module\survey\template\front\survey\
+    * D:\GIT\deploy\usr\module\survey\template\front\survey
+
+
 #### 2017/09/11
 * 经验频道改版 【95%】（5.5）
   * https://github.com/eefocus/eeboard/commit/02584932bf80029a4163f34fdac3629b5e6dc7ef
