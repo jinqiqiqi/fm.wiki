@@ -1,4 +1,11 @@
 **[>返回成员列表](Members)**
+#### 2017/09/12
+* OpnenHW附件下载IE浏览器中文乱码问题
+  * 解决方案为在系统download-helper里面添加针对IE浏览器的修改
+  * OpenHW的GIT代码，跟线上结构不同，目前尚不知原因
+* 新建4个表单包括摩尔吧 爱板 社区
+* 记录关于后台创建表单的[wiki](https://github.com/eefocus/deploy/wiki/%E8%A1%A8%E5%8D%95)
+
 #### 2017/09/11
 * 爱板Mouser活动BUG修改
 * 注册系统发邮件代码查询
