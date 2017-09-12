@@ -3,6 +3,7 @@
 * 泰克新示波器的申请试用新需求测试（线上查看）
 * 2017Mouser线上活动测试（已上线）（**提出新需求，待测**）
 * 爱板经验频道PC端+移动端优化改版测试（已测完一轮，问题记在git上，需要下一轮测试）
+* 设置Chrome开启Flash  https://github.com/eefocus/DevOps/wiki/Chrome%E5%BC%80%E5%90%AFflash
 #### 2017/09/11
 * 例会
 * 2017Mouser线上活动测试（遗留一些样式的小问题）
