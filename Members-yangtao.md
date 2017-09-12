@@ -1,6 +1,15 @@
 **[>返回成员列表](Members)**
 
 # Log Book 
+#### 2017/09/12
+* 2017Mouser大赛修复完毕，已上线
+    * [大赛首页](http://www.eefocus.com/activity/mouser2017_contest/)、[开发平台](http://www.eefocus.com/activity/mouser2017_contest/develop)、[立即报名](http://www.eefocus.com/activity/mouser2017_contest/signup)
+    * 兼容IE8样式
+    * 新增在个人信息或团队信息触发时判断是否登录
+    * 需求更改
+    
+* 2017Mouser大赛移动端
+    * 大赛首页（100%）
 #### 2017/09/11
 * 2017mouser大赛测试、修改bug
     * 完善 _开发平台_ 、 _参赛项目信息_ 的数据交互功能
