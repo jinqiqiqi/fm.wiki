@@ -2,6 +2,16 @@
 
 # Log Book
 
+#### 2017/09/13
+* mouser数据抓取（完成）
+    * 抓取IP失效，批量获取代理IP，抓取105条数据大概用了200个代理IP
+* 修复 moore8 讲师收益未计算的bug
+* 微信登录（完成）
+    * 微信认证通过，测试redirect_uri错误
+    * 授权回调域必须配置完整域名 sso.eefocus.com
+    * 目前绑定关系表只保存了 open_id，is_bind字段的功能未实现
+    * 上线流程：去除手机微信登录按钮，修改config/oauth.php
+
 #### 2017/09/12
 * D5 参考设计、[TI PDF 链接更新](https://github.com/eefocus/datasheet5/wiki/ti-pdf-update)
 * mouser数据抓取（进行中，代理抓取速度较慢）
