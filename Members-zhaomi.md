@@ -1,5 +1,33 @@
 **[>返回成员列表](Members)**
 
+#### 2017/09/13
+* leads表单bug修复调整【6%】（4.5）
+```
+var _continue = function() {
+    var aq_lockmask = document.getElementById("aq_lockmask");
+    var aq_outside_myform = document.getElementById("aq_outside_test");
+    aq_lockmask.parentNode.removeChild(aq_lockmask);
+    aq_outside_myform.parentNode.removeChild(aq_outside_myform);
+
+    iframe_url = '';
+    alert("表单提交完成，这里可以加一些提示信息~");
+}
+
+var url="http:\/\/www.eefocus.com\/surveys\/239?source=www.eefocus.com&uid=3295824&redirect=http%3A%2F%2Fwww.eefocus.com%2Factivity%2Ftektronix%2Fcusredirect&token=98fd931fa099a342c5f144fa7a19fc20&time=1505268200&type=iframe";
+//new
+aq_iframe_phone_create({
+  id:"test",  //这里的id是可以设置的，在_continue方法里可以关掉对应的窗口
+  url:url,
+  isScroll:"yes",
+  closeR:"0",
+});
+
+```
+* 经验频道的bug修复 【95%】（2.5）
+
+
+
+
 #### 2017/09/12
 * 主站pc端缩放样式调试 【95%】（3.5）
   * 主站样式修改会涉及主站首页，博客页，博客内页，以及文章系统（需要切换到article分支）
