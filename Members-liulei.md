@@ -16,3 +16,4 @@
 * [2017-09-11 豆瓣相关推荐实际案例](https://github.com/ray1121/My-Blog/wiki/豆瓣推荐案例)  用户个性化推荐单独拿出来做了一个“豆瓣猜”
 
 * [2017-09-12 Node中文分词包](https://www.npmjs.com/package/nodejieba) 
+* [2017-09-13 关于自动化工具gulp的一篇很好的文章](http://www.cnblogs.com/2050/p/4198792.html)
