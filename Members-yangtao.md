@@ -1,6 +1,14 @@
 **[>返回成员列表](Members)**
 
 # Log Book 
+#### 2017/09/13
+* 2017Mouser大赛移动端
+    * 开发平台（100%）
+    * 立即报名（90%）
+* 2017Mouser大赛，优化弹出框，新增关闭、确认按钮
+* Mouser线下活动抽奖插件制作
+    * 之前已制作完毕，只需要更换奖品图片即可
+
 #### 2017/09/12
 * 2017Mouser大赛修复完毕，已上线
     * [大赛首页](http://www.eefocus.com/activity/mouser2017_contest/)、[开发平台](http://www.eefocus.com/activity/mouser2017_contest/develop)、[立即报名](http://www.eefocus.com/activity/mouser2017_contest/signup)
