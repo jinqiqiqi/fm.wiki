@@ -63,6 +63,16 @@ docker push
 #### 删除所有镜像
 `docker rmi $(docker images -q)`
 
+#### 以交互模式启动一个容器
+`docker run -it <image> /bin/bash`
+
+#### 登录一个已经运行的容器
+```
+docker inspect --format "{{ .State.Pid }}" <container-id>
+
+nsenter --mount --uts --ipc --net --pid --target $PID
+```
+
 ### Dockerfile
 
 ```
