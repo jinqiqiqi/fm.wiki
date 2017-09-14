@@ -46,7 +46,7 @@ docker pull
 docker push
 ```
 
-### 常用操作
+### Docker常用操作
 
 #### 获取容器IP
 `docker inspect id | grep IPAddress | cut -d '"' -f 4`
@@ -78,3 +78,13 @@ EXPOSE
 ENTRYPOINT
 CMD
 ```
+
+### 需要解决的问题
+* 简化开发和测试环境的部署
+* 隔离网站环境
+    * Web服务器 - Nginx/Apache
+    * 应用环境 - PHP/NodeJS
+    * 数据库 - MySQL/Redis
+    * 缓存 - Memcache
+    * 索引 - Sphinx
+    * 存储 - NFS
