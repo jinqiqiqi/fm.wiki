@@ -18,8 +18,9 @@ var url="http:\/\/www.eefocus.com\/surveys\/239?source=www.eefocus.com&uid=32958
 aq_iframe_phone_create({
   id:"test",  //这里的id是可以设置的，在_continue方法里可以关掉对应的窗口
   url:url,
-  isScroll:"yes",
-  closeR:"0",
+  isScroll:"no",  //iframe是否滚动，默认是no
+  closeR:"0",    //关闭按钮的right值，默认是15px
+  iframeH:"1000px",  //iframe的高度，默认是100%
 });
 
 ```
