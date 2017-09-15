@@ -17,3 +17,5 @@
 
 * [2017-09-12 Node中文分词包](https://www.npmjs.com/package/nodejieba) 
 * [2017-09-13 关于自动化工具gulp的一篇很好的文章](http://www.cnblogs.com/2050/p/4198792.html)
+
+* 2017-09-14 至 2017-09-15 搭建好了推荐系统的基本web骨架       熟悉redis  
