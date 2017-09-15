@@ -102,3 +102,7 @@ CMD
     * 缓存 - Memcache
     * 索引 - Sphinx
     * 存储 - NFS
+
+### 构建第一个镜像
+#### 参考
+[PHP image in Docker Store](https://store.docker.com/images/php?tab=description)
