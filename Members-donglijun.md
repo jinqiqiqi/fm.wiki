@@ -17,6 +17,12 @@
 
 # Log Book
 
+
+#### 2017/09/14
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+* 面试
+    * 产品经理x1（有一定设计经验，较腼腆，待定备选）
+
 #### 2017/09/14
 * 筛选简历
 * 调研`meetup.com`
