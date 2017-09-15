@@ -1,6 +1,27 @@
 **[>返回成员列表](Members)**
 
+# TODO List
+* fpga抽奖
+* 爱板资料下载优化
+* QQ机器人
+* 短信自动提醒/通知功能
+* stepfpga改版
+
 # Log Book
+
+#### 2017/09/15
+* QQ机器人自动应答测试
+* 用户系统短信模块添加SendCloud支持（注册、修改密码、绑定/解绑手机）
+    * SendCloud账号需要企业认证，已让微微进行认证
+    * 短信签名（与非网）审核完成
+    * 短信模板，验证码模板审核通过
+    * SendCloud 短信以及语音发送部分代码已完成，待调试
+
+#### 2017/09/14
+* D5 TI链接浏览器中跳转过程看不到doubleclick，运营那边需要给客户证明
+    * php get_headers 方法无法获取头部，服务器做了屏蔽
+    * 通过 wget --debug http://www.datasheet5.com/ihs/NE555P/21286892/TI 获取整个跳转过程截图作为证明
+* [QQ机器人](https://github.com/eefocus/datasheet5/wiki/QQ%E6%9C%BA%E5%99%A8%E4%BA%BA) 调研测试
 
 #### 2017/09/13
 * mouser数据抓取（完成）
