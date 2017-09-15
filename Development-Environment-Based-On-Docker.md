@@ -67,11 +67,15 @@ docker push
 `docker run -it <image> /bin/bash`
 
 #### 登录一个已经运行的容器
-```
-docker inspect --format "{{ .State.Pid }}" <container-id>
-
-nsenter --mount --uts --ipc --net --pid --target $PID
-```
+* Docker 1.3+
+    ```
+    docker exec -it CONTAINER_NAME /bin/bash
+    ```
+* Linux
+    ```
+    $PID=$(docker inspect --format '{{ .State.Pid }}' <container-id>)
+    nsenter --mount --uts --ipc --net --pid --target $PID
+    ```
 
 ### Dockerfile
 
