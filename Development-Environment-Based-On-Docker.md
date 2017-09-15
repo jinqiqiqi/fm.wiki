@@ -67,6 +67,7 @@ docker push
 `docker run -it <image> /bin/bash`
 
 #### 登录一个已经运行的容器
+[How to Use Docker on OS X: The Missing Guide](https://www.viget.com/articles/how-to-use-docker-on-os-x-the-missing-guide)
 * Docker 1.3+
     ```
     docker exec -it CONTAINER_NAME /bin/bash
@@ -105,4 +106,4 @@ CMD
 
 ### 构建第一个镜像
 #### 参考
-[PHP image in Docker Store](https://store.docker.com/images/php?tab=description)
+* [PHP image in Docker Store](https://store.docker.com/images/php?tab=description)
