@@ -1,6 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/09/16（加班4h）
+* 2017Mouser大赛增加公告[后台](http://www.eefocus.com/activity/mouser2017_contest/backstage)页面 
+    * 后台可编辑标题、链接；一条一回车，每条相对应
+    * 点击提交即可保存，保存之后刷新页面，已存字段仍旧保留
+    * 首页展示，有公告则展示，无则隐藏
 #### 2017/09/15
 * 2017Mouser大赛移动端修改、上线
 * 初次接触[Atom](http://www.jianshu.com/p/b4c8479cfaa5)编译器，感觉良好
