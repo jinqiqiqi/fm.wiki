@@ -1,6 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/09/18
+* 2017Mouser大赛增加公告后台页面
+    * 测试修改，已上线
+* 半导体大赛中文版需求更改
+***
 #### 2017/09/16（加班4h）
 * 2017Mouser大赛增加公告[后台](http://www.eefocus.com/activity/mouser2017_contest/backstage)页面 
     * 后台可编辑标题、链接；一条一回车，每条相对应
