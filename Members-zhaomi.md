@@ -13,9 +13,11 @@
    custom-notification     这款有个验证的插件，错误了会弹个框出来的，手机端的话，没填的会自动定位到没填的框中。不带小红点的，这个表单的开始时间和结束时间选项不出来，可能有问题
    eeboard plunify notification   带小红点滚动条的 头部带胶带纸条的，这个胶条移动端我给隐藏了，占地方
 
-```
+  ```
+
 *  调用还是简单点的好
-```
+
+  ```
 var _continue = function() {
     var aq_lockmask = document.getElementById("aq_lockmask");
     var aq_outside_myform = document.getElementById("aq_outside_test");
@@ -35,7 +37,7 @@ aq_iframe_phone_create_zm({
   // iframeH:"1000px",  //iframe的高度，默认是100%
 });
 
-```
+  ```
 
 
 #### 2017/09/20
