@@ -5,6 +5,7 @@
 * 测试bom2buy前台各处文章文字样式问题，提交wish list
 * 总结了一个之前优化的几个问题提交wish list
 * 部署测试yudong修改的bug
+* 学习途中偶遇问题：[ColorPicker 在sublime中的快捷键不可用](http://www.jianshu.com/p/6268e835d289)
 
 #### 2017/9/20
 * 测试bom2buy前台添加的分销商信息的功能，提交bug
