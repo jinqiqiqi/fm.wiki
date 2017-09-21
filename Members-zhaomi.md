@@ -1,5 +1,19 @@
 **[>返回成员列表](Members)**
 
+#### 2017/09/21
+* 表单外框调用js方法调整，昨天的两个问题已经修复。明天需要确认一下已修改的模板是否影响pc端原本的样子 【90%】  7
+  * 跟刘卓确认了一下，现在使用的模板只有带notification后缀的，一共7个模板，如下
+  ```
+   主题要选eefocus  这样才能在调用的时候去掉模板本身的头和尾
+   eeboard forum leads notification  比较丑的，必填红心在右边的
+   http notification      很简单的那款，必填红点在左边的
+   leads notification   带小红点滚动条的，移动端，小于737宽度则不调用这个红点的插件，高度100%
+   zhuzhan-horizontal-notification  比较简单的表单，带一条虚线的
+   eeboard-horizontal-notification   带蓝色标签的模板，常用作爱板调查表单用，单选多选可以预定义
+   custom-notification     这款有个验证的插件，错误了会弹个框出来的，手机端的话，没填的会自动定位到没填的框中。不带小红点的，这个表单的开始时间和结束时间选项不出来，可能有问题
+   eeboard plunify notification   带小红点滚动条的 头部带胶带纸条的，这个胶条移动端我给隐藏了，占地方
+  ```
+
 
 #### 2017/09/20
 
