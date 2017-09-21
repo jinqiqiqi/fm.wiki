@@ -12,6 +12,26 @@
    eeboard-horizontal-notification   带蓝色标签的模板，常用作爱板调查表单用，单选多选可以预定义
    custom-notification     这款有个验证的插件，错误了会弹个框出来的，手机端的话，没填的会自动定位到没填的框中。不带小红点的，这个表单的开始时间和结束时间选项不出来，可能有问题
    eeboard plunify notification   带小红点滚动条的 头部带胶带纸条的，这个胶条移动端我给隐藏了，占地方
+   调用还是简单点的好
+   var _continue = function() {
+    var aq_lockmask = document.getElementById("aq_lockmask");
+    var aq_outside_myform = document.getElementById("aq_outside_test");
+    aq_lockmask.parentNode.removeChild(aq_lockmask);
+    aq_outside_myform.parentNode.removeChild(aq_outside_myform);
+
+    iframe_url = '';
+    alert("表单提交完成，这里可以加一些提示信息~");
+}
+var url="http:\/\/www.eefocus.com\/surveys\/240?source=www.eefocus.com&uid=3004339&redirect=http%3A%2F%2Fwww.eefocus.com%2Factivity%2Ftektronix%2Fcusredirect&token=3c6a033f75a0c302605d4c186d168e53&time=1505893489&type=iframe";
+
+aq_iframe_phone_create_zm({
+  id:"test", //这里的id是可以设置的，在_continue方法里可以关掉对应的窗口
+  url:url,
+  // isScroll:"no",  //iframe是否滚动，默认是no
+  // closeR:"0",    //关闭按钮的right值，默认是15px
+  // iframeH:"1000px",  //iframe的高度，默认是100%
+});
+
   ```
 
 
