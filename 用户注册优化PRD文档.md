@@ -43,3 +43,4 @@
 激活成功后在提示页面停留3S，用户也可自己点击返回与非网。
 5. 添加添加职位描述
 6. 服务条款：默认为勾选状态，不勾选无法完成注册。
+![3](https://user-images.githubusercontent.com/28645779/30738783-c7af7324-9fbd-11e7-8cad-cebf598afadb.png)
