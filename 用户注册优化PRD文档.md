@@ -17,15 +17,17 @@
 ### 产品流程图
 ![-](https://user-images.githubusercontent.com/28645779/30738260-1f5a0ac8-9fbc-11e7-8f61-49d4c8f521c4.jpg)
 ### 产品框架图
+![default](https://user-images.githubusercontent.com/28645779/30738570-1ee9dbb2-9fbd-11e7-9335-228eb04c23a1.png)
 
 ### 功能更改描述-登录
 1. 触发输入框时，发光的颜色改为红色
 2. 手机版第一次需登录，以后均默认为自动登录；
 3. 登录信息未完善时，登录按钮为不可点击状态；
-<br>如图
+![1](https://user-images.githubusercontent.com/28645779/30738581-290b0558-9fbd-11e7-9904-13bd944b93d7.png)
+
 4. 添加微信授权登录：
 点击微信icon，跳转至授权页面，点击确认登录，授权成功，进入与非网
-<br>如图
+![2](https://user-images.githubusercontent.com/28645779/30738583-2acd2dc6-9fbd-11e7-929a-1bce4f693f0c.png)
 
 ### 功能更改描述-登录
 
