@@ -2,7 +2,7 @@
 
 #### 20170922
    * 检查各个模板的pc端是否受到此次修改的影响【100%】4h
-     * 给每个页面上添加一个回滚到顶部的按钮，本来准备在js里添加的，可是发现多层嵌套之后比较难找到document的滚动条值，放到模板里后也只能使用锚点的方式做回滚  2h
+     * 给每个页面上添加一个回滚到顶部的按钮，本来准备在js里添加的，可是发现多层嵌套之后比较难找到document的滚动条值，放到模板里后也只能使用锚点的方式做回滚  【100%】3h
    *  整理之前的规范 
  *  来源：http://www.jianshu.com/p/72e318848de8
  *  1.https://github.com/sivan/javascript-style-guide/blob/master/es5/README.md#types
