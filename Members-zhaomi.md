@@ -1,5 +1,16 @@
 **[>返回成员列表](Members)**
 
+#### 20170922
+   * 检查各个模板的pc端是否受到此次修改的影响【100%】4h
+     * 给每个页面上添加一个回滚到顶部的按钮，本来准备在js里添加的，可是发现多层嵌套之后比较难找到document的滚动条值，放到模板里后也只能使用锚点的方式做回滚  2h
+   *  整理之前的规范 
+ *  来源：http://www.jianshu.com/p/72e318848de8
+ *  1.https://github.com/sivan/javascript-style-guide/blob/master/es5/README.md#types
+ *  2.https://standardjs.com/rules-zhcn.html
+ *  3.https://github.com/rwaldron/idiomatic.js/tree/master/translations/zh_CN   大牛编写
+ *  4.https://contribute.jquery.org/style-guide/js/#linting     jquery 规范
+
+
 #### 2017/09/21
 * 表单外框调用js方法调整，昨天的两个问题已经修复。明天需要确认一下已修改的模板是否影响pc端原本的样子 【90%】  7
   * 跟刘卓确认了一下，现在使用的模板只有带notification后缀的，一共7个模板，如下
