@@ -1,13 +1,25 @@
 **[>返回成员列表](Members)**
 
 # TODO List
-* fpga抽奖
 * 爱板资料下载优化
 * QQ机器人
 * 短信自动提醒/通知功能
 * stepfpga改版
 
 # Log Book
+
+#### 2017/09/22
+* 万人fpga大赛添加我的中奖列表，修改抽奖次数更新bug
+* 数据平台PI后台
+    * 数据处理流程
+        * Collection 从数据源获取数据
+        * Preprocess 处理数据源得到的数据
+        * Business 处理完的数据映射到数据中心统计表中，基本都在business edm表中
+    * 任务：绑定数据来源与目标，配置字段映射关系，更新数据（即数据数理操作：Collection、Preprocess、Business）
+    * 模型实例：对应数据处理流程中三种模式的处理实例
+    * 数据来源：数据库或远程日志文件（目前只有针对老系统edm的处理：stat.local.eefocus.com）
+* 31开发环境更新了account和sso代码后报错
+    * 调试后发现缺少配置文件
 
 #### 2017/09/21
 * 爱板相关阅读显示问题
