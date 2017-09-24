@@ -12,6 +12,11 @@
     * 我们需要五倍的展示量来获得期待的点击量
     * 看了下7-9月确实impressions有涨，但是clicks稳定
     * 继续详查user agent各种。
+* 大概想了下docker测试环境的大概架构
+    * 整合jenkins+github+docker
+    * 开发人员每次push到自己的一个github分支上，触发jenkins，jenkins在测试环境新建一个docker image，分支删除时销毁image。这样多个开发者就可以在测试环境运行不同的分支代码。
+    * 细节待定。
+    * 一些共享内容：数据库（独立or共享？），配置文件，缓存等等，如何处理。
 
 #### 2017/09/21
 * eeboard服务器不太稳定
