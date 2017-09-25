@@ -1,7 +1,7 @@
 **[>返回成员列表](Members)**
 #### 2017/09/22
 * 完善登录注册优化PRD文档
-   *地址：ttps://github.com/eefocus/DevOps/wiki/%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C%E4%BC%98%E5%8C%96PRD%E6%96%87%E6%A1%A3
+   * 地址：ttps://github.com/eefocus/DevOps/wiki/%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C%E4%BC%98%E5%8C%96PRD%E6%96%87%E6%A1%A3
 * 补全登录注册优化的忘记密码页面
 
 #### 2017/09/21
