@@ -1,15 +1,11 @@
 **[>返回成员列表](Members)**
 
-#### 20170922
-   * 检查各个模板的pc端是否受到此次修改的影响【100%】4h
-     * 给每个页面上添加一个回滚到顶部的按钮，本来准备在js里添加的，可是发现多层嵌套之后比较难找到document的滚动条值，放到模板里后也只能使用锚点的方式做回滚  【100%】3h
-   *  整理之前的规范 
- *  来源：http://www.jianshu.com/p/72e318848de8
- *  1.https://github.com/sivan/javascript-style-guide/blob/master/es5/README.md#types
- *  2.https://standardjs.com/rules-zhcn.html
- *  3.https://github.com/rwaldron/idiomatic.js/tree/master/translations/zh_CN   大牛编写
- *  4.https://contribute.jquery.org/style-guide/js/#linting     jquery 规范
-
+#### 20170925
+   * 例会  1.5
+     * 例会关键词 ： 感兴趣的课题；质疑运营的需求； 网站大规模改版
+   * 表单整体上线，自测是否影响线上活动，只要把主站host配成0.5，调用的表单模板就可以是测试环境的模板了。目前把修改的js暂时放在了oe ---->source/assets/js/aq_iframe_phone.js  中，命名为aq_iframe_phone_create(data),想当于重写了涛涛之前的那个方法，保留了原始方法q_iframe_create(data)-->(查看目前大部分活动都调用这个方法)【100%】4
+   * 爱板经验频道首页幻灯片要求带滑动效果  【100%】1.5
+    
 
 #### 2017/09/21
 * 表单外框调用js方法调整，昨天的两个问题已经修复。明天需要确认一下已修改的模板是否影响pc端原本的样子 【90%】  7
