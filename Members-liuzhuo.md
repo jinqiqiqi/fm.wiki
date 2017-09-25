@@ -3,7 +3,7 @@
 * 与非主站博客BUG修改
   * 文件上传需要改成批量上传
 * 树莓派3活动表单修改
-* [主站Leads表单创建流程]记录(https://github.com/eefocus/deploy/wiki/Leads%E8%A1%A8%E5%8D%95%E5%88%9B%E5%BB%BA%E6%B5%81%E7%A8%8B)到wiki上
+* [主站Leads表单创建流程](https://github.com/eefocus/deploy/wiki/Leads%E8%A1%A8%E5%8D%95%E5%88%9B%E5%BB%BA%E6%B5%81%E7%A8%8B)记录到wiki上
 
 
 #### 2017/09/21
