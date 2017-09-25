@@ -2,6 +2,7 @@
 #### 待处理的问题
 * url.eefocus.com 通过user-agent进行判断防刷
 * 主站wiki记录
+* openx关于记录手机来源的问题
 
 
 #### 2017/09/22
