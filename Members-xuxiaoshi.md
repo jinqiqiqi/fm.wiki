@@ -9,6 +9,12 @@
     * 因为遭受ddos排查比较麻烦
     * 所有有对外ip的服务器都加进了cacti，开启了traffic相关的图。
     * 192.168.0.1 192.168.0.2 192.168.0.42 192.168.0.211
+* 重新开启ELK
+    * 为了方便排查eeboard日志量上升，服务器压力大的问题
+    * 修复了一些elk的问题
+    * 导入了7-9月的eeboard日志进elk
+    * 以后eeboard日志每天定时收录进elk
+    * http://kibana.eefocusops.com/ 配置host 61.155.217.124 kibana.eefocusops.com
 
 #### 2017/09/25
 * 早上技术部例会
