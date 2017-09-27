@@ -4,15 +4,14 @@
    * 主站移动端广告位提交测试，bug修复，提交github,等待运营那边准备好广告后上线 【100%】3
    * cirmall的编辑推荐列表和最新电路下载列表添加广告位，已上线 【100%】4
      * 涉及到数据的添加，管爷指导在home.js上可以添加对应路由的数据
-     ```
-       exports.circuitList = function(req, res) {
-       var user = req.user;
+```
+ exports.circuitList = function(req, res) {
+    var user = req.user;
     async.parallel([
         function(callback) {
             circuitLib.getFrontTopCircuits(user, config.homepage.topCircuit.count, callback);
         },
-        function(callback) {
-            circuitLib.getNewPurchaseCircuits(user, config.homepage.newPurchase.count, callback);
+        function(callback)  {circuitLib.getNewPurchaseCircuits(user,config.homepage.newPurchase.count,callback);
         },
         //获取D5的广告信息
         function(callback) {
@@ -24,7 +23,7 @@
             templateContentLib.getAllTemplatesData({}, callback);
         },
         // More Here
-    ], function(err, results) {
+     ], function(err, results) {
         if (err) {
             logger.error(err);
             return res.redirect('/error/500');
@@ -57,8 +56,7 @@
         }
     });
 }
-       
-     ```
+```
 #### 2017/09/26
    * 主站移动端广告位添加 【90%】7
      * 一般涉及到主站移动端的主要就是以下几个链接，涉及的分支有primary和article  , 此次修改使用的新的分支
