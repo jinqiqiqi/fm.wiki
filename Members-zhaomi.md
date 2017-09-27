@@ -1,6 +1,78 @@
 **[>返回成员列表](Members)**
 
-#### 20170925
+#### 2017/09/27
+   * 主站移动端广告位提交测试，bug修复，提交github,等待运营那边准备好广告后上线 【100%】3
+   * cirmall的编辑推荐列表和最新电路下载列表添加广告位，已上线 【100%】4
+     * 涉及到数据的添加，管爷指导在home.js上可以添加对应路由的数据
+     ```
+       exports.circuitList = function(req, res) {
+       var user = req.user;
+    async.parallel([
+        function(callback) {
+            circuitLib.getFrontTopCircuits(user, config.homepage.topCircuit.count, callback);
+        },
+        function(callback) {
+            circuitLib.getNewPurchaseCircuits(user, config.homepage.newPurchase.count, callback);
+        },
+        //获取D5的广告信息
+        function(callback) {
+            Ad.getAdKey({}, callback);
+        },
+        //results[3]
+        //获取页面模板
+        function(callback) {
+            templateContentLib.getAllTemplatesData({}, callback);
+        },
+        // More Here
+    ], function(err, results) {
+        if (err) {
+            logger.error(err);
+            return res.redirect('/error/500');
+        } else {
+            var topCircuits = results[0];
+            var newPurchaseCircuits = results[1];
+            var adKey = results[2];
+            var templates = results[3];  
+
+            var context = new Context(req);
+            var pageSize = context.getPageSize(); //每页显示数量
+            var pageIndex = context.getPageIndex();
+
+            circuitLib.getNewCircuitIds({user:user}, pageIndex, pageSize, function(err, objectSet) {
+                res.render('circuits/newCircuit', {
+                    title : "最新上传电路图-电路城",
+                    user : req.user,
+                    topCircuits : topCircuits,
+                    newPurchaseCircuits : newPurchaseCircuits,
+                    pagination : objectSet.pagination,
+                    pageurl : '/circuits/newCircuits/page/:page',
+                    latestCircuits: objectSet.items,
+                    //以下为新加参数
+                    ip: utils.getClientIp(req),  
+                    adKey : adKey,
+                    templates: templates,
+                });
+            })
+
+        }
+    });
+}
+       
+     ```
+#### 2017/09/26
+   * 主站移动端广告位添加 【90%】7
+     * 一般涉及到主站移动端的主要就是以下几个链接，涉及的分支有primary和article  , 此次修改使用的新的分支
+       * http://www.eefocus.com/article/m/
+         http://www.eefocus.com/sensor/m/list
+         http://www.eefocus.com/activity/m
+         http://www.eefocus.com/blog
+       * 需要配的host
+         192.168.0.5  asset.semidata.info   #文章系统的一些图片和样式
+         192.168.0.5   www.eefocus.com
+         更新样式需要后台发布资源    engine.eefocus.com、main.eefocus.com
+  
+
+#### 2017/09/25
    * 例会  1.5
      * 例会关键词 ： 感兴趣的课题；质疑运营的需求； 网站大规模改版
    * 表单整体上线，自测是否影响线上活动，只要把主站host配成0.5，调用的表单模板就可以是测试环境的模板了。目前把修改的js暂时放在了oe ---->source/assets/js/aq_iframe_phone.js  中，命名为aq_iframe_phone_create(data),想当于重写了涛涛之前的那个方法，保留了原始方法q_iframe_create(data)-->(查看目前大部分活动都调用这个方法)【100%】4
