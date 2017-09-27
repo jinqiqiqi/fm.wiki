@@ -14,7 +14,7 @@
 
 * 万人FPGA大赛新需求已更改，测试完毕【已上线】
     * 因为延长了活动时间，修改了活动时间，导航条的点击规则，新增弹窗告知，及活动公告修改
-    * 万人FPGA大赛公告后台链接 [http://www.eeboard.com/wp-content/themes/eeboard/api/fpga2017.php?act=notice&token=fpga2017exporttk]
+    * [万人FPGA大赛公告后台链接](http://www.eeboard.com/wp-content/themes/eeboard/api/fpga2017.php?act=notice&token=fpga2017exporttk)
 * 泰克新示波器的申请试用新需求1【已完成】
 #### 2017/09/25
 * 万人FPGA大赛抽奖页面测试修改
