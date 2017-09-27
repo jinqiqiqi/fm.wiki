@@ -2,6 +2,10 @@
 
 # Log Book
 
+#### 2017/09/27
+* 泰克新示波器的申请试用字段添加
+* 学习使用HTML5 [Canvas](https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial)
+    * 学习[HTML5跟随鼠标移动的雪花动画](http://wow.techbrood.com/fiddle/31775)
 #### 2017/09/26
 
 * [万人FPGA大赛抽奖](http://www.eeboard.com/fpga-lottery/) 页面【已上线】
