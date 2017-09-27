@@ -2,7 +2,10 @@
 
 #### 2017/09/27
    * 主站移动端广告位提交测试，bug修复，提交github,等待运营那边准备好广告后上线 【100%】3
+     * https://github.com/eefocus/deploy/commits/article-20170727
+     * https://github.com/eefocus/deploy/commits/primary-201707
    * cirmall的编辑推荐列表和最新电路下载列表添加广告位，已上线 【100%】4
+     * https://github.com/eefocus/cndzz/commit/cd5a85ffae377a736da29518e0ebf1ae5239f0ee
      * 涉及到数据的添加，管爷指导在home.js上可以添加对应路由的数据
 ```
  exports.circuitList = function(req, res) {
