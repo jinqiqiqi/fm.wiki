@@ -1,6 +1,23 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/09/28
+* 泰克新示波器【线下研讨会】准备制作
+    * 由于之前安装的PS、CC等打开设计稿直接报告无反应，强制关闭，遂在设计师的推荐下，安装最新款2017CC，删除之前所有的PS旧版本，也清除了相关注册表
+    * 优点：针对 window10 速度快，顺滑，功能强大，界面简洁，舒服；重点：速度快
+    * 缺点：强大功能的背后，就是性能的消耗；打开一个 130M 大小的设计稿，内存消耗竟可高达 1700M，对于8G内存，着实有些吃不消
+    * 总结：在不考虑内存的情况下，强烈推荐
+* HTML5 `canvas` 属性了解：
+    * [event.clientX](http://www.w3school.com.cn/jsref/event_clientx.asp) 事件属性返回当事件被触发时鼠标指针向对于浏览器页面（或客户区）的水平坐标
+    * [event.clientY](http://www.w3school.com.cn/jsref/event_clienty.asp) 事件属性返回当事件被触发时鼠标指针向对于浏览器页面（客户区）的垂直坐标
+    * [fillStyle](http://www.runoob.com/jsref/prop-canvas-fillstyle.html) 属性设置或返回用于填充绘画的颜色、渐变或模式
+    * [fillRect()](http://www.w3school.com.cn/tags/canvas_fillrect.asp) 方法绘制“已填色”的矩形。默认的填充颜色是黑色
+    * [clearRect()](http://www.w3school.com.cn/tags/canvas_clearrect.asp) 方法清空给定矩形内的指定像素
+    * [strokeStyle](http://www.runoob.com/tags/canvas-strokestyle.html) 属性设置或返回用于笔触的颜色、渐变或模式
+    * [sqrt()](http://www.w3school.com.cn/jsref/jsref_sqrt.asp) 方法可返回一个数的平方根。 
+    * [atan()](http://www.runoob.com/jsref/jsref-atan2.html) 方法可返回数字的反正切值
+* [HTML5 Particles.js移动节点粒子链](http://wow.techbrood.com/fiddle/36662)
+* [HTML5 Canvas粉尘态粒子引力效应动画特效](http://wow.techbrood.com/fiddle/36659)
 
 #### 2017/09/27
 * 泰克新示波器的申请试用字段添加
