@@ -4,6 +4,10 @@
 * DDOS解决方案，过程略过，或者以后再补。
 * 用了高防以后很多nginx层的ip限制失效，修复。
     * center.eefocus.com，设定有些页面只能公司访问，由于用了$remote_addr，读到了高防，尝试换成$http_x_forwarded_for。
+    * url.eefocus.com，照着center的逻辑加在了url里。
+* focussend发不出邮件
+    * 联系focussend技术客服，他们系统升级，全部换成webservice，我们还在用旧的smtp服务。
+    * 需要将我们的ip加入他们系统才能发送邮件。
 
 #### 2017/09/27
 * 遭受ddos攻击，寻找解决方案
