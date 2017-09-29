@@ -8,6 +8,14 @@
 |----|----|----|
 |zhuzhan-horizontal-notification|243|已找到|
 |eeboard-horizontal-notification|224|已找到|    
+  
+* **主站博客BUG修改及需求更新**  
+    *    主站博客的bug以及需求上线了,由于会影响线上的数据以及设计到后台的操作让运营帮忙线上确认了下，线上OK。  
+* **移动端广告位-安卓机浏览器广告过滤按钮开启的问题**  
+    *    主站的广告位在安卓机上显示不出来，整理下现状。[结果统计](https://github.com/eefocus/DevOps/wiki/%E5%AE%89%E5%8D%93%E6%9C%BA%E6%97%A0%E6%B3%95%E6%98%BE%E7%A4%BA%E5%B9%BF%E5%91%8A%E4%BD%8D%E8%AF%A6%E7%BB%86%E7%BB%9F%E8%AE%A1)  
+* **主站作者列表页**  
+    *    测试过程中发现，页面没有按需求将样式跟tag页保持一致，刘卓修改以后继续测试。
+    *    明天过来测试浏览器的兼容性以及手机兼容性。  
 
 #### 2017/09/28
 * **leads表单带notification部分模板上线**  
