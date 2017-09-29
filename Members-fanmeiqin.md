@@ -2,12 +2,12 @@
 
 #### 2017/09/28
 * **leads表单带notification部分模板上线**  
-    *    这两个没有找到使用地方表单的模板跟运营确认过了，其中有一个找到使用的页面了。[详细信息记载](https://github.com/eefocus/DevOps/wiki/%E6%B4%BB%E5%8A%A8%E8%A1%A8%E5%8D%95%E5%AF%B9%E5%BA%94%E7%9A%84%E8%A1%A8%E5%8D%95%E6%A8%A1%E6%9D%BF)    
+    *    这两个没有找到使用地方表单的模板跟运营确认过了，找到使用的页面了。[详细信息记载](https://github.com/eefocus/DevOps/wiki/%E6%B4%BB%E5%8A%A8%E8%A1%A8%E5%8D%95%E5%AF%B9%E5%BA%94%E7%9A%84%E8%A1%A8%E5%8D%95%E6%A8%A1%E6%9D%BF)    
   
 |使用模板|表单ID|使用|
 |----|----|----|
 |zhuzhan-horizontal-notification|243|已找到|
-|eeboard-horizontal-notification|224|未找到|    
+|eeboard-horizontal-notification|224|已找到|    
 
 #### 2017/09/28
 * **leads表单带notification部分模板上线**  
