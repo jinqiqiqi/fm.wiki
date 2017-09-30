@@ -1,6 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/09/30
+* 泰克新示波器之下研讨会【已上线】
+    * [百度地图API](http://api.map.baidu.com/lbsapi/creatmap/)，设置定位小图标的时候或许会出错（无法正常显示），直接在 js 函数 `createIcon(json) `替换掉图片的链接即可（前提是已设置相关icon）
+
+* 2017Mouser大赛之首页新增大赛评委
 
 #### 2017/09/29
 * 泰克新示波器[线下研讨会](http://www.eefocus.com/activity/Tektronix/seminar)制作【已申请测试】
