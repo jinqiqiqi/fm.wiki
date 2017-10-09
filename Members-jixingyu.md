@@ -8,6 +8,35 @@
 
 # Log Book
 
+#### 2017/09/30
+* Moore8 NXP技术日直播第一期手机端显示bug修复
+* eeboard线上服务器无法访问问题
+    * 推测是memcache连不上或是出错等原因导致所有数据都从数据库读取，数据库压力太大
+    * 尝试添加一台memcache服务器，存储时会根据不同key hash到不同的服务器，当有一台故障时，将会转移到另外一台
+    * 添加memcache服务器没有解决问题，记录memcache日志分析
+* IP统计带了高防代理IP的问题
+    * D5 框架内部IP获取优先级：HTTP_CLIENT_IP、HTTP_X_FORWARDED_FOR、REMOTE_ADDR
+    * moore8：REMOTE_ADDR
+    * 准备测试nginx配置方式过滤代理IP
+
+#### 2017/09/29
+* d5 广告日志数据异常
+    * IP数据原来单条的都变成两条，昨天加了阿里服务的问题，把代理IP带上了
+    * 其它网站的IP统计也会存在此问题
+* eeboard线上服务器无法访问问题
+    * 后台跳转到wordpress版本更新：可能是之前攻击导致的memcache缓存数据问题，清除缓存即可
+    * mysql processlist中出现unauthenticated user：DNS反查速度慢或者是dns问题，增加skip-name-resolve配置禁用解析
+* stepfpga编译、运行异步交互功能
+
+#### 2017/09/27
+* sendy 邮件反馈信息
+    * 垃圾箱、退订的信息收集是针对amazon ses的。目前用公司自己的邮件服务，这些信息需要处理邮件日志获取
+* 数据平台会议讨论
+    * 邮件状态数据收集
+    * 部分字段不准确或未收集
+* stepfpga编辑器多文件展示，样式主题调整
+    * 光标位置展示问题，js引用顺序问题
+
 #### 2017/09/26
 * sso git与线上代码不同步问题
     * develop相对master较新，但是都与线上有差异
@@ -15,7 +44,7 @@
 * stepfpga侧边栏文件管理，遗留一个dropdown的样式问题未解决
 * 用户注册登录流程讨论
     * 图片验证码只在接收短信时使用，短信收到后不会再验证
-	* discuz用户名限制 3-15 位，PI中集成discuz时修改了限制为 1-255 位
+    * discuz用户名限制 3-15 位，PI中集成discuz时修改了限制为 1-255 位
 
 #### 2017/09/25
 * sendy api
