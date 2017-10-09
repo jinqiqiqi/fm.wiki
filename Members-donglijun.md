@@ -15,6 +15,14 @@
 
 # Log Book
 
+#### 2017/10/09
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+
+#### 2017/09/30
+* 配合调查爱板网服务器过载问题
+    * 怀疑是前几天DDOS攻击的后续攻击，没有找到CC攻击的数据证实
+    * 也有可能是程序出了问题，需要配合日志调查
+
 #### 2017/09/29
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
 
