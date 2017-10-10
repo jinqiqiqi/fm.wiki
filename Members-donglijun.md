@@ -15,8 +15,13 @@
 
 # Log Book
 
+#### 2017/10/10
+* 部门例会
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+
 #### 2017/10/09
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 构建了一个自定义PHP镜像，用于`sso.eefocus.com`
 
 #### 2017/09/30
 * 配合调查爱板网服务器过载问题
