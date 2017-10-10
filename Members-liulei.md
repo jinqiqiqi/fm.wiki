@@ -1,5 +1,7 @@
-## 开发过程中遇到的问题与解决
+---
+## 开发过程中遇到的问题与解决与积累
 * [关于node-redis中quit()的优雅退出遇到forEach的问题](https://github.com/ray1121/My-Blog/wiki/关于node-redis中quit()的优雅退出遇到forEach的问题)
+* [关联度分析功能将采用的算法基础介绍](https://github.com/ray1121/My-Blog/wiki/关联度分析算法基础)
 
 ## 电路城代码总结
  * [技术专题相关代码总结笔记](https://github.com/eefocus/cndzz/wiki/%E6%8A%80%E6%9C%AF%E4%B8%93%E9%A2%98%E7%9B%B8%E5%85%B3%E4%BB%A3%E7%A0%81%E6%80%BB%E7%BB%93)
