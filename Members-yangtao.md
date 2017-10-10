@@ -2,6 +2,45 @@
 
 # Log Book
 
+#### 2017/10/10
+* 高峰论坛PC端制作【申请测试】
+    * banner特效增加，使用了 `particles.js` ,[particles.js中文开发手册](http://www.cnblogs.com/zx-admin/p/7030978.html)
+    * `<script src="https://cdn.bootcss.com/particles.js/2.0.0/particles.min.js"></script>`
+    * 实例：[HTML5 Particles.js移动节点粒子链](http://wow.techbrood.com/fiddle/36662)
+    
+* 关于微信分享，缩略图无法显示，[微信6.5.6更新后H5分享出去没有图片](https://segmentfault.com/q/1010000008866353/a-1020000009250851)
+    * 微信6.5.6版本以后，修改了分享规则：分享的连接必须在公众号后台设定的js安全域名内！
+* 关于第三方分享 `jiathis` 网站奔溃，导致我们网站分享功能失效，我这边重新使用了[百度分享](http://share.baidu.com/code/advance)，赵蜜那边使用了 [bShare](http://www.bshare.cn/)，基本上两者区别不大，配置方面感觉百度分享稍微直观一些
+    * 两个一起使用，后期可根据网站特点以及需求，酌情选择使用某一个
+```
+window._bd_share_config = {
+	common : {
+		bdText : '自定义分享内容',	
+		bdDesc : '自定义分享摘要',	
+		bdUrl : '自定义分享url地址', 	
+		bdPic : '自定义分享图片'
+	},
+	share : [{
+		"bdSize" : 16
+	}],
+	slide : [{	   
+		bdImg : 0,
+		bdPos : "right",
+		bdTop : 100
+	}],
+	image : [{
+		viewType : 'list',
+		viewPos : 'top',
+		viewColor : 'black',
+		viewSize : '16',
+		viewList : ['qzone','tsina','huaban','tqq','renren']
+	}],
+	selectShare : [{
+		"bdselectMiniList" : ['qzone','tqq','kaixin001','bdxc','tqf']
+	}]
+}
+```
+* 例会
 #### 2017/10/09
 * 高峰论坛PC端制作【70%】
     * 主要完成了布局，内容填充，百度地图填充
