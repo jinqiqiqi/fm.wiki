@@ -1,5 +1,17 @@
 **[>返回成员列表](Members)**
 
+# Schedule
+
+* OpenHW社区需要制作活动banner
+* nxp技术日直播banner需求
+* banner需求
+* 数据平台及邮件平台需求改进
+* 资料频道附件下载功能优化
+* 用户注册优化
+* cirmall改版
+
+# Log Book
+
 #### 2017/09/30
 * eefocus
     * 主站banner增加另外一个尺寸，文娜设计。
