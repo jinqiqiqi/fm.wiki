@@ -24,6 +24,8 @@
         * 可能的福利：茶水间会添置咖啡机
     * 提醒大家贵重物品要保管好
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 根据现有测试环境的架构，调整`sso.eefocus.com`部署脚本
+* 简历筛选
 
 #### 2017/10/09
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
