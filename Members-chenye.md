@@ -1,4 +1,7 @@
 **[>返回成员列表](Members)**
+#### 2017/10/11
+* [统计安卓机对各网站广告位的屏蔽情况](https://github.com/eefocus/DevOps/wiki/%E5%AE%89%E5%8D%93%E6%9C%BA%E5%AF%B9%E5%90%84%E7%BD%91%E7%AB%99%E5%B9%BF%E5%91%8A%E4%BD%8D%E7%9A%84%E5%B1%8F%E8%94%BD%E6%B1%87%E6%80%BB)
+
 #### 2017/10/10
 * Mouser南京站取消注册登录后报名功能，PC端+移动端（线上验证ok）
 * 高峰论坛页面测试
@@ -60,7 +63,7 @@
 * 泰克新示波器的申请试用新需求测试（线上查看）
 * 2017Mouser线上活动测试（已上线）（**提出新需求，待测**）
 * 爱板经验频道PC端+移动端优化改版测试（已测完一轮，问题记在git上，需要下一轮测试）
-* 设置Chrome开启Flash  https://github.com/eefocus/DevOps/wiki/Chrome%E5%BC%80%E5%90%AFflash
+* [设置Chrome开启Flash](https://github.com/eefocus/DevOps/wiki/Chrome%E5%BC%80%E5%90%AFflash)
 #### 2017/09/11
 * 例会
 * 2017Mouser线上活动测试（遗留一些样式的小问题）
