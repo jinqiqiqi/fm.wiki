@@ -2,6 +2,16 @@
 
 # Log Book
 
+#### 2017/10/11
+* 高峰论坛PC端制作测试修改【已上线】
+    * [高峰论坛](http://www.eefocus.com/activity/semiconductor/forum)
+    * IE浏览器中的 `table` 一行渐变只能加在 `<td></td>`上，所以使用了折中的办法，即每一个td取中间值，然后合并零界点，就可以组成一行渐变色。
+    * [IE10、IE11对于表单一行渐变色的处理](http://www.qdfuns.com/notes/32286/b003123bf504558336779a1f00b7082a.html)
+
+* 高峰论坛移动端【申请测试】
+    * 调节了与之前项目的导航融合
+    * 使用了`vw, vh`等单位，比如：banner上的自适应动画，基本是根据视口大小自动获取高度
+    * 使用了矢量图 `svg`等
 #### 2017/10/10
 * 高峰论坛PC端制作【申请测试】
     * banner特效增加，使用了 `particles.js` ,[particles.js中文开发手册](http://www.cnblogs.com/zx-admin/p/7030978.html)
