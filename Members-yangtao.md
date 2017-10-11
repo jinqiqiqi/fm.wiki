@@ -12,6 +12,8 @@
     * 调节了与之前项目的导航融合
     * 使用了`vw, vh`等单位，比如：banner上的自适应动画，基本是根据视口大小自动获取高度
     * 使用了矢量图 `svg`等
+
+* 万人FPGA大赛右侧分享qq群二维码更换
 #### 2017/10/10
 * 高峰论坛PC端制作【申请测试】
     * banner特效增加，使用了 `particles.js` ,[particles.js中文开发手册](http://www.cnblogs.com/zx-admin/p/7030978.html)
