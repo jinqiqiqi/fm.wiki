@@ -1,5 +1,35 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/11
+
+*  leads模板添加过短表单时告知书的显示方式 ，已上线 【100%】1.5h
+```
+   // 过短的表单
+    var thisFromH = $( '.survey-form-iframe' ).height();
+    var docHeight = $( document ).height();
+    if( thisFromH < docHeight ){
+      if( docWidth>320 ){
+        $('#noticeArea').css({
+          'top': '10%',
+          'bottom': '5%',
+        });
+        $('.survey-form-iframe,.survey-custom-scrollbar,.mCustomScrollBox,.mCSB_container').css({
+          'height':'550px',
+        });
+      } else {
+        $('#noticeArea').css({
+          'top': '8%',
+          'bottom': '0',
+        });
+        $('.survey-form-iframe,.survey-custom-scrollbar,.mCustomScrollBox,.mCSB_container').css({
+          'height':'500px',
+        });
+      } 
+    }
+```
+  * 对比 jiathis,bshare,bdshare三个，整理了一个ppt,暂时放在了前端讨论组里，等待讨论  3.5
+    * jiathis官网目前已经恢复，额，但是惊弓之鸟的我们现在都不敢用了。这个插件是之前的前辈推荐的，轻量级，快速，简单。对于微信分享，目前微信的规则已经改变，不认证微信公众号的分享的文章本身就不会带图片和描述，还有加后缀?###这样的链接不能分享出图片来的原因是：在微信链接处理上，可能需要做一些处理（星宇说的）
+
 
 #### 2017/10/10
   * 硬来分享插件替换成 bshare【100%】4h
