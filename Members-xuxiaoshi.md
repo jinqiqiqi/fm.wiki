@@ -1,11 +1,16 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/12
+
 #### 2017/10/11
 * 继续寻找丢失文档
     * 发现左侧内容并不是调用的文章
     * 名师专栏内容是直接存在该页面的数据库中，不调用其他
     * 原文无处可寻，但是相关内容可以找到。
-* 
+* 阿里云qa服务器发现domain name错误
+    * hostname -d无输出
+    * 查看dns配置，没有问题
+    * 发现/etc/hosts内hostname的full qualified name写反了。应该是 192.168.0.58 web-00.qa.e2b.ay.eefocus.com web-00，之前是192.168.0.58 web-00 web-00.qa.e2b.ay.eefocus.com
 
 #### 2017/10/10
 * 上午开会
