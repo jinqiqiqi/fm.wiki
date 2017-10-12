@@ -10,6 +10,44 @@
     * 移动uploads文件夹
         * 发现不需要移动，因为图片还是走的sendy.eefocus.com
     * 运营进行测试
+* 测试sendy
+    * 新版本无法发送邮件
+    * 发现EHLO命令无法解码，变成了？？？？？？
+    ```
+    Oct 12 17:33:11 nginx postfix/smtpd[26116]: xsasl_cyrus_server_create: SASL service=smtp, realm=(null)
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: name_mask: noanonymous
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: watchdog_pat: 0x7f39a6b2d1d0
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: vstream_fflush_some: fd 15 flush 35
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: vstream_buf_get_ready: fd 15 got 286
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: < unknown[xx.xxx.xxx.xxx]: ??????
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: match_string: ?????? ~? CONNECT
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: match_string: ?????? ~? GET
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: match_string: ?????? ~? POST
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: match_list_match: ??????: no match
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: report unknown command to all milters
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: milter8_unknown_event: milter inet:127.0.0.1:20118: unknown command: ??????
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: event: SMFIC_UNKNOWN; macros: (none)
+Oct 12 17:33:11 nginx postfix/smtpd[26116]: skipping event SMFIC_UNKNOWN for milter inet:127.0.0.1:20118
+    ```
+    正确的是这样的
+    ```
+    Oct 12 17:33:42 nginx postfix/smtpd[26116]: xsasl_cyrus_server_create: SASL service=smtp, realm=(null)
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: name_mask: noanonymous
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: watchdog_pat: 0x7f39a6b2d1d0
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: vstream_fflush_some: fd 9 flush 35
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: vstream_buf_get_ready: fd 9 got 24
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: < unknown[xx.xxx.xxx.xxx]: EHLO xx.xxx.com
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: report helo to all milters
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: milter_macro_lookup: "{tls_version}"
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: milter_macro_lookup: "{cipher}"
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: milter_macro_lookup: "{cipher_bits}"
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: milter_macro_lookup: "{cert_subject}"
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: milter_macro_lookup: "{cert_issuer}"
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: milter8_helo_event: milter inet:127.0.0.1:20118: helo sendy.eefocus.com
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: event: SMFIC_HELO; macros: (none)
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: skipping event SMFIC_HELO for milter inet:127.0.0.1:20118
+Oct 12 17:33:42 nginx postfix/smtpd[26116]: match_list_match: unknown: no match
+    ```
 * 文章抓取一直抓到重复的
     * 因为现有逻辑只是判断标题是否已经在文章数据库存在
     * 编辑会修改标题，所以旧文章发现标题不存在，就重新被收录了一遍。
