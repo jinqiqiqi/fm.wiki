@@ -15,8 +15,12 @@
 
 # Log Book
 
+#### 2017/10/12
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+
 #### 2017/10/11
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 集成`account.eefocus.com`和`ssp-client`
 
 #### 2017/10/10
 * 部门例会
