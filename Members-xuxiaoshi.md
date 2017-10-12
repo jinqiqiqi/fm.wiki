@@ -13,6 +13,7 @@
 * 测试sendy
     * 新版本无法发送邮件
     * 发现EHLO命令无法解码，变成了？？？？？？
+
     ```
     Oct 12 17:33:11 nginx postfix/smtpd[26116]: xsasl_cyrus_server_create: SASL service=smtp, realm=(null)
 Oct 12 17:33:11 nginx postfix/smtpd[26116]: name_mask: noanonymous
@@ -29,7 +30,9 @@ Oct 12 17:33:11 nginx postfix/smtpd[26116]: milter8_unknown_event: milter inet:1
 Oct 12 17:33:11 nginx postfix/smtpd[26116]: event: SMFIC_UNKNOWN; macros: (none)
 Oct 12 17:33:11 nginx postfix/smtpd[26116]: skipping event SMFIC_UNKNOWN for milter inet:127.0.0.1:20118
     ```
+
     正确的是这样的
+
     ```
     Oct 12 17:33:42 nginx postfix/smtpd[26116]: xsasl_cyrus_server_create: SASL service=smtp, realm=(null)
 Oct 12 17:33:42 nginx postfix/smtpd[26116]: name_mask: noanonymous
@@ -48,6 +51,7 @@ Oct 12 17:33:42 nginx postfix/smtpd[26116]: event: SMFIC_HELO; macros: (none)
 Oct 12 17:33:42 nginx postfix/smtpd[26116]: skipping event SMFIC_HELO for milter inet:127.0.0.1:20118
 Oct 12 17:33:42 nginx postfix/smtpd[26116]: match_list_match: unknown: no match
     ```
+
 * 文章抓取一直抓到重复的
     * 因为现有逻辑只是判断标题是否已经在文章数据库存在
     * 编辑会修改标题，所以旧文章发现标题不存在，就重新被收录了一遍。
