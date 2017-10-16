@@ -1,5 +1,6 @@
 **[>返回成员列表](Members)**
 #### 2017/10/16
+* 树莓派线上查看GA代码的添加
 * 记录整理自动化测试
     * 第一篇 [实现登录与非主站并发表博客](https://github.com/eefocus/DevOps/wiki/EEfocus-Add-Blog)
 #### 2017/10/13
