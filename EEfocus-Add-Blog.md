@@ -62,7 +62,7 @@ class PyCase2(unittest.TestCase):
         print (driver.title)
         driver.find_element_by_link_text(u"登录").click()
         driver.find_element_by_id("username").clear()
-        driver.find_element_by_id("username").send_keys("811260018@qq.com")
+        driver.find_element_by_id("username").send_keys("2784599891@qq.com")
         driver.find_element_by_id("password").clear()
         driver.find_element_by_id("password").send_keys("123123")
         driver.find_element_by_xpath("//button[@type='submit']").click()
