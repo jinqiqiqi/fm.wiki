@@ -1,6 +1,10 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/10/13
+* 后台bug，看了一下后台的各个页面和数据的逻辑
+* 看了一下测试框架mocha[测试框架mocha参考](http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html)
+
 #### 2017/10/12
 * 后台导出数据，文件中存在数据不匹配的情况。
 * 查找bug，定位问题所在
