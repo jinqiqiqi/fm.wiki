@@ -11,7 +11,7 @@
 ### 多个窗口之间的切换
 * 个人认为最好用的方法
 ```
-     handles = self.driver.window_handles      #获取所有窗口句柄
+     handles = self.driver.window_handles        #获取所有窗口句柄
      self.driver.switch_to.window(handles[n-1])  #切换到第n个打开的窗口
 ```
 
