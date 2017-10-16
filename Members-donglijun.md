@@ -15,8 +15,12 @@
 
 # Log Book
 
-#### 2017/10/12
+#### 2017/10/16
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+
+#### 2017/10/13
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 集成爱板网`bbs`, `shop`, `webinar`, `Atmel-Kits`, `arm-stm32`
 
 #### 2017/10/12
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
