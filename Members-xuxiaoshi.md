@@ -7,6 +7,10 @@
     * 打印debug trace，发现smtp connection failed。
     * 尝试检查smtp配置，发现都正常。继续查看旧版本代码，发现在helpers/class.phpmailer.php里有做改动，将“是否进行ssl验证”强制改成了false。
     * 在新版加上同样的逻辑，成功。因为打印参数的地方其实不是最终执行smtp connect的地方，在另外的地方，也就是connect之前又把这个参数改掉了，所以我们打印出来的都是true，但是在发送前被强制改成了false，所以旧版的smtp因为某些原因没有走ssl。新版根据这个逻辑，也不走ssl了。
+* 周末广告数据异常
+    * 得到两个异常的zoneid 211和269
+    * 未发现同ip段的大量点击
+    * 发现有一个user agent产生了110个点击，告知产品部。
 
 #### 2017/10/12
 * 升级sendy
