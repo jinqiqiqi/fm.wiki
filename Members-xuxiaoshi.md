@@ -1,5 +1,13 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/16
+* 新版sendy经测试发现无法发送邮件
+    * 尝试打印发送时的参数，并未发现和现在有什么不同，新旧两个版本的“是否进行ssl验证”参数都是true。
+    * 但是EHLO命令变成问号
+    * 打印debug trace，发现smtp connection failed。
+    * 尝试检查smtp配置，发现都正常。继续查看旧版本代码，发现在helpers/class.phpmailer.php里有做改动，将“是否进行ssl验证”强制改成了false。
+    * 在新版加上同样的逻辑，成功。因为打印参数的地方其实不是最终执行smtp connect的地方，在另外的地方，也就是connect之前又把这个参数改掉了，所以我们打印出来的都是true，但是在发送前被强制改成了false，所以旧版的smtp因为某些原因没有走ssl。新版根据这个逻辑，也不走ssl了。
+
 #### 2017/10/12
 * 升级sendy
     * 新版本 sendy-new.eefocus.com，这是纯净的sendy，因为不知道我们之前改过什么，所以先用纯净的测试，看看是否有功能缺失。
