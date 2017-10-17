@@ -6,7 +6,7 @@
 * 测试改版内容
 * 提交bug
 
-```
+
 #### 2017/10/13
 * 后台bug，看了一下后台的各个页面和数据的逻辑
 * 看了一下测试框架mocha[测试框架mocha参考](http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html)
