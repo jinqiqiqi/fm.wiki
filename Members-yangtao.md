@@ -2,6 +2,15 @@
 
 # Log Book
 
+#### 2017/10/16
+* 高峰论坛时间更改
+* [JS BOM对象操作](http://techbrood.com/h5b2a?p=js-bom)快速查找
+* [JS DOM对象操作](http://techbrood.com/h5b2a?p=js-dom)快速查找
+* [JS Ajax](http://techbrood.com/h5b2a?p=js-ajax)快速查看
+* [ES6新引入的语法特性](http://techbrood.com/h5b2a?p=es6-features)
+* [前端开发教程汇集](http://caibaojian.com/book/)
+* 前端网发布笔记[HTML5 Canvas 图形绘制 初级](http://www.qdfuns.com/notes/32286/453691c72f71e7534b062c8baa8e3506.html)
+***
 #### 2017/10/13
 * 泰克 _线下研讨会_ 更换奖品图片
 * 关于 `particles.js`配置JSON的练习笔记：[HTML5 Particles.js移动节点粒子链](http://www.qdfuns.com/notes/32286/c05adac0d8a4f65121707a336bd1190b.html)
