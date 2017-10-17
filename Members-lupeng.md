@@ -6,6 +6,8 @@
   *  配合刘卓调试sendy邮件测试
   *  检查stepfpga测试环境数据库问题
       - 数据库表有损坏,innodb_force_recovery=1设置为1启动,并修复
+
+***
 ### 2017/10/13
   * 排查sendy发送邮件问题,打印log
      - PHPMailer Object ( [Multithread] => [CampaignID] => 0 [SubscriberID] => 0 [Timezone] => Asia/Shanghai [SendRate] => 0 [IsAutoresponder] => [Version] => 5.2.22 [Priority] => [CharSet] => UTF-8 [ContentType] => text/html [Encoding] => 8bit [ErrorInfo] => [From] => noreply@eefocusmail.com [FromName] => 与非网 [Sender] => [ReturnPath] => [Subject] => ceshi222 [Body] =>ceshi222
