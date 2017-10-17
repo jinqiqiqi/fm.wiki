@@ -1,5 +1,12 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/17
+* 论坛首页改版--可视化上传后台【50%】4h
+  * 前台的数据模拟展示、模拟提交、多图片上传和预览功能已经完成，目前需要后端提供图片上传的接口和提交的接口，刘卓现在手上有别的事情，所以这个暂时搁浅
+  * http://www.eeboard.com/slider-bbs/  页面链接\\192.168.0.60\public\www.eeboard.com\wordpress\wp-content\themes\eeboard\activity\bbs-index-slider.php   链接在后台配置
+* leads表单有个小bug,已修复   0.5h
+* 提交之前整理的总结到github上
+
 
 #### 2017/10/16
 * 请假一天
