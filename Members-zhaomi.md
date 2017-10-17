@@ -6,6 +6,8 @@
   * http://www.eeboard.com/slider-bbs/  页面链接\\192.168.0.60\public\www.eeboard.com\wordpress\wp-content\themes\eeboard\activity\bbs-index-slider.php   链接在后台配置
 * leads表单有个小bug,已修复   0.5h
 * 提交之前整理的总结到github上
+  * [表单创建流程须知](https://github.com/eefocus/deploy/wiki/Leads表单创建流程2)
+ 
 
 
 #### 2017/10/16
