@@ -1,4 +1,22 @@
 **[>返回成员列表](Members)**
+### 2017/10/18
+  * 更改测试环境eeboard配置
+  * 开例会
+  * 邮件postfix多域名配置
+     - vi /etc/postfix/main.cf   
+     -      virtual_alias_domains = t3t3.org  
+     -      virtual_alias_maps = hash:/etc/postfix/virtual 
+     -       alias_maps=hash:/etc/aliases
+     - vi /etc/postfix/virtual  
+     -        test1@t3t3.org  test1  
+     - vi /etc/aliases   
+     -       test1:     test1
+     - postmap /etc/postfix/virtual  
+     - postalias /etc/aliases 
+
+
+  * 研究docker
+     - 编写自动脚本部署docker容器
 ### 2017/10/17
   * **更新代码**
       * 主站 制作一个高峰论坛页面
