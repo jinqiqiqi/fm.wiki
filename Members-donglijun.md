@@ -22,6 +22,7 @@
 #### 2017/10/17
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
     * 通过环境变量解耦本地路径
+    * 整理一些相关资料，用于给大家介绍
 
 #### 2017/10/16
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
