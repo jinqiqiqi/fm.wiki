@@ -2,6 +2,18 @@
 
 # Log Book
 
+#### 2017/10/18
+* 罗姆视频页面模板制作
+    * 新增无登录状态模板：`course_view_nologin.php`，删除与登录注册相关的判断
+
+| L | R |
+| --- | --- |
+|**课程类别**模板路径| `Z:\wamp\www\oe\source\moore8\views\course_view.php`|
+|**直播课程**模板路径| `Z:\wamp\www\oe\source\moore8\views\course_view_trainning.php`|
+|**课程播放**模板路径| `Z:\wamp\www\oe\source\moore8\views\course_index.php`|
+|本地开发hosts | `127.0.0.1 www.moore8.com`|
+|部署moore8详情| [戳我试试](http://192.168.0.8:8080/doku.php?id=%E7%BD%91%E7%AB%99:moore8:%E6%91%A9%E5%B0%94%E5%90%A7%E9%83%A8%E7%BD%B2)|
+|测试视频| http://www.moore8.com/courses/1108|
 #### 2017/10/17
 * 半导体长三角区时间更改
 * 半导体大赛中文版需求更改
