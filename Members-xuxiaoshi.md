@@ -1,5 +1,15 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/17
+* sendy在git上没有代码
+    * 将config.php，uploads文件夹，jobfetch做软链
+    * 导出线上sendy-new代码，sendy代码，和纯净3.0.4sendy代码，上传到git
+    * 写脚本，以后sendy-new用脚本更新
+* 研究BGP，ASN，GRE Tunnel等
+    * 美国需要在国内服务器和美国建一条gre tunnel
+    * 但是目前所有vpn端口都被禁
+    * 联系各个dc看看是否有解决办法。
+
 #### 2017/10/16
 * 新版sendy经测试发现无法发送邮件
     * 尝试打印发送时的参数，并未发现和现在有什么不同，新旧两个版本的“是否进行ssl验证”参数都是true。
