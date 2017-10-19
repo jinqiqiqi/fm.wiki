@@ -87,6 +87,11 @@ docker push
 
 > [How to Use Docker on OS X: The Missing Guide](https://www.viget.com/articles/how-to-use-docker-on-os-x-the-missing-guide)
 
+## 文件格式
+
+* [Dockerfile](https://docs.docker.com/engine/reference/builder/)
+* [docker-compose.yml](https://docs.docker.com/compose/compose-file/)
+
 # 参考资料
 
 * [只要一小时，零基础入门Docker](https://zhuanlan.zhihu.com/p/23599229)
