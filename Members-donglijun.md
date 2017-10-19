@@ -14,10 +14,13 @@
     * 解决爱板网链接随机跳主页的问题
 
 # Log Book
+#### 2017/10/19
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
 
 #### 2017/10/18
-* 例会
+* 部门例会
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 清理构建代码，推送到Github分支
 
 #### 2017/10/17
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
