@@ -39,3 +39,12 @@
 * 保存这个设置，所以下次就默认是单面/双面打印了。
 * 打印
 
+### 设置扫描
+* 在本地新建一个文件夹用于存储扫描仪传来的文件
+* 系统偏好 -》共享 -》文件共享 -》“+” 添加刚才新建的文件夹 确保自己用户是读写权限 其他权限无关 -》选项-》打开afp -》保存
+  ![扫描1](http://ourn452f7.bkt.clouddn.com/scan1.png)
+  ![扫描2](http://ourn452f7.bkt.clouddn.com/scan2.png)
+* 打开terminal 输入 sudo -s launchctl load -w /System/Library/LaunchDaemons/ftp.plist 回车
+* 进入路由器界面配置本机静态ip 添加端口转发 21到21 ip是本机的ip
+* 如果路由器本身没有配置静态ip 给路由器绑定一个静态ip
+* 进入192.168.0.65 添加扫描用户 账号密码是mac的登陆账号和密码 类型ftp
