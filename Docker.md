@@ -57,10 +57,10 @@ docker push
 ## 常用操作
 
 #### 获取容器IP
-`docker inspect id | grep IPAddress | cut -d '"' -f 4`
+`docker inspect <container-id> | grep IPAddress | cut -d '"' -f 4`
 
 #### 获取环境变量
-`docker exec container_id env`
+`docker exec <container-id> env`
 
 #### 杀掉所有正在运行的容器
 `docker kill $(docker ps -q)`
@@ -77,7 +77,7 @@ docker push
 #### 登录一个已经运行的容器
 * Docker 1.3+
     ```
-    docker exec -it CONTAINER_NAME /bin/bash
+    docker exec -it <container-id> /bin/bash
     ```
 * Linux
     ```
