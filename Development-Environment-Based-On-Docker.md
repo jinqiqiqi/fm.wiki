@@ -6,92 +6,33 @@
 * [Docker部署WordPress LNMP(Nginx PHP MySQL)环境实践](https://yq.aliyun.com/articles/69584)
 * [Docker搭建可一键部署的多域名LNMP环境](https://www.awaimai.com/2120.html)
 
-### Docker基础命令
-```
-docker create
-docker run
-docker stop
-docker start
-docker restart
-docker rm
-docker attach
-
-docker ps
-docker inspect
-docker logs
-docker events
-docker port
-docker top
-docker diff
-
-docker cp
-docker export
-docker exec
-docker add
-
-docker images
-docker import
-docker build
-docker commit
-docker rmi
-docker load
-docker save
-docker history
-docker tag
-
-docker login
-docker logout
-docker search
-docker pull
-docker push
-```
-
-### Docker常用操作
-
-#### 获取容器IP
-`docker inspect id | grep IPAddress | cut -d '"' -f 4`
-
-#### 获取环境变量
-`docker exec container_id env`
-
-#### 杀掉所有正在运行的容器
-`docker kill $(docker ps -q)`
-
-#### 删除已经停止的容器
-`docker rm $(docker ps -a -q)`
-
-#### 删除所有镜像
-`docker rmi $(docker images -q)`
-
-#### 以交互模式启动一个容器
-`docker run -it <image> /bin/bash`
-
-#### 登录一个已经运行的容器
-[How to Use Docker on OS X: The Missing Guide](https://www.viget.com/articles/how-to-use-docker-on-os-x-the-missing-guide)
-* Docker 1.3+
-    ```
-    docker exec -it CONTAINER_NAME /bin/bash
-    ```
-* Linux
-    ```
-    $PID=$(docker inspect --format '{{ .State.Pid }}' <container-id>)
-    nsenter --mount --uts --ipc --net --pid --target $PID
-    ```
-
-### Dockerfile
+### 目录结构
 
 ```
-FROM
-MAINTAINER
-ENV
-RUN
-ADD
-WORKDIR
-USER
-VULUME
-EXPOSE
-ENTRYPOINT
-CMD
+.
+├── account-eefocus-com         # 项目目录
+│   ├── php                     # 有定制需求的依赖服务/工具
+│   │   └── php.ini             # 定制化的配置文件
+│   ├── php-fpm
+│   │   └── zz-docker.conf
+│   ├── Dockerfile              # 镜像构建指令文件
+│   └── deploy-local.sh         # 网站代码部署脚本
+├── aio                         # 用于构建个人开发环境的目录，简化版的架构
+├── nginx                       # Web服务目录
+│   ├── cert                    # 定制化的配置目录和文件
+│   ├── conf.d
+│   ├── fastcgi_params
+│   ├── fastcgi_params_sso
+│   └── nginx.conf
+├── sso-eefocus-com
+├── ssp-client
+├── www-eeboard-com
+├── .env                        # 路径变量文件：compose默认调用；其他脚本按需引用；不通过git管理
+├── .env-sample                 # 路径变量文件样例
+├── docker-compose.yml          # compose配置文件，用于构建和管理所有的镜像
+├── init-local-env.sh           # 初始化脚本，预创建必要目录结构
+└── list-container-ips.sh       # 获取容器IP的脚本
+
 ```
 
 ### 需要解决的问题
