@@ -2,8 +2,8 @@
 #### 2017/10/19
 * 电路成改版移动端，调整100%
 * 制作移动端原型（加跳转链接）效果
-   *https://modao.cc/app/Khmz8JYnCPLoFIWcVrU52WeLhtayRwS
-   *注：因第一次使用skech设计软件和磨刀原型工具，以及细节需求不够明确，需要反复对接，以至于效率有所缓慢！
+   * https://modao.cc/app/Khmz8JYnCPLoFIWcVrU52WeLhtayRwS
+   * 注：因第一次使用skech设计软件和磨刀原型工具，以及细节需求不够明确，需要反复对接，以至于效率有所缓慢！
 
 
 #### 2017/10/19
