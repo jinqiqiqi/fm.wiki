@@ -2,7 +2,11 @@
 
 #### 2017/10/23
 * 在wiki上记录如何在openx里创建html5的banner。
+    * 步骤较多较繁琐。
     * [如何上传H5 Banner](gg-html5-banner)
+* 新版sendy上线
+    * 替换旧sendy和新sendy。
+    * 域名指向新sendy。
 
 #### 2017/10/20
 * eeboard文章阅读数异常
