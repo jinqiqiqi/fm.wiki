@@ -79,7 +79,7 @@
     index.html：
 
     ```
-<div id="main" class="clickable" onclick="Enabler.exitOverride('Background Exit','{clickurl}')">
+    <div id="main" class="clickable" onclick="Enabler.exitOverride('Background Exit','{clickurl}')">
 			<div id="frame">
 
 				<div id="animation">
@@ -110,7 +110,7 @@
 				</div>
 
 			</div>
-</div>
+    </div>
 
     ```
     
@@ -241,9 +241,10 @@
 		top: 282px;
 		left: 162px;
 	}
-	</style>
-            <script src="https://s0.2mdn.net/ads/studio/Enabler.js" type="application/javascript"></script>
-            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.0/TweenMax.min.js" type="application/javascript">            </script>
+    </style>
+    <script src="https://s0.2mdn.net/ads/studio/Enabler.js" type="application/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.0/TweenMax.min.js" type="application/javascript">            
+    </script>
             <script type="text/javascript">
           // Store main clicktag variable.
 			var clickTag="http://www.analog.com";
@@ -368,7 +369,7 @@
 				currentTL = t2;
 			}
 			
-		</script>
+    </script>
     ```
 
 ### 创建Banner
