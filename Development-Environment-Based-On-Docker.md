@@ -1,12 +1,40 @@
-### 参考资料
-* [Docker运维之最佳实践](http://geek.csdn.net/news/detail/191112)
-* [Docker多容器连接-以Nginx+PHP为例](http://www.ituring.com.cn/article/199033?utm_source=tuicool)
-* [对PHP项目在Docker上运行的一些探索](https://segmentfault.com/a/1190000004464865)
-* [Docker在PHP项目开发环境中的应用](http://www.lmyw.net.cn/?p=1037)
-* [Docker部署WordPress LNMP(Nginx PHP MySQL)环境实践](https://yq.aliyun.com/articles/69584)
-* [Docker搭建可一键部署的多域名LNMP环境](https://www.awaimai.com/2120.html)
+### 当前环境存在的问题
+* 运行环境较复杂
+    * 开发语言：PHP（5.2, 5.4）、NodeJS
+    * Web服务器：Apache、Nginx
+    * 其它一些用到的服务：MySQL, Memcache, Redis等
+* Github使用不当
+    * branch被当做repository用，多套代码混在一个仓库里
+* 多数人基于Windows工作，部分内容不便运行
 
-### 目录结构
+### 预期目标
+* 降低开发/测试环境维护的难度
+    * 在测试环境实现初步的自动化更新
+* 减少开发/测试环境依赖实体机的数量
+* 简化个人电脑开发环境搭建
+* 隔离网站环境
+    * Web服务器 - Nginx/Apache
+    * 应用环境 - PHP/NodeJS
+    * 数据库 - MySQL/Redis
+    * 缓存 - Memcache
+    * 索引 - Sphinx
+    * 存储 - NFS
+
+### 规划及思路
+
+* 目录结构
+    * 本地Git仓库目录
+    * 本地部署代码目录（用于挂载到容器）
+    * 本地业务数据目录（用于挂载到容器）
+    * 本地日志目录（用于挂载到容器）
+    * 部署工具本身，包含部分配置文件，也是Git中一个项目
+* 使用脚本更新和部署代码，并重启容器
+* 本地只需要安装Git和Docker
+
+### [构建第一个镜像](Customize-A-Docker-Image)
+
+
+### 最终目录结构
 
 ```
 .
@@ -35,16 +63,10 @@
 
 ```
 
-### 需要解决的问题
-* 简化开发和测试环境的部署
-* 隔离网站环境
-    * Web服务器 - Nginx/Apache
-    * 应用环境 - PHP/NodeJS
-    * 数据库 - MySQL/Redis
-    * 缓存 - Memcache
-    * 索引 - Sphinx
-    * 存储 - NFS
-
-### 构建第一个镜像
-#### 参考
-* [PHP image in Docker Store](https://store.docker.com/images/php?tab=description)
+### 参考资料
+* [Docker运维之最佳实践](http://geek.csdn.net/news/detail/191112)
+* [Docker多容器连接-以Nginx+PHP为例](http://www.ituring.com.cn/article/199033?utm_source=tuicool)
+* [对PHP项目在Docker上运行的一些探索](https://segmentfault.com/a/1190000004464865)
+* [Docker在PHP项目开发环境中的应用](http://www.lmyw.net.cn/?p=1037)
+* [Docker部署WordPress LNMP(Nginx PHP MySQL)环境实践](https://yq.aliyun.com/articles/69584)
+* [Docker搭建可一键部署的多域名LNMP环境](https://www.awaimai.com/2120.html)
