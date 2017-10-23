@@ -379,4 +379,11 @@
 	![](http://ourn452f7.bkt.clouddn.com/banner1.png)
 	
 3. 保存。
-4. 进入 advanced，
+4. 进入 advanced（这时候可能页面会有些奇怪，没事），将styles\_and_scripts.txt 粘贴在第一个框里。
+
+    ![](http://ourn452f7.bkt.clouddn.com/banner2.png)
+    
+    ![](http://ourn452f7.bkt.clouddn.com/banner3.png)
+
+5. 保存
+    
