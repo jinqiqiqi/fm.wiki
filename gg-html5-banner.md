@@ -75,6 +75,7 @@
    ```
 
 9. 目前状态。
+
     index.html：
 
     ```
@@ -110,10 +111,10 @@
 
 			</div>
 </div>
+
     ```
     
     styles\_and_scripts.txt
-    
     
     ```
     <style>
@@ -241,9 +242,9 @@
 		left: 162px;
 	}
 	</style>
-<script src="https://s0.2mdn.net/ads/studio/Enabler.js" type="application/javascript"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.0/TweenMax.min.js" type="application/javascript"></script>
-<script type="text/javascript">
+            <script src="https://s0.2mdn.net/ads/studio/Enabler.js" type="application/javascript"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.0/TweenMax.min.js" type="application/javascript">            </script>
+            <script type="text/javascript">
           // Store main clicktag variable.
 			var clickTag="http://www.analog.com";
 
