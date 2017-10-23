@@ -14,8 +14,20 @@
     * 解决爱板网链接随机跳主页的问题
 
 # Log Book
+
+#### 2017/10/20
+* 部门例会
+
+
+---
+
+#### 2017/10/20
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 整理文档，准备PPT
+
 #### 2017/10/19
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 整理文档，准备PPT
 
 #### 2017/10/18
 * 部门例会
@@ -30,6 +42,8 @@
 #### 2017/10/16
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
     * 规划`All-In-One`模式的个人开发环境结构
+
+---
 
 #### 2017/10/13
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
@@ -58,6 +72,8 @@
 #### 2017/10/09
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
     * 构建了一个自定义PHP镜像，用于`sso.eefocus.com`
+
+---
 
 #### 2017/09/30
 * 配合调查爱板网服务器过载问题
