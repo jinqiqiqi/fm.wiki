@@ -1,5 +1,9 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/23
+* 在wiki上记录如何在openx里创建html5的banner。
+    * [如何创建HTML5 Banner](gg html5 banner)
+
 #### 2017/10/20
 * eeboard文章阅读数异常
     * 有几篇文章阅读数被重置。
