@@ -15,9 +15,17 @@
 
 # Log Book
 
-#### 2017/10/20
-* 部门例会
 
+#### 2017/10/24
+* 知识分享：重构与非开发环境
+    * [Docker专题](Docker)
+    * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * [构建第一个镜像](Customize-A-Docker-Image)
+
+#### 2017/10/23
+* 部门例会
+* [开发环境优化方案调研](Development-Environment-Based-On-Docker)
+    * 优化脚本
 
 ---
 
