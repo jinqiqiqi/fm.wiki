@@ -7,6 +7,10 @@
 * 新版sendy上线
     * 替换旧sendy和新sendy。
     * 域名指向新sendy。
+* 继续阿里云qa配置puppet
+    * 基本的环境搭好，确认agent可以获取到master的catalog
+    * 第一步准备loadbalancer需要的配置
+        * nginx (主配置nginx.conf,upstream.conf,以及各个站点的配置，想放在一个文件里。)
 
 #### 2017/10/20
 * eeboard文章阅读数异常
