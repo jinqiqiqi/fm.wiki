@@ -2,6 +2,17 @@
 
 # Log Book
 
+#### 2017/10/25
+* javascript算法练习总结[JavaScript算法初级练习](http://www.imooc.com/article/20814)
+* 初次尝试在win10安装Docker
+    * **win10要求：** 1.企业版、专业版、教育版；2. 64位；3.最小4G内存；4. CPU 支持 VM 监视器模式扩展（Intel CPU 上的 VT-c）。
+    * [下载地址](https://docs.docker.com/docker-for-windows/install/#about-windows-containers-and-windows-server-2016)
+    * **win10安装docker出现问题：**
+    * 打开docker,提示没有启动hyper-V
+    * 启动hyper-V告知参数错误
+    * 启动修复功能，修复失败
+    * 卸载docker,重启，再次尝试，失败
+    * 更新win10系统，再次尝试，失败
 #### 2017/10/24
 * javascript简易算法练习
 * 听老大讲解Docker
