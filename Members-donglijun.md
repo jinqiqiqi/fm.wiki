@@ -15,6 +15,12 @@
 
 # Log Book
 
+#### 2017/10/26
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 完成Windows系统适配
+    * 架构调整
+    * 修复一些Bug
+
 #### 2017/10/25
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 适配Windows系统的部署脚本
@@ -28,7 +34,7 @@
 #### 2017/10/23
 * 部门例会
 * [开发环境优化方案调研](Development-Environment-Based-On-Docker)
-    * 优化脚本
+    * 优化部署脚本
 
 ---
 
