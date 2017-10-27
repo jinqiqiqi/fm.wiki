@@ -2,6 +2,24 @@
 
 # Log Book
 
+#### 2017/10/26
+* 启动Hyper-V,报错：**更新出现错误代码0X80070057**
+* 尝试安装Docker失败之后，更新升级win10，有一条累计更新总是更新失败，之后使用官方 [更新工具](https://www.microsoft.com/zh-cn/software-download//windows10)，一路重新升级安装最新版win10
+* 更新完成，重新启动 Hyper-V，启动成功
+* 安装Docker，等待之后会弹出一个界面，安装成功，打开管理员：Windows PowerShell
+* 输入： 
+    * docker image
+    * docker info
+    * docker version
+* 右击Dcoker图标，打开Settings-Shared Drives，选择相对应的盘符，开启对应盘符的权限
+
+
+* 右击Dcoker图标，打开Settings-Daemon，添加[阿里云镜像加速器](https://github.com/yeasy/docker_practice/blob/master/install/mirror.md)，这样速度会快好多
+    * docker run ubuntu
+    * docker run -it --rm ubuntu bash
+    * exit
+* [github上的《Docker — 从入门到实践》](https://github.com/yeasy/docker_practice/blob/master/SUMMARY.md)
+* 使用另一台台式电脑，从win7升级win10，安装完成之后显示专业版，但在激活之后显示成了教育版，虽然Hyper-V能够启动，Docker安装却不成功
 #### 2017/10/25
 * javascript算法练习总结[JavaScript算法初级练习](http://www.imooc.com/article/20814)
 * 初次尝试在win10安装Docker
