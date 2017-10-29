@@ -1,5 +1,31 @@
 **[>返回成员列表](Members)**
 
+#### 2017/10/27
+* 帮同事装打印机
+    * 同事的电脑mac版本不同，重新下驱动。
+* windows docker配置
+    * 把之前的search加一个windows版本。
+    * 尝试帮助同事搞定windows上的docker配置，失败。
+* 完成bom2buy数据库定时任务的配置
+    * 可以在postgre里写一个function，然后外面脚本调用这个func
+    * 也可以直接在cron里执行命令
+    
+    ```
+CREATE OR REPLACE FUNCTION delete_function()
+RETURNS void
+LANGUAGE sql
+AS $body$
+DELETE FROM lists
+WHERE user_id = '835cf67a-1b93-45f8-acc2-c2b07c95f3e6' and name = 'Bom范本' and last_visit < now() - interval '1 month';
+$body$;
+
+psql postgres  -d bom2buy -c 'SELECT delete_function()'
+    ```
+
+    ```
+psql postgres  -d bom2buy -c "DELETE FROM lists WHERE user_id = '835cf67a-1b93-45f8-acc2-c2b07c95f3e6' and name = 'Bom范本' and last_visit < now() - interval '1 month';"
+    ```
+
 #### 2017/10/26
 * Docker配置search.eefocus.com
     * 照着之前的配置先配
