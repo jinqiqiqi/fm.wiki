@@ -26,6 +26,8 @@
     ```
     psql postgres  -d bom2buy -c "DELETE FROM lists WHERE user_id = '835cf67a-1b93-45f8-acc2-c2b07c95f3e6' and name = 'Bom范本' and last_visit < now() - interval '1 month';"
     ```
+    * 因为这需要装在postgre用户下，但是我没有supplyframe数据库服务器的sudo权限
+    * 把代码提供给国外同事，让他们负责上线。
 
 #### 2017/10/26
 * Docker配置search.eefocus.com
