@@ -2,6 +2,33 @@
 
 # Log Book
 
+#### 2017/10/27
+* 根据文档启动docker,并尝试启动与非网本地开发环境
+    * [基于Docker构建与非网开发环境](https://github.com/eefocus/DevOps/tree/dev-env-based-on-docker)
+* 配置本地路径参数 `.env`，如下：
+```
+EEF_LOCAL_REPOS_BASE_DIR=Z:/docker/eefocus
+EEF_PROJECT_BASE_DIR=Z:/docker/eefocus-share/opt/vhosts
+EEF_DATA_BASE_DIR=Z:/docker/eefocus-share/data/vhosts
+EEF_LOG_BASE_DIR=Z:/docker/eefocus-share/data/log
+EEF_DEPLOY_BASE_DIR=Z:/docker/eefocus/DevOps/src
+EEF_ENV=aio-development
+```
+* 打开管理员Windows PowerShell
+    * `COPY /Y .env-aio-sample .env`
+* Compose配置文件 `docker-compose.yml`  ，一般不需要配置
+    * `MKLINK docker-compose.yml docker-compose-aio.yml`
+
+* 脚本初始化，切换到文件路径对应位置： `init-local-env.bat`
+* 执行部署脚本，从而创建脚本设置文件等：
+    * `sso-eefocus-com\deploy-local.bat`
+    * `www-eeboard-com\deploy-local-wordpress.bat`
+* 镜像构建：`docker-compose build --no-cache`
+* 启动：`docker-compose up -d`，如：
+    * `PS Z:\docker\eefocus\DevOps\src> docker-compose up -d`
+
+* 几次尝试，会发生一些错误
+
 #### 2017/10/26
 * 启动Hyper-V,报错：**更新出现错误代码0X80070057**
 * 尝试安装Docker失败之后，更新升级win10，有一条累计更新总是更新失败，之后使用官方 [更新工具](https://www.microsoft.com/zh-cn/software-download//windows10)，一路重新升级安装最新版win10
