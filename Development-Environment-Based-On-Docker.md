@@ -63,6 +63,20 @@
 
 ```
 
+### 网站适配列表
+
+域名 | 基础镜像 | 适配人 | 时间 
+---- | ---- | ---- | ----
+sso.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/09
+account.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/11
+www.eeboard.com<br />jingyan.eeboard.com | php:5.6-apache | 董利军 | 2017/10/13
+www.cirmall.com | | | 
+www.eefocus.com (pi) | | | 
+www.eefocus.com (legacy) | | | 
+www.moore8.com | | | 
+www.datasheet5.com | | | 
+... | | | 
+
 ### 参考资料
 * [Docker运维之最佳实践](http://geek.csdn.net/news/detail/191112)
 * [Docker多容器连接-以Nginx+PHP为例](http://www.ituring.com.cn/article/199033?utm_source=tuicool)
