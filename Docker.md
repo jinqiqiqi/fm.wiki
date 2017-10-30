@@ -95,7 +95,7 @@ docker push
 ## 安装
 
 * Windows
-    * Windows 10+
+    * Microsoft Windows 10 Professional or Enterprise 64-bit
         * [Docker Community Edition for Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows)
     * Other Windows
         * [DOCKER TOOLBOX](https://download.docker.com/win/stable/DockerToolbox.exe)
