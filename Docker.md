@@ -92,6 +92,19 @@ docker push
 * [Dockerfile](https://docs.docker.com/engine/reference/builder/)
 * [docker-compose.yml](https://docs.docker.com/compose/compose-file/)
 
+## 安装
+
+* Windows
+    * Windows 10+
+        * [Docker Community Edition for Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+    * Other Windows
+        * [DOCKER TOOLBOX](https://download.docker.com/win/stable/DockerToolbox.exe)
+* Mac
+    * OS X El Capitan 10.11 and newer macOS
+        * [Docker Community Edition for Mac](https://store.docker.com/editions/community/docker-ce-desktop-mac)
+    * Other Mac
+        * [DOCKER TOOLBOX](https://download.docker.com/mac/stable/DockerToolbox.pkg)
+
 # 参考资料
 
 * [只要一小时，零基础入门Docker](https://zhuanlan.zhihu.com/p/23599229)
