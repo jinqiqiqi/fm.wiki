@@ -15,6 +15,19 @@
 
 # Log Book
 
+#### 2017/10/30
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 后续规划
+        * 适配所有网站
+            * 精简单个镜像，只安装必要的依赖
+            * 基于PHP的网站，尽可能适配5.6版本
+            * 在适配过程中，解决碰到的代码bug，完善数据和配置文件
+        * 重构部署工具，支持自动化部署
+        * 探索更多的应用场景
+            * 自动化测试
+            * 日志收集
+            * 集群编排
+
 #### 2017/10/27
 * 简历筛选
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
