@@ -1,7 +1,19 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/10/30
+* 半导体大赛中文版需求更改
+* 安装[Cmder](http://cmder.net/)，推荐mini版本
+* 启动docker本地开发环境，测试成功
+* Hosts:
+```
+#Docker Start
+218.4.165.170 sso.eefocus.com account.eefocus.com www.eeboard.com jingyan.eeboard.com asset.semidata.info static.semidata.info upload.semidata.info
+#Docker End
+```
+* win7安装Docker[完整记录在 windows7 下使用 docker 的过程](http://www.jianshu.com/p/d809971b1fc1)
 
+***
 #### 2017/10/27
 * 根据文档启动docker,并尝试启动与非网本地开发环境
     * [基于Docker构建与非网开发环境](https://github.com/eefocus/DevOps/tree/dev-env-based-on-docker)
