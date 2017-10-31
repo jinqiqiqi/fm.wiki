@@ -15,6 +15,11 @@
 
 # Log Book
 
+
+#### 2017/10/31
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 增加启用Nginx配置文件的脚本工具
+
 #### 2017/10/30
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 后续规划
