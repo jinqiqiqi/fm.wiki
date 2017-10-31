@@ -11,6 +11,7 @@
 218.4.165.170 sso.eefocus.com account.eefocus.com www.eeboard.com jingyan.eeboard.com asset.semidata.info static.semidata.info upload.semidata.info
 #Docker End
 ```
+* win10 Docker在运行过程中内存占比较大，可在`settings-advanced`更改 `Memory`的大小，我设置了最小值 1024MB
 * win7安装Docker[完整记录在 windows7 下使用 docker 的过程](http://www.jianshu.com/p/d809971b1fc1)
 
 ***
