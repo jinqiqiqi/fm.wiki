@@ -19,6 +19,11 @@
 #### 2017/10/31
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 增加启用Nginx配置文件的脚本工具
+* 面试
+    * UE+产品 - 经验丰富，容易沟通
+    * UI - 经验不足
+* 摩尔吧改版（外包）评审
+    * 需要结合PPT再做内部评估
 
 #### 2017/10/30
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
