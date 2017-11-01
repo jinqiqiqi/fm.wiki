@@ -1,6 +1,16 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/10/31
+* win7安装docker，启动 `boot2docker.iso`总是失败，将此iso放置对应的 `cache`区，启动 `start.sh`,也无法识别，会报 `out-of-data`，然后开始从`github.com`下载，一段时间后，报错。
+* win8安装docker，成功，正在测试是否能启动测试环境
+* 将win7升级win10，安装docker，会发生意外报错，正在尝试重新安装
+* 总结：
+    * 一定要开启CPU虚拟化，如果没有，在BISO界面开启，如：`Configuratio > Intel Virtual Technology > Enabled`
+    * 在docker安装成功之后，要在 `Settings` 里的 `Shared Drives`开启对应盘符，然后 `Apply`
+    * 启动开发环境的配置，一定要先开启全局配置文件，然后再找到各个对应的位置，开启相对应的配置文件
+
 #### 2017/10/30
 * 半导体大赛中文版需求更改
 * 安装[Cmder](http://cmder.net/)，推荐mini版本
