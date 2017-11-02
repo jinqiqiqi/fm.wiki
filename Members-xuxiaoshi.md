@@ -1,5 +1,20 @@
 **[>返回成员列表](Members)**
 
+#### 2017/11/02
+* 导出老主站后台的数据
+    * 厂商数据，所有“高校”
+    * 数据库3306端口，eefocus_vendor，trade = 22
+    
+    ``` 
+    select name,c_basicinfo.url,deptname,c_deptinfo.contacter,phone,c_deptinfo.email from c_basicinfo,c_deptinfo where  c_basicinfo.id = c_deptinfo.mid and  trade = 22 INTO OUTFILE '/tmp/school_3.csv' FIELDS TERMINATED BY ',';
+    ```
+
+* 
+
+#### 2017/11/01
+* 上午开会
+* 
+
 #### 2017/10/31
 * 短链接点击导出有空ip
     * 排查日志，发现日志里有空ip。
