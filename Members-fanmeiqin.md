@@ -1,4 +1,12 @@
 **[>返回成员列表](Members)**  
+#### 2017/11/01 
+* **部门会议** 
+* **DOCKER**  
+    *    win8上docker安装ok，不过构造镜像时一直报错，重复了好几次。现在成功了，可以看到部署的爱板的环境。      
+    *    这次安装docker遇到的几点问题：  
+1.开始执行bat文件时，一直报错。后来发现，非管理员用户登录电脑时，一定要以管理员的身份去运行。  
+2.build时碰到过好几次类似“pecl.php.net/memcache”缺少的错误，重复试了好几次，成功了。  
+虽然，win8的安装多个虚拟机，安装docker后，根据[基于Docker构建与非网开发环境](https://github.com/eefocus/DevOps/tree/dev-env-based-on-docker)这上面的步骤在win8上也可以成功安装配置好docker。
 
 #### 2017/10/31 
 * **爱板论坛首页改版**   
