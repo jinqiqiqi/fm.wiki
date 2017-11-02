@@ -1,7 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-
+#### 2017/11/1
+* 例会
+* 启动win10内置linux子系统
+    * 如何从Ubuntu中切入到Windows中对应的盘符：
+    * `通过"/mnt/【盘符】/目录"的方式访问Windows目录`
+    * `通过win+R，输入bash，直接进入`
 #### 2017/10/31
 * win7安装docker，启动 `boot2docker.iso`总是失败，将此iso放置对应的 `cache`区，启动 `start.sh`,也无法识别，会报 `out-of-data`，然后开始从`github.com`下载，一段时间后，报错。
 * win8安装docker，成功，正在测试是否能启动测试环境
