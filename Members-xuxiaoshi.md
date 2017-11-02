@@ -8,6 +8,16 @@
     ``` 
     select name,c_basicinfo.url,deptname,c_deptinfo.contacter,phone,c_deptinfo.email from c_basicinfo,c_deptinfo where  c_basicinfo.id = c_deptinfo.mid and  trade = 22 INTO OUTFILE '/tmp/school_3.csv' FIELDS TERMINATED BY ',';
     ```
+* 在阿里云上部属测试的网站访问不了了
+    * 提示没有备案
+    * 目前用的是已经备案的域名，比如 www.moore8.com，但是还是提示没有备案，被阿里云拦截，怀疑是因为域名绑定的ip不一样。
+    * 域名换成 www.moore8.qa，还是被拦截，查下来发现可能是服务器需要备案？
+    * 想其他办法。
+* 其他
+    * 配置windows测试机
+    * 清理eeboard webinar
+    * bom2buy更新文件等
+   
 
 * 
 
