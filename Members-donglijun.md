@@ -18,6 +18,7 @@
 #### 2017/11/02
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 把爱板网商城依赖的coolphp框架集成到代码目录，简化部署
+    * 移除`eeboard/webinar`，确认已弃用
 
 #### 2017/11/01
 * 部门例会
