@@ -1,6 +1,17 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/11/2
+* 登录 `//sso.eefocus.com/module.php/core/loginuserpass.php?`+`字段`
+    * 初始登录模板：`\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\themes\passport\core\loginuserpass.php`
+    * 功能模板：`\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\templates\..`
+    * 静态资源：`\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\www\resources\..`
+    * 忘记密码：
+        * 邮箱找回`http://account.eefocus.com/user/password/find/`
+        * 手机找回`http://account.eefocus.com/user/password/mreset/`
+* 注册 `//account.eefocus.com/user/register`
+
 #### 2017/11/1
 * 例会
 * 启动win10内置linux子系统
