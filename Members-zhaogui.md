@@ -13,8 +13,8 @@
     * 线上图片清晰度有点模糊，试着和后端沟通调试最清晰的格式。
 *  请假2h
 ### 2017/10/31
-*  【项目整理】智在人为活动活动文档补齐
-    * [项目整理](https://github.com/eefocus/deploy/wiki/%E4%B8%AD%E5%9B%BD%EF%BC%88%E5%B8%B8%E5%B7%9E%EF%BC%89%E5%85%89%E7%94%B5%E4%BA%A7%E4%B8%9A%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E4%BA%BA%E6%89%8D%E9%AB%98%E5%B3%B0%E8%AE%BA%E5%9D%9B%E9%A1%B5%E9%9D%A2)
+*  【整理】智在人为活动活动文档补齐
+    * [地址](https://github.com/eefocus/deploy/wiki/%E4%B8%AD%E5%9B%BD%EF%BC%88%E5%B8%B8%E5%B7%9E%EF%BC%89%E5%85%89%E7%94%B5%E4%BA%A7%E4%B8%9A%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E4%BA%BA%E6%89%8D%E9%AB%98%E5%B3%B0%E8%AE%BA%E5%9D%9B%E9%A1%B5%E9%9D%A2)
 ### 2017/10/30
 *  大赛中文版移动端+网站更新内容
     * 和前端沟通一下banner图片处理
