@@ -1,7 +1,14 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-#### 2017/11/6
+#### 2017/11/06
+* 登录注册Bug修复
+    * 后台`192.168.0.31 account.eefocus.com/admin`
+    * 注册模板 `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-index.phtml`
+    * 修复IE10、360等输入框默认提示，如关闭，密码查看等
+    * 修复输入栏Focus时样式变化
+    * 修复服务条款#1483
+    * 修改判断是否选择功能
 ***
 #### 2017/11/3
 * 了解用户登录注册功能
