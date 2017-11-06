@@ -15,6 +15,15 @@
 
 # Log Book
 
+#### 2017/11/06
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+
+----
+
+#### 2017/11/03
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 社区的环境较为复杂，作为下一步适配目标
+
 #### 2017/11/02
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 把爱板网商城依赖的coolphp框架集成到代码目录，简化部署
