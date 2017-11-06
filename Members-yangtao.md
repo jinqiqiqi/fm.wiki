@@ -1,7 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-
+#### 2017/11/6
+***
+#### 2017/11/3
+* 了解用户登录注册功能
+* win10上使用Docker失败，无法正常使用开发环境，运维卢朋和晓诗正在排查
+    * 
 #### 2017/11/2
 * 登录 `//sso.eefocus.com/module.php/core/loginuserpass.php?`+`字段`
     * 初始登录模板：`\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\themes\passport\core\loginuserpass.php`
