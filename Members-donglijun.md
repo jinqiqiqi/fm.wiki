@@ -16,6 +16,7 @@
 # Log Book
 
 #### 2017/11/06
+* 摩尔吧外包设计讨论
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
 
 ----
