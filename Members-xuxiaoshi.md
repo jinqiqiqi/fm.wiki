@@ -1,5 +1,13 @@
 **[>返回成员列表](Members)**
 
+#### 2017/11/06
+* 继续配置docker
+    * 配置moore8，遇到一些问题。
+        * nginx配置文件里fastcgi_params.sso需要改成fastcgi_params_sso
+        * Primary script unknown，查看代码路径。
+        * 白屏 可能是数据库无法读取 database.php里mysql改成mysqli，或者在Dockerfile里加上mysql的ext
+    * 打包moore8静态文件，放入199
+
 #### 2017/11/03
 * 继续查阿里云封禁网站的问题
     * 发现似乎不是域名的拦截
