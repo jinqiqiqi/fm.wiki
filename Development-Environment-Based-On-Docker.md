@@ -82,8 +82,10 @@
 sso.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/09
 account.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/11
 www.eeboard.com<br />jingyan.eeboard.com | php:5.6-apache | 董利军 | 2017/10/13
-search.eefocus.com | php:5.6-fpm| 徐晓诗 |  2017/11/06
+search.eefocus.com | php:5.6-fpm | 徐晓诗 |  2017/11/06
 www.cirmall.com | | | 
+comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/07
+eefocus-community | php:5.6-fpm | 董利军 | 
 www.eefocus.com (pi) | | | 
 www.eefocus.com (legacy) | | | 
 www.moore8.com | | | 
