@@ -1,4 +1,9 @@
 **[>返回成员列表](Members)**
+### 2017/11/07
+   * 编写测试环境bbs.cirmall.com更新脚本
+   * 更新d5关联广告索引
+   * 适配bbs.cirmall.com的docker环境
+
 ### 2017/11/06
    * 搭建bbs.cirmall.com测试环境
    * 测试新版本docker更新代码
