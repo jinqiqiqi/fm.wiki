@@ -15,8 +15,13 @@
 
 # Log Book
 
+#### 2017/11/07
+* 部门例会
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+
 #### 2017/11/06
 * 摩尔吧外包设计讨论
+    * 由贵贵整理汇总修改建议
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
 
 ----
