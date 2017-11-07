@@ -88,7 +88,7 @@ comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/07
 eefocus-community (pi) | php:5.6-fpm | 董利军 | 
 www.eefocus.com (pi) | | | 
 www.eefocus.com (legacy) | | | 
-www.moore8.com | | | 
+www.moore8.com | php:5.6-fpm | 徐晓诗 |  2017/11/07
 www.datasheet5.com | | | 
 
 ### 参考资料
