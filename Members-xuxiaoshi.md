@@ -1,5 +1,24 @@
 **[>返回成员列表](Members)**
 
+#### 2017/11/07
+* 广告有个文字链客户无法统计
+    * 我们这里可以统计到，但是客户那边不行
+    * 怀疑是链接跳转导致不能统计
+    * 但是有一些其他带跳转的链接是可以统计到的
+    * 跳转的时候后面的参数没有问题，都保留着。
+    * 仔细看一下链接，发现第一个参数和第二个参数之间用了?不是&，这样就只读到了第一个参数。
+    ```
+    https://igbt-driver.power.com/zh-hans/products/scale-idriver-ic-family/scale-idriver/?adsource=aden_eefocus_728x90_scaleidriver?utm_campaign=scale-idriver&utm_medium=display&utm_source=eefocus&utm_content=text&utm_term=igbt+scale-idriver+motor+supplyframe+cn&AdSource=Aden_EEFocus_ScaleiDriver_TextAd
+    ```
+    应该是这样的
+    ```
+    https://igbt-driver.power.com/zh-hans/products/scale-idriver-ic-family/scale-idriver/?adsource=aden_eefocus_728x90_scaleidriver&utm_campaign=scale-idriver&utm_medium=display&utm_source=eefocus&utm_content=text&utm_term=igbt+scale-idriver+motor+supplyframe+cn&AdSource=Aden_EEFocus_ScaleiDriver_TextAd
+    ```
+* 测试环境升级node
+    * 尝试用npm安装最新的n
+    * 用n安装8.7的node
+    * 目前测试环境两个版本共存，尝试让pm2用8.7。
+
 #### 2017/11/06
 * 继续配置docker
     * 配置moore8，遇到一些问题。
