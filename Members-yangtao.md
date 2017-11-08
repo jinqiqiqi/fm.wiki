@@ -4,14 +4,14 @@
 #### 2017/11/07
 * 登录注册Bug修复【2h】
     * 修复修改密码成功之后反馈信息，中英文文件更改
-    * 重置密码：`\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\template\front\password-success.phtml`
-    * 中英文互换文件`\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\locale\zh-cn\default.mo`
+    * 重置密码： `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\template\front\password-success.phtml`
+    * 中英文互换文件 `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\locale\zh-cn\default.mo`
 * 例会
 * 开会---关于电路城移动端改版
 #### 2017/11/06
 * 登录注册Bug修复
-    * 后台`192.168.0.31 account.eefocus.com/admin`
-    * 注册模板 `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-index.phtml`
+    * 后台 `192.168.0.31 account.eefocus.com/admin`
+    * 注册模板  `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-index.phtml`
     * 修复IE10、360等输入框默认提示，如关闭，密码查看等
     * 修复输入栏Focus时样式变化
     * 修复服务条款#1483
