@@ -15,6 +15,10 @@
 
 # Log Book
 
+#### 2017/11/08
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * `comm.eefocus.com`适配完成
+
 #### 2017/11/07
 * 部门例会
 * 电路城移动端改版内部讨论
@@ -22,6 +26,7 @@
     * **刘雷**本周完成技术选型和开发时间预估
     * **杨涛**和**赵蜜**协助参与开发
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 开始适配社区中心和多媒体中心网站`comm.eefocus.com`
 
 #### 2017/11/06
 * 摩尔吧外包设计讨论
