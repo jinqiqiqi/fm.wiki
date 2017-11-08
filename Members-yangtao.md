@@ -1,6 +1,13 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/11/07
+* 登录注册Bug修复【2h】
+    * 修复修改密码成功之后反馈信息，中英文文件更改
+    * 重置密码：`\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\template\front\password-success.phtml`
+    * 中英文互换文件`\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\locale\zh-cn\default.mo`
+* 例会
+* 开会---关于电路城移动端改版
 #### 2017/11/06
 * 登录注册Bug修复
     * 后台`192.168.0.31 account.eefocus.com/admin`
