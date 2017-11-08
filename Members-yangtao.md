@@ -1,6 +1,14 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/11/08
+* 登录注册Bug修复【8h】
+
+    * 修复 `#1465 #1469 #1479 #1483 #1505 #1507 #1512 #1519 #1520 #1522 #1523 #1526`等BUG
+
+    * 密码找回 `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\password-find.phtml`
+    * 激活邮件 `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-resend-activation-success.phtml`
 #### 2017/11/07
 * 登录注册Bug修复【2h】
     * 修复修改密码成功之后反馈信息，中英文文件更改
