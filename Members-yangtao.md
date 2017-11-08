@@ -19,7 +19,7 @@
 * 开会---关于电路城移动端改版
 * 例会
 #### 2017/11/06
-* 登录注册Bug修复
+* 登录注册Bug修复【4h】
     * 后台 `192.168.0.31 account.eefocus.com/admin`
     * 注册模板  `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-index.phtml`
     * 修复IE10、360等输入框默认提示，如关闭，密码查看等
