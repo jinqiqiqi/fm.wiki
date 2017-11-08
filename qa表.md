@@ -1,0 +1,26 @@
+#### 2017/11/06~2017/11/10   
+
+<table>
+<tr>
+    <td rowspan="3"> 爱板网</td>
+    <td>项目名称</td>
+    <td>测试状态</td>
+    <td>备注</td>
+</tr>
+<tr>
+    <td>资料频道附件下载功能优化</td>
+    <td>bug修复中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>爱板网站论坛主页制作需求</td>
+    <td>线上验证中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>SSO</td>
+    <td>登陆注册优化</td>
+    <td>bug修复验证中</td>
+    <td>-</td>
+</tr>
+</table>
