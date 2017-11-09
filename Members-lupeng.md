@@ -3,6 +3,7 @@
    * 配合刘卓查找主站resource显示空白
        - 初步排是因为没有打开cache造成,开启后正常
    * eeboard url规则重写测试
+      - /bbs/portal.php?mod=topic&topicid=2 重写成bbs
    * 在星宇测试环境上安装smb服务
    * 财务要求升级税控机器内存条至4G
  
