@@ -8,6 +8,18 @@
     * 先删除现在的node，然后用yum先安装nodejs，然后更新npm，然后安装n，然后更新pm2。似乎可以。
     * 把/usr/bin/里的node，pm2，npm都软链到/usr/local/bin里，版本都对了。
     * 新版本pm2语法不同，json启动文件的端口部分整合到了env里，要稍作改动。
+* eeboard bbs url跳转
+    ```
+        if ( $request_uri ~* "/bbs/portal.php" ){
+                set $start_uri O;
+       }   
+    if ( $args ~* "mod=topic&topicid=2" ){
+                set $start_uri "${start_uri}K";
+       }   
+    if ( $start_uri = OK ){
+          rewrite ^  http://www.eeboard.com/bbs? last;
+       } 
+    ```
 
 #### 2017/11/08
 * 阿里云测试环境web服务器puppet配置
