@@ -15,6 +15,17 @@
 
 # Log Book
 
+#### 2017/11/10
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+
+#### 2017/11/09
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 社区代码适配完成，已集成网站包括
+        * `www.stmcu.org`
+        * `www.nxpic.org`
+* 电路城移动端改版讨论
+    * 和运营部门确认最终效果图，**彦青**根据讨论结果完善设计
+
 #### 2017/11/08
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * `comm.eefocus.com`适配完成
