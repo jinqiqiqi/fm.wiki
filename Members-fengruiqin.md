@@ -1,12 +1,5 @@
 **[>返回成员列表](Members)**
 
-* eefocus
-* eeboard
-* cirmall
-* moore8
-* 社区
-* 其他
-
 # Schedule
 
 | 项目名称 | 状态 | 负责人 | 备注 |
@@ -50,6 +43,8 @@
 * QQ机器人的需求设想
 
 # Log Book
+
+***
 
 #### 2017/11/10
 * eefocus
