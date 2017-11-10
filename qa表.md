@@ -24,9 +24,14 @@
     <td>-</td>
 </tr>
 <tr>
-    <td>电路城</td>
+    <td rowspan="2">电路城</td>
     <td>测试环境node升级</td>
     <td>测试中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>电路城论坛BUG问题</td>
+    <td>bug跟踪</td>
     <td>-</td>
 </tr>
 <tr>
