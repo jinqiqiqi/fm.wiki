@@ -1,6 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/11/10
+* 登录注册Bug测试修复【8h】
+    * 修复 `#1483 #1528 #1527 #1529` 等bug
+    * 第三方登录绑定模板： `\\192.168.0.31\vhosts\sso.eefocus.com\release\modules\eefocus\templates\bind.php`
+    * 第三方登录配置文件： `\\192.168.0.31\vhosts\sso.eefocus.com\release\modules\eefocus\www\bind.php`
 #### 2017/11/09
 * 登录注册Bug修复，及申请测试【8h】
     * 关于移动端与设计稿不符等Bug 
