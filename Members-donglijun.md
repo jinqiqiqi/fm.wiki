@@ -17,6 +17,15 @@
 
 #### 2017/11/10
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 完善Windows适配，增加集成网站
+        * `analog.eefocus.com`
+        * `ledlight.eefocus.com`
+        * `linear.eefocus.com`
+        * `microchip.eefocus.com`
+        * `rf.eefocus.com`
+        * `tensilica.eefocus.com`
+        * `www.infineonic.org`
+        * `www.openhw.org`
 
 #### 2017/11/09
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
