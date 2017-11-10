@@ -3,8 +3,8 @@
 # Log Book
 #### 2017/11/09
 * 登录注册Bug修复，及申请测试【8h】
-    * 关于移动端与设计稿不符等Bug
-    * 关于猎豹、360、IE等兼容模式浏览器的Bug
+    * 关于移动端与设计稿不符等Bug 
+    * 关于猎豹、360、IE等兼容模式浏览器的Bug `#1490 #1521 #1521`
     * 关于**中英文字体**互换的问题：（优先使用`custom`目录下的文件）
     * 优先使用此目录下的文件： `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\locale\zh-cn\default.po`
     * 接着再使用此目录： `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\locale\zh-cn\default.po`
