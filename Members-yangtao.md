@@ -86,7 +86,7 @@
 * 根据文档启动docker,并尝试启动与非网本地开发环境
     * [基于Docker构建与非网开发环境](https://github.com/eefocus/DevOps/tree/dev-env-based-on-docker)
 * 配置本地路径参数 `.env`，如下：
-```
+```php
 EEF_LOCAL_REPOS_BASE_DIR=Z:/docker/eefocus
 EEF_PROJECT_BASE_DIR=Z:/docker/eefocus-share/opt/vhosts
 EEF_DATA_BASE_DIR=Z:/docker/eefocus-share/data/vhosts
