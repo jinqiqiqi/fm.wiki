@@ -2,6 +2,44 @@
 
 # Log Book
 
+2017/11/13
+***
+#### 2017/11/12
+* **Summary about login register template** 
+```php
+// About the login template
+
+// 初始登录模板：
+\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\themes\passport\core\loginuserpass.php
+// 功能模板：
+\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\templates\..
+// 静态资源：
+\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\www\resources\..
+
+// About the register template
+
+/*
+* 后台发布：192.168.0.31 account.eefocus.com/admin
+* 所有的文件优先使用 ..\usr\custom\module\user\template\..路径，然后使用 ..\usr\module\user\template\..路径
+* 语言文件 ..\usr\custom\user\locale\zh-cn\default.po 编译之后需要和此目录下的 default.mo 同时上传至Git仓库 
+*/
+
+// 注册模板 
+\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-index.phtml
+// 密码找回
+\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\password-find.phtml
+// 重置密码
+\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\user\template\front\password-success.phtml
+// 激活邮件
+\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\module\user\template\front\register-resend-activation-success.phtml
+// 中英文语言文件
+\\192.168.0.31\vhosts\account.eefocus.com\release\usr\custom\user\locale\zh-cn\default.po
+
+// 第三方登录绑定模板：
+\\192.168.0.31\vhosts\sso.eefocus.com\release\modules\eefocus\templates\bind.php
+// 第三方登录配置文件：
+\\192.168.0.31\vhosts\sso.eefocus.com\release\modules\eefocus\www\bind.php
+```
 #### 2017/11/10
 * 登录注册Bug测试修复【8h】
     * 修复 `#1483 #1528 #1527 #1529` 等bug
