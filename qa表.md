@@ -26,24 +26,24 @@
 <tr>
     <td rowspan="2">电路城</td>
     <td>测试环境node升级</td>
-    <td>测试中</td>
+    <td>测试环境确认完毕</td>
     <td>-</td>
 </tr>
 <tr>
     <td>电路城论坛BUG问题</td>
-    <td>bug跟踪</td>
+    <td>线上验证</td>
     <td>-</td>
 </tr>
 <tr>
     <td>edm</td>
     <td>凌力尔特edm</td>
-    <td>测试中</td>
+    <td>完毕</td>
     <td>-</td>
 </tr>
 <tr>
     <td>社区</td>
     <td>ST社区功能优化需求</td>
-    <td>待测试</td>
+    <td>线上验证</td>
     <td>-</td>
 </tr>
 </table>
