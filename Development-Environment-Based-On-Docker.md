@@ -89,7 +89,7 @@ eefocus-community (pi) | php:5.6-fpm | 董利军 | 2017/11/10
 www.eefocus.com (pi) | | | 
 www.eefocus.com (legacy) | | | 
 www.moore8.com | php:5.6-fpm | 徐晓诗 |  2017/11/07
-www.datasheet5.com | | 董利军 | 
+www.datasheet5.com | php:5.6-fpm | 董利军 | 2017/11/13
 
 ### 参考资料
 * [Docker运维之最佳实践](http://geek.csdn.net/news/detail/191112)
