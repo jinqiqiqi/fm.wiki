@@ -2,7 +2,10 @@
 
 # Log Book
 
-2017/11/13
+#### 2017/11/13
+* 与非网主站移动端改版【8h】
+    * 博客主页 `\\192.168.0.21\public\www.eefocus.com\release\usr\module\blog\template\mobile\index-index.phtml` 
+    * 主要完善了头部移动端样式 + 导航
 ***
 #### 2017/11/12
 * **Summary about login register template** 
