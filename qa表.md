@@ -37,7 +37,7 @@
 <tr>
     <td>社区</td>
     <td>ST社区功能优化需求</td>
-    <td>线上验证</td>
+    <td>线上验证OK</td>
     <td>-</td>
 </tr>
 </table>  
