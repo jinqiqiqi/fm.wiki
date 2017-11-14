@@ -6,6 +6,8 @@
    * 排查测试环境bbs.cirmall.com登录问题
       － sso配置需要增加bbs.cirmall.com域名
    * 排查开发环境主站及文章无法访问问题
+   * 排查线上社区 文章慢
+     － 21nfs与22互备时IO比较高影响网站
    * 更改docker适配openhw
    * 配置电脑给moore8办公室人员使用
 ***
