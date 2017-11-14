@@ -1,5 +1,15 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/13
+* 申请ASN和IP段
+    * 两种选择：
+        * APNIC https://www.apnic.net/get-ip/application-process/
+        * CNNIC http://www.cnnic.cn/jczyfw/ipas/IPv4dzsq/
+    * APNIC便宜，但是是整个亚太地区的，中国应该还是走CNNIC。
+    * 需要跟两家ISP签订BGP协议，暂时没有，可以后补。
+    * 咨询联通是否可以拉另一根线进来，联通说可以，拿到ASN后可以补交给CNNIC。
+    * 着手开始填表。
+
 #### 2017/11/10
 * docker适配主站
     * 难点在新主站老主站和文章页同一个url要运行不同的代码
