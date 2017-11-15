@@ -6,7 +6,9 @@
     * 感觉是npm install失败 
     * 可能是volume挂载的时候覆盖了node_modules
     * 把npm放在脚本里，然后cmd执行这个脚本，这样就能在mount之后运行cmd。
-    * 亲测成功。
+    * 亲测成功。但是这样导致每次修改都要重新npm install
+    * 想别的办法，复制package.json进docker，然后在Dockerfile里npm install。
+    * 亲测成功
 
 #### 2017/11/14
 * 申请ASN和IP段
