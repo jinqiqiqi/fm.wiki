@@ -1,5 +1,25 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/15
+* 继续docker配置cirmall
+    * 发现node_modules是空的
+    * 感觉是npm install失败 
+    * 可能是volume挂载的时候覆盖了node_modules
+    * 把npm放在脚本里，然后cmd执行这个脚本，这样就能在mount之后运行cmd。
+    * 亲测成功。
+
+#### 2017/11/14
+* 申请ASN和IP段
+    * 填表
+    * 找到一个all-in-one的表，但是只有中文
+    * 把部分翻译成英文，因为需要国外那边填一些东西。
+* docker配置cirmall
+    * node和nginx php不同
+    * 发现pm2启动后container直接退出了
+    * 应该是因为前台没有东西执行，pm2在后台。
+    * 换成node app.js启动，可以成功。
+    * 但是网站无法访问。
+
 #### 2017/11/13
 * 申请ASN和IP段
     * 两种选择：
