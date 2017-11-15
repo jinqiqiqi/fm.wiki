@@ -1,7 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-
+#### 2017/11/14
+* 与非网主站移动端改版【2h】
+    * 关于移动端头部能否通用，细节优化，目前主要将博客的移动端头部建立单独文件
+* 例会
+* 开会
+    * 关于电路城移动端改版，刘雷综合演讲【2h】 
 #### 2017/11/13
 * 与非网主站移动端改版【8h】
     * 博客主页 `\\192.168.0.21\public\www.eefocus.com\release\usr\module\blog\template\mobile\index-index.phtml` 
