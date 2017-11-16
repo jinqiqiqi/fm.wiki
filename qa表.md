@@ -20,24 +20,41 @@
 <tr>
     <td>SSO</td>
     <td>登陆注册优化</td>
-    <td>bug修复验证中</td>
+    <td>新版已上线，目前线上没有问题</td>
     <td>-</td>
 </tr>
 <tr>
-    <td rowspan="2">电路城</td>
+    <td rowspan="3">电路城</td>
     <td>测试环境node升级</td>
     <td>测试环境确认完毕</td>
     <td>-</td>
 </tr>
 <tr>
     <td>电路城论坛BUG问题</td>
-    <td>线上验证</td>
+    <td>已上线，线上验证ok</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>技术专题页显示两张Banner问题</td>
+    <td>线上已修改，去掉背景图</td>
     <td>-</td>
 </tr>
 <tr>
     <td>社区</td>
     <td>ST社区功能优化需求</td>
     <td>线上验证OK</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>EDM</td>
+    <td>英飞凌EDM</td>
+    <td>测试OK</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>D5</td>
+    <td>D5外链在部分浏览器中不能打开</td>
+    <td>已上线，线上验证ok</td>
     <td>-</td>
 </tr>
 </table>  
@@ -81,7 +98,7 @@
     <td>-</td>
 </tr>
 <tr>
-    <td>edm</td>
+    <td>EDM</td>
     <td>凌力尔特edm</td>
     <td>完毕</td>
     <td>-</td>
