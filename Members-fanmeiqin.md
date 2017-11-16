@@ -8,7 +8,7 @@
 sso.eefocus.com | 可以访问 | - | - 
 account.eefocus.com | 可以访问 | - | - 
 www.eeboard.com<br />jingyan.eeboard.com | 可以访问 | - | - 
-search.eefocus.com | - | - | - 
+search.eefocus.com | 可以访问 | - | - 
 www.cirmall.com | - | - | - 
 bbs.cirmall.com | - | - | - 
 comm.eefocus.com (pi) | - | - | - 
