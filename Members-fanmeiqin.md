@@ -1,7 +1,27 @@
 **[>返回成员列表](Members)**  
+#### 2017/11/16   
+* **docker**    
+    *    在win10上用docker配测试环境，目前本机可以访问的环境如下： 
+  
+域名 | 本机环境 | 备注1 | 备注2 
+---- | ---- | ---- | ----
+sso.eefocus.com | 可以访问 | - | - 
+account.eefocus.com | 可以访问 | - | - 
+www.eeboard.com<br />jingyan.eeboard.com | 可以访问 | - | - 
+search.eefocus.com | - | - | - 
+www.cirmall.com | - | - | - 
+bbs.cirmall.com | - | - | - 
+comm.eefocus.com (pi) | - | - | - 
+eefocus-community (pi) | - | - | - 
+www.eefocus.com (pi) | - | - | - 
+www.eefocus.com (legacy) | - | - | - 
+www.moore8.com | 可以访问 | - | - 
+www.datasheet5.com | 可以访问 | - | - 
+\- | - | - | -  
+
 #### 2017/11/15   
 * **用户注册流程优化线上验证** 3h  
-    *     
+    *     PC端/移动端验证过了，线上没发现问题。
 * **docker**    
     *    在win10上用docker配测试环境，目前本机可以访问摩尔吧，爱板，爱板经验频道。 
 
