@@ -1,6 +1,15 @@
 **[< 返回成员列表](Members)**
 
 #### 2017/11/15
+* eeboard测试环境登录失败
+    * 提示SAML文件找不到
+    * 这个应该是在ssp-client里的，看了下各个配置都完好
+    * 经验 bbs都没有问题，只有wordpress有问题。进代码看是不是哪里没有load进去。
+    * 发现文章也打不开。
+    * 清了下memcache，好了。
+* 
+
+#### 2017/11/15
 * 继续docker配置cirmall
     * 发现node_modules是空的
     * 感觉是npm install失败 
