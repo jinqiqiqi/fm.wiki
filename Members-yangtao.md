@@ -1,6 +1,13 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/11/16
+* 与非网主站移动端改版
+    * 通用头部细化【90%】
+    * 博客详情页
+    * 原创页面结构重构，原始模板数据需要重新排版
+    * 原创： `\\192.168.0.31\vhosts\www.eefocus.com\release\usr\custom\module\activity\template\front\m-index.phtml`
+    * 博主页面： `\\192.168.0.31\vhosts\www.eefocus.com\release\usr\module\blog\template\mobile\homepage-list.phtml`
 #### 2017/11/15
 * 主站登录注册上线，线上问题查看修复【2h】
 * 与非网主站移动端改版【6h】
