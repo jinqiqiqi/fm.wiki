@@ -5,6 +5,10 @@
     * 方便国外测试国内打开网页或者其他连接的速度
     * 目前放在了阿里云的jumpbox上，有公网ip
     * 限制了特定ip的连接。
+* windows配置cirmall docker
+    * entrypoint.sh文件要改成unix格式，否则报错
+    * 配置文件有个路径错误
+    * 现在出现一个mysql的lib的语法错误
 
 #### 2017/11/16
 * eeboard测试环境登录失败
