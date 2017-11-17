@@ -19,6 +19,7 @@
 #### 2017/10/16
 * 简历筛选
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 集成`www.cirmall.com`
 
 #### 2017/10/15
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
