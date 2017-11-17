@@ -88,6 +88,7 @@ www.cirmall.com | node:8 | 刘雷 | 2017/11/16
 bbs.cirmall.com | php:5.6-fpm | 卢朋 | 2017/11/15
 comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/08
 eefocus-community (pi) | php:5.6-fpm | 董利军 | 2017/11/10
+www.openhw.org | php:5.6-fpm | 卢朋 | -
 www.eefocus.com (pi) | | | 
 www.eefocus.com (legacy) | | | 
 www.moore8.com | php:5.6-fpm | 徐晓诗 |  2017/11/07
