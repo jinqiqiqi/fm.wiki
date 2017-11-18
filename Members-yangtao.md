@@ -1,6 +1,13 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/11/18【加班】
+* 与非网主站移动端改版
+    * 资讯文章详情页 【70%】
+        * 主要重新布局文章页底部详情内容，多种情况判断，如：页数、作者简介、与非网二维码、全部评论、继续阅读、相关推荐等
+    * 资讯模板 `\\192.168.0.31\vhosts\www.eefocus.com.article\release\usr\theme\channel\template\layout-mobile.phtml`
+    * 全部评论 `\\192.168.0.31\vhosts\www.eefocus.com.article\release\usr\module\comment\template\front\comment-lead.phtml`
 #### 2017/11/17
 * 与非网主站移动端改版
     * 博客列表页【90%】
