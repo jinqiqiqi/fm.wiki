@@ -1,6 +1,15 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/11/17
+* 与非网主站移动端改版
+    * 博客列表页【90%】
+    * 博客详情页【90%】
+    * 资讯首页列表页【70%】
+    * 资讯文章详情页【10%】
+    * 资讯：`\\192.168.0.31\vhosts\www.eefocus.com.article\release\usr\module\article\template\front\list-mindex.phtml`
+    * 资讯详情：`\\192.168.0.31\vhosts\www.eefocus.com.article\release\usr\module\channel\template\front\index-mdetail.phtml`
+    * 文章页开发环境配置hosts：`192.168.0.31 engine.eefocus.com`，URL：`http://engine.eefocus.com/article`
 #### 2017/11/16
 * 与非网主站移动端改版
     * 通用头部细化【90%】
