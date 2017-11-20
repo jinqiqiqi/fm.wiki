@@ -16,6 +16,16 @@
 
 # Log Book
 
+#### 2017/10/20
+* 部门例会
+
+----
+
+#### 2017/10/17
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * Windows上运行`www.cirmall.com`还存在问题，需要继续调试
+* 尝试升级`bbs.cirmall.com`的`Discuz`版本
+
 #### 2017/10/16
 * 简历筛选
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
