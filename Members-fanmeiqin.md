@@ -18,7 +18,7 @@ search.eefocus.com | 可以访问 | - | -
 www.cirmall.com | - | - | - 
 bbs.cirmall.com | - | - | - 
 comm.eefocus.com (pi) | - | - | - 
-eefocus-community (pi) | - | - | - 
+eefocus-community (pi) | 可以访问 | - | - 
 www.eefocus.com (pi) | - | - | - 
 www.eefocus.com (legacy) | - | - | - 
 www.moore8.com | 可以访问 | - | - 
