@@ -7,6 +7,48 @@
 * stepfpga改版
 * 用户注册登录优化（上线时，后台激活方式改为自动激活）
 
+#### 2017/11/17
+* (1h) D5 器件更新，修改csv 中json格式问题
+* (3h) eeboard 下载优化 & 资料搜索上线
+    * 修改文档页url
+    * 原数据批量处理为新的short code
+* (2h) 经验频道首页添加吸金榜单
+* docker sso登录无限重定向，待解决
+
+#### 2017/11/16
+* (2h) D5 线上qq浏览器访问问题，默认IE模式打开，在ie8以下的浏览器mouser网站已不支持，修改meta默认极速模式qq浏览器不支持
+* docker
+    * win10 d5环境问题（lib/boot/engine.xoops.ini 修改debug模式，需要重启docker）,目录结构有问题已经修改bat脚本
+    * win10 eeboard wordpress环境，memcache冲突，修改脚本取消memcache采用本地cache
+    * 本地account sso环境配置
+
+#### 2017/11/15
+* (4h) 登录注册上线
+    * merge user分支冲突问题解决
+    * sso上线脚本问题，两台服务器不同步（目前gitpull）
+    * account清空全部缓存时出现权限问题，经排查清缓存时会在cache目录touch index.html，服务器禁用了touch函数
+    * sso展示缓存问题，添加js/css文件版本号
+    * 密码可视化重新绑定事件的bug
+* (4h) docker私有仓库
+    * timeout问题：docker配置了代理
+    * 通过api查看私有仓库版本：http://192.168.0.199:5000/v2/_catalog  http://192.168.0.199:5000/v2/src_php-www-moore8-com/tags/list
+    * win10 eeboard wordpress环境问题，有插件使用了bbs相关内容，需要先安装eeboard bbs
+
+#### 2017/11/14
+* 例会
+* (1h) D5广告403问题，digikey本身链接访问不了
+* (4h) docker环境配置
+    * moore8 写入权限问题：修改挂载目录权限为docker/www-data的用户id
+    * 私有docker registry
+        * 允许http：/usr/lib/systemd/system/docker.service => /usr/bin/dockerd --insecure-registry 192.168.0.199:5000
+        * push镜像时timeout
+
+#### 2017/11/13
+* (6h) stepfpga 管脚分配相关接口
+* (2h) 登录注册 bug，警告框无法关闭
+
+---
+
 # Log Book
 #### 2017/11/10
 * (8h) centos docker环境搭建测试
