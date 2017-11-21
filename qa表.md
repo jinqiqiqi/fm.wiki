@@ -2,42 +2,15 @@
 
 <table>
 <tr>
-    <td rowspan="2"> 爱板网</td>
+    <td>站点名称</td>
     <td>项目名称</td>
     <td>测试状态</td>
     <td>备注</td>
 </tr>
 <tr>
-    <td>资料频道附件下载功能优化</td>
-    <td>测试环境ok，上线ok</td>
-    <td>-</td>
-</tr>
-<tr>
-    <td>SSO</td>
-    <td>登陆注册优化</td>
-    <td>新版已上线，目前线上没有问题</td>
-    <td>-</td>
-</tr>
-<tr>
-    <td rowspan="3">电路城</td>
-    <td>测试环境node升级</td>
-    <td>测试环境确认完毕</td>
-    <td>-</td>
-</tr>
-<tr>
-    <td>电路城论坛BUG问题</td>
-    <td>已上线，线上验证ok</td>
-    <td>-</td>
-</tr>
-<tr>
-    <td>技术专题页显示两张Banner问题</td>
-    <td>线上已修改，去掉背景图</td>
-    <td>-</td>
-</tr>
-<tr>
     <td>D5</td>
     <td>D5外链在部分浏览器中不能打开</td>
-    <td>已上线，线上验证ok</td>
+    <td>目前QQ浏览器打开无法默认为急速模式</td>
     <td>-</td>
 </tr>
 </table>  
