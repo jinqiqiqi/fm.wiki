@@ -1,5 +1,11 @@
 **[>返回成员列表](Members)**  
 
+#### 2017/11/21   
+* **docker**    
+    *    在win10上用docker配测试环境，bbs.cirmall.com可以访问了。
+    *    F:\docker\eefocus\DevOps\src\aio\nginx\conf.d这个路径下的bbs-cirmall-com.conf有不对的地方，本地做了修改，可以正常访问了。   
+    *    bbs可以正常访问后，没法登陆本地环境的sso，卢朋修改了配置文件，可以正常登陆。  
+
 域名 | win10本地环境 | 备注1 | 备注2 
 ---- | ---- | ---- | ----
 sso.eefocus.com | 可以访问 | - | - 
@@ -15,11 +21,18 @@ www.eefocus.com (legacy) | - | - | -
 www.moore8.com | 可以访问 | - | - 
 www.datasheet5.com | 可以访问 | - | - 
 \- | - | - | -  
+  
+* **BBS升级测试**  
+    *   bbs.cirmall.com升级到了新版本。部署到指定的脚本分支，在本地环境进行测试。  
 
+  
 #### 2017/11/20   
 * **docker**    
     *    在win10上用docker配测试环境，尝试访问cirmall的页面。  
- 
+* **win10配置docker环境注意点**  
+    *    1.确保`X:\docker\eefocus-share\data\vhosts`这个路径下各个站的目录下都有数据。
+    *    2.运行bat文件时最好从C:\Windows\System32下找到cmd.exe以管理员的身份运行这个exe，然后再cmd窗口到指定的路径执行相应的bat文件。否则系统用户没有相应的权限时，无法执行。  
+  
 ***
 #### 2017/11/17   
 * **docker**    
