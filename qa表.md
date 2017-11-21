@@ -110,12 +110,13 @@
 
 <table>
 <tr>
-    <td rowspan="3"> 爱板网</td>
+    <td>站点名称</td>
     <td>项目名称</td>
     <td>测试状态</td>
     <td>备注</td>
 </tr>
 <tr>
+    <td rowspan="2"> 爱板网</td>
     <td>资料频道附件下载功能优化</td>
     <td>测试环境ok，待确认上线</td>
     <td>-</td>
