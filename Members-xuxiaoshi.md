@@ -1,5 +1,23 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/19
+* 主站docker登录问题排查
+    * 发现是sspmod_saml_Message::processResponse里destination不符合，www.eefocus.com/saml/index/acs/sid-sp vs www.eefocus.com:8082/saml/index/acs/sid-sp，因为在docker里有端口，想办法解决。
+
+
+#### 2017/11/18
+* 联系CNNIC关于最后一些不确定的问题
+    * 得到回复说是cnnic申请的ip不能在香港用
+    * 重新换apnic申请
+    * 联系apnic，确认ip可以在香港用，5天审核，价格1500AUD左右。
+    * 开始填表
+    * 提交
+* 申请阿里云服务器用作bom2buy的monitor环境
+    * 需要财务先充钱
+    * 然后需要用灵动的账户，但是阿里云不能修改发票抬头
+    * 重新申请阿里云账户，处理了一些转账的事情。。。
+* github merge 回滚相关事宜
+    
 #### 2017/11/17
 * 继续docker主站文章页配置
     * 现在主页和文章页可以跑起来，剩下一些细节，比如登录注册，有些问题。
