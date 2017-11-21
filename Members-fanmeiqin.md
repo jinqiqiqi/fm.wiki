@@ -1,7 +1,5 @@
 **[>返回成员列表](Members)**  
-#### 2017/11/20   
-* **docker**    
-    *    在win10上用docker配测试环境，尝试访问cirmall的页面。  
+
 域名 | win10本地环境 | 备注1 | 备注2 
 ---- | ---- | ---- | ----
 sso.eefocus.com | 可以访问 | - | - 
@@ -9,14 +7,18 @@ account.eefocus.com | 可以访问 | - | -
 www.eeboard.com<br />jingyan.eeboard.com | 可以访问 | - | - 
 search.eefocus.com | 可以访问 | - | - 
 www.cirmall.com | - | - | - 
-bbs.cirmall.com | - | - | - 
+bbs.cirmall.com | 可以访问 | - | - 
 comm.eefocus.com (pi) | - | - | - 
-eefocus-community (pi) | 可以访问 | - | - 
+eefocus-community (pi) | 可以访问 | OPenHW除外 | - 
 www.eefocus.com (pi) | - | - | - 
 www.eefocus.com (legacy) | - | - | - 
 www.moore8.com | 可以访问 | - | - 
 www.datasheet5.com | 可以访问 | - | - 
 \- | - | - | -  
+
+#### 2017/11/20   
+* **docker**    
+    *    在win10上用docker配测试环境，尝试访问cirmall的页面。  
  
 ***
 #### 2017/11/17   
