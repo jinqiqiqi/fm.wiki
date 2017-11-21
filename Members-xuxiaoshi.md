@@ -2,7 +2,7 @@
 
 #### 2017/11/19
 * 主站docker登录问题排查
-    * 发现是sspmod_saml_Message::processResponse里destination不符合，www.eefocus.com/saml/index/acs/sid-sp vs www.eefocus.com:8082/saml/index/acs/sid-sp，因为在docker里有端口，想办法解决。
+    * 发现是sspmod_saml_Message::processResponse里destination不符合，www.eefocus.com/saml/index/acs/sid-sp vs  www.eefocus.com:8082/saml/index/acs/sid-sp ，因为在docker里有端口，想办法解决。
 
 
 #### 2017/11/18
