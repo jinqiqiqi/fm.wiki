@@ -1,6 +1,6 @@
 **[< 返回成员列表](Members)**
 
-#### 2017/11/19
+#### 2017/11/21
 * 主站docker登录问题排查
     * 发现是sspmod_saml_Message::processResponse里destination不符合，www.eefocus.com/saml/index/acs/sid-sp vs  www.eefocus.com:8082/saml/index/acs/sid-sp ，因为在docker里有端口，想办法解决。
     * nigix有个sub_filter功能，但是发现只是最后显示的时候替换string而已，内部还是带端口的，无法使用。
@@ -16,8 +16,7 @@
 * 在新开的灵动阿里云新建实例
     * 共7个实例，每个区域1个。
 
-
-#### 2017/11/18
+#### 2017/11/20
 * 联系CNNIC关于最后一些不确定的问题
     * 得到回复说是cnnic申请的ip不能在香港用
     * 重新换apnic申请
