@@ -3,6 +3,14 @@
 #### 2017/11/19
 * 主站docker登录问题排查
     * 发现是sspmod_saml_Message::processResponse里destination不符合，www.eefocus.com/saml/index/acs/sid-sp vs  www.eefocus.com:8082/saml/index/acs/sid-sp ，因为在docker里有端口，想办法解决。
+    * nigix有个sub_filter功能，但是发现只是最后显示的时候替换string而已，内部还是带端口的，无法使用。
+* 帮同事配置mac的扫描
+    * 尝试用原有办法配置，扫描失败！
+    * 扫描仪无法连接到mac
+    * 经查发现最新版本的10.13系统取消了ftp
+    * 尝试用smb，也不行，smb连windows都连不上，应该是打印机内部smb有问题。
+    * 找第三方软件给mac开启ftp服务，找到。
+    * 重新配置，有坑，打印机端的路径应该是/，因为在ftp断已经配置了默认路径，打印机端直接进去就行，不然会连不上。
 
 
 #### 2017/11/18
