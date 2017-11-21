@@ -16,11 +16,18 @@
 
 # Log Book
 
+#### 2017/10/21
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 修复`www-cirmall-com`登录问题
+* [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
+    * 修复升级不完善的地方
+    * 部分定制代码处没有添加注释，顺便补充完整
+
 #### 2017/10/20
 * 部门例会
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 合并`www-openhw-org`的集成代码
-* [升级`bbs.cirmall.com`的`Discuz`版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
+* [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
 
 ----
 
