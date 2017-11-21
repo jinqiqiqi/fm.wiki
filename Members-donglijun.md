@@ -18,6 +18,9 @@
 
 #### 2017/10/20
 * 部门例会
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 合并`www-openhw-org`的集成代码
+* 升级`bbs.cirmall.com`的`Discuz`版本
 
 ----
 
