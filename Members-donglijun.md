@@ -16,6 +16,15 @@
 
 # Log Book
 
+#### 2017/10/22
+* 排查电路城附件不能下载的故障
+    * 发现`download.cirmall.com`在七牛上的CNAME设置和DNSPod上不一致
+        * 七牛：`7d9nap.v1.com.z0.glb.qiniudns.com`
+        * DNSPod：`7d9nap.v1.dl.z0.glb.qiniudns.com`
+    * 需要确认变动是发生在我们这边还是七牛方面
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+* [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
+
 #### 2017/10/21
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 修复`www-cirmall-com`登录问题
