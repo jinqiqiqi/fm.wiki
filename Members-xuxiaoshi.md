@@ -1,5 +1,10 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/22
+* 主站docker登录问题修复
+    * 可以通过 fastcgi_params SERVER_PORT 80 来将传入php的端口号改为80.
+    * 可以登录了。
+
 #### 2017/11/21
 * 主站docker登录问题排查
     * 发现是sspmod_saml_Message::processResponse里destination不符合，www.eefocus.com/saml/index/acs/sid-sp vs  www.eefocus.com:8082/saml/index/acs/sid-sp ，因为在docker里有端口，想办法解决。
