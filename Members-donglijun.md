@@ -23,7 +23,9 @@
         * DNSPod：`7d9nap.v1.dl.z0.glb.qiniudns.com`
     * 需要确认变动是发生在我们这边还是七牛方面
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 排查`www-cirmall-com`在Windows上运行错误问题
 * [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
+    * 合并代码上线
 
 #### 2017/10/21
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
