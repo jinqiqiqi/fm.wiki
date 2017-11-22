@@ -24,6 +24,7 @@
     * 需要确认变动是发生在我们这边还是七牛方面
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 排查`www-cirmall-com`在Windows上运行错误问题
+        * `node_modules`目录下包含大量`._`开头的文件，应该是Mac系统生成的，全部删除即可
 * [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
     * 合并代码上线
 
