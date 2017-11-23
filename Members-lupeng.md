@@ -1,4 +1,16 @@
 **[>返回成员列表](Members)**
+### 2017/11/22
+   * **更新代码**
+       * openhw  OpenHW社区底部联系人信息变动
+       * cirmall 
+       * bbs.cirmall.com 
+  * 配合杨涛更改线上文件
+  * win10 docker 出错 文件路径存在，显示一直出错
+     - 重启电脑解决
+  * 配合刘卓检测eeboard binlog日志
+  * 给同事mac安装打印机扫描
+  * openhw登录匹配成功
+      - 之前一直思路重写nginx规则，按晓诗重写php 端口 fastcgi_param SERVER_PORT 80 成功登录
 ### 2017/11/21
    * **更新代码**
        * eeboard 
