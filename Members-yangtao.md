@@ -1,6 +1,22 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 2017/11/23
+* 与非网主站移动端改版【申请测试】
+    * 修复移动端间差异性、与设计稿不符等bug
+    * 测试发现一些未知bug，原因在于某些模板没有调取新的样式及功能
+    * 部分链接跳转不能正常跳转，可能与测试环境有关等
+#### 2017/11/22
+* 与非网主站移动端改版
+    * 在线课程：三种类型判断，顺序倒序判断，数据转义 
+    * 技术讨论：跨头部判断获取数据
+    * 通用头部通过url判断当前页面，导航条定位滑动并高亮
+    * 新增版块：
+    * 电路方案 `http://www.eefocus.com/activity/m/circuitry`
+    * 开发板评测 `http://www.eefocus.com/activity/m/evaluation`
+    * 技术讨论 `http://www.eefocus.com/activity/m/community`
+    * 在线课程 `http://www.eefocus.com/activity/m/course`
 #### 2017/11/21
 * 与非网主站移动端改版
     * 开发板评测【90%】
