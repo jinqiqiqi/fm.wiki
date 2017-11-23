@@ -10,7 +10,8 @@
   * 配合刘卓检测eeboard binlog日志
   * 给同事mac安装打印机扫描
   * openhw登录匹配成功
-      - 之前一直思路重写nginx规则，按晓诗重写php 端口 fastcgi_param SERVER_PORT 80 成功登录
+      - 之前一直思路重写nginx规则不成功
+      - 按晓诗重写php 端口 fastcgi_param SERVER_PORT 80 成功登录
 ### 2017/11/21
    * **更新代码**
        * eeboard 
