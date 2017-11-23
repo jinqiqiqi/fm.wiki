@@ -1,5 +1,13 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/23
+* bom2buy需要一个cronjob定时检查db发送邮件
+    * 不太了解流程，看一下supplyframe的wiki
+    * 先ssh进teamdev服务器上，这个服务器是用来给大家各种运行脚本，或者一些线上产品代码之外的任务的。
+    * 可能需要virtualenv以不影响其他人的任务，脚本会放在这上面用xxu用户运行。
+    * 直接连接ILB的2033端口（bom2buy的postgre），这样不用把db克隆到teamdev上。
+    * 等待脚本完毕然后测试。
+
 #### 2017/11/22
 * 主站docker登录问题修复
     * 可以通过 fastcgi_params SERVER_PORT 80 来将传入php的端口号改为80.
