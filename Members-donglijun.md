@@ -16,6 +16,14 @@
 
 # Log Book
 
+#### 2017/10/23
+* [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
+    * 验证一个不能修改站点公告的Bug
+        * 不是论坛升级的Bug，是用户注册升级时候的Bug一起的数据错误，通过更新数据库修复
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 合并`www-openhw-org`
+    * 合并`www-eefocus-com`和`www-eefocus-com-article`
+
 #### 2017/10/22
 * 排查电路城附件不能下载的故障
     * 发现`download.cirmall.com`在七牛上的CNAME设置和DNSPod上不一致
