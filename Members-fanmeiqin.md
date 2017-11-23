@@ -6,6 +6,8 @@
     *    1.确保`X:\docker\eefocus-share\data\vhosts`这个路径下各个站的目录下都有数据。
     *    2.运行bat文件时最好从C:\Windows\System32下找到cmd.exe以管理员的身份运行这个exe，然后再cmd窗口到指定的路径执行相应的bat文件。否则系统用户没有相应的权限时，无法执行。 
     *    3.x:\docker\eefocus\DevOps\src\aio\nginx\conf.d这个路径下缺少discuz-static文件  
+    *    4.moore8上传视频，图片没有权限  
+    *    5.D5有部分子网页打不开  
 
 #### 2017/11/21   
 * **docker**    
