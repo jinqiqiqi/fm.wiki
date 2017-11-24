@@ -1,4 +1,9 @@
 **[>返回成员列表](Members)**
+***
+### 2017/11/24
+   * 适配eehub
+   * 配合刘卓调试测试环境eeboard/bbs
+   * 查找线下stat.local.eefocus.com环境 
 ### 2017/11/23
    * **更新代码**
        * eeboard 
