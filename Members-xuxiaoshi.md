@@ -1,5 +1,13 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/24
+* docker适配eehub
+    * 不用grunt，直接node app.js，安装grunt会装上一批新的包，然后会有冲突。
+    * 修改配置文件
+    * 启动
+* stat.local问题排查
+* 提交补充内容给APNIC
+
 #### 2017/11/23
 * bom2buy需要一个cronjob定时检查db发送邮件
     * 不太了解流程，看一下supplyframe的wiki
