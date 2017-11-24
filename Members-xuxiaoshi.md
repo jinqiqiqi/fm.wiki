@@ -18,8 +18,12 @@
 
 #### 2017/11/22
 * 主站docker登录问题修复
+    * 用nginx的rewrite无法解决，只能想办法尝试改代码里的端口，似乎也不合适。
     * 可以通过 fastcgi_params SERVER_PORT 80 来将传入php的端口号改为80.
     * 可以登录了。
+* 熟悉supplyframe的监控系统
+    * grunf + Riemann + Graphite
+    * grunf负责收集日志，传到Riemann的流，然后用Graphite显示成图表。
 
 #### 2017/11/21
 * 主站docker登录问题排查
