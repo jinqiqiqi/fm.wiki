@@ -14,7 +14,7 @@
     <td>-</td>
 </tr>
 <tr>
-    <td rowspan="2">爱板网</td>
+    <td rowspan="3">爱板网</td>
     <td>树莓派线上添加链接</td>
     <td>已上线</td>
     <td>-</td>
@@ -23,6 +23,11 @@
     <td>wordpress文章后台添加采集的功能+经验频道首页添加吸金榜单</td>
     <td>测试中</td>
     <td>-</td>
+</tr>
+<tr>
+    <td>论坛发帖浏览器上图片bug</td>
+    <td>等待修复</td>
+    <td>等待bbs升级后再看这个问题</td>
 </tr>
 <tr>
     <td rowspan="2">主站</td>
