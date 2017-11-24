@@ -14,8 +14,30 @@
     <td>-</td>
 </tr>
 <tr>
-    <td>爱板网</td>
+    <td rowspan="2">爱板网</td>
     <td>树莓派线上添加链接</td>
+    <td>已上线</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>wordpress文章后台添加采集的功能+经验频道首页添加吸金榜单</td>
+    <td>测试中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td rowspan="2">主站</td>
+    <td>与非网主站改</td>
+    <td>测试中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>贝能国际</td>
+    <td>测试中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td rowspan="3">电路城</td>
+    <td>bbs升级</td>
     <td>已上线</td>
     <td>-</td>
 </tr>
