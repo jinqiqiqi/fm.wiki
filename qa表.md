@@ -41,7 +41,7 @@
     <td>-</td>
 </tr>
 <tr>
-    <td rowspan="3">电路城</td>
+    <td>电路城</td>
     <td>bbs升级</td>
     <td>已上线</td>
     <td>-</td>
