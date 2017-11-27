@@ -17,7 +17,12 @@
 # Log Book
 
 #### 2017/11/27
-*  [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
+* [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
+    * 升级初步完成，进入测试阶段
+* 讨论数据平台长时间没有更新EDM数据的解决方案
+    * 更新脚本从2016年7月开始就没有正常运行
+    * **星宇**发现定时脚本有逻辑Bug，导致统计数据一直是不准的
+    * 暂定先不修复历史统计数据，只恢复缺失的Sendy统计数据，并修复脚本逻辑问题
 
 ----
 
