@@ -16,7 +16,26 @@
 
 # Log Book
 
-#### 2017/10/23
+#### 2017/11/27
+*  [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
+
+----
+
+#### 2017/11/24
+* 电路城移动端改版开发工作规划
+    * 分成两阶段实施
+        1. 基于现有的PC架构，开发移动端：功能代码尽可能重用；模板和样式独立于PC端
+        2. 调研基于Vuejs的新的架构方案，重构PC端和移动端，作为电路城2.0版本
+    * 任务分配
+        * **刘雷**主要负责后端功能开发和新架构调研
+        * **杨涛**和**赵蜜**主要负责前端开发，保证优先级高的商业项目进度前提下，每天上午时间分配做电路城开发
+* 服务端开发任务梳理和规划
+    * 多个项目都有内容发布和管理的需求，但是平台众多，缺乏通用的产品
+    * 一个名片管理的后台需要开发
+    * D5元器件抓取的脚本需要优化，可以基于nodejs的抓取方案重构，不再依赖外包
+*  [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
+
+#### 2017/11/23
 * [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
     * 验证一个不能修改站点公告的Bug
         * 不是论坛升级的Bug，是用户注册升级时候的Bug一起的数据错误，通过更新数据库修复
@@ -24,7 +43,7 @@
     * 合并`www-openhw-org`
     * 合并`www-eefocus-com`和`www-eefocus-com-article`
 
-#### 2017/10/22
+#### 2017/11/22
 * 排查电路城附件不能下载的故障
     * 发现`download.cirmall.com`在七牛上的CNAME设置和DNSPod上不一致
         * 七牛：`7d9nap.v1.com.z0.glb.qiniudns.com`
@@ -36,14 +55,14 @@
 * [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
     * 合并代码上线
 
-#### 2017/10/21
+#### 2017/11/21
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 修复`www-cirmall-com`登录问题
 * [升级bbs.cirmall.com的Discuz版本](/eefocus/cndzz/wiki/Upgrading-Discuz)
     * 修复升级不完善的地方
     * 部分定制代码处没有添加注释，顺便补充完整
 
-#### 2017/10/20
+#### 2017/11/20
 * 部门例会
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 合并`www-openhw-org`的集成代码
@@ -51,28 +70,28 @@
 
 ----
 
-#### 2017/10/17
+#### 2017/11/17
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * Windows上运行`www.cirmall.com`还存在问题，需要继续调试
 * 尝试升级`bbs.cirmall.com`的`Discuz`版本
 
-#### 2017/10/16
+#### 2017/11/16
 * 简历筛选
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 集成`www.cirmall.com`
 
-#### 2017/10/15
+#### 2017/11/15
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 讨论集成
         * `bbs.cirmall.com` - 完成
         * `www.cirmall.com`
         * `www.openhw.org`
 
-#### 2017/10/14
+#### 2017/11/14
 * 部门例会
 * 电路城移动端改版规划及前端技术分享
 
-#### 2017/10/13
+#### 2017/11/13
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 集成`www.datasheet5.com`
 
