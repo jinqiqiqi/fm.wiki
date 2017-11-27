@@ -1,7 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-
+#### 2017/11/24
+* 与非网主站移动端改版【bug修复】
+    * 主要修复了git上所提issues
+    * Tag页 `\\192.168.0.31\vhosts\www.eefocus.com.article\release\usr\module\article\template\front\list-mindex.phtml`
+    * 设计技巧二级菜单 `\\192.168.0.31\vhosts\www.eefocus.com.article\release\usr\module\channel\template\front\index-mlist.phtml`
 #### 2017/11/23
 * 与非网主站移动端改版【申请测试】
     * 修复移动端间差异性、与设计稿不符等bug
