@@ -42,7 +42,7 @@ sso.eefocus.com | 可以访问 | - | -
 account.eefocus.com | 可以访问 | - | - 
 www.eeboard.com<br />jingyan.eeboard.com | 可以访问 | - | - 
 search.eefocus.com | 可以访问 | - | - 
-www.cirmall.com | - | - | - 
+www.cirmall.com | 可以访问 | - | - 
 bbs.cirmall.com | 可以访问 | - | - 
 comm.eefocus.com (pi) | - | - | - 
 eefocus-community (pi) | 可以访问 | OPenHW除外 | - 
