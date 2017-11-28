@@ -1,5 +1,16 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/11/28
+* bom2buy测试环境数据库迁移
+    * 目前是跟fcl公用一套数据库，需要单独移出，因为bom2buy的数据库结构需要调整
+    * 在不同的qa服务器上
+
+    ```
+    pg_dump -h us-lax-1w-qa-07.vpc.supplyframe.com -p 5432 --no-owner -x -U fcl -f fcl fcl
+-x (no dump privileges)  —no-owner not dump owner info
+    cat fcl | psql bom2buy  -h us-lax-1w-qa-06.vpc.supplyframe.com -p 5433 -d bom2buy
+    ```
+
 #### 2017/11/27
 * 处理镜像网站
     * 找到镜像站的托管DC的联系方式，发邮件要求处理。
