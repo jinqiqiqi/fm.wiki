@@ -18,6 +18,9 @@
 * puppet重写nginx相关
     * 入口文件一次全部导入，而不是每个站再去软链
     * 在web服务器上控制enable/disable
+* eeboard文章被人抓取
+    * 根据被抓的内容找到相关ip
+    * 封
 
 #### 2017/11/24
 * docker适配eehub
