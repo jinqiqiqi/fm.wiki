@@ -7,7 +7,6 @@
 
     ```
     pg_dump -h us-lax-1w-qa-07.vpc.supplyframe.com -p 5432 --no-owner -x -U fcl -f fcl fcl
--x (no dump privileges)  —no-owner not dump owner info
     cat fcl | psql bom2buy  -h us-lax-1w-qa-06.vpc.supplyframe.com -p 5433 -d bom2buy
     ```
 
