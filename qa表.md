@@ -1,3 +1,57 @@
+#### 2017/11/27~2017/12/1  
+  
+<table>
+<tr>
+    <td>站点名称</td>
+    <td>项目名称</td>
+    <td>测试状态</td>
+    <td>备注</td>
+</tr>
+<tr>
+    <td rowspan="5">爱板网</td>
+    <td>线上bug</td>
+    <td>-</td>
+    <td>活动页的排序待测试  下载页面的描述不对已上线</td>
+</tr>
+<tr>
+    <td>wordpress文章后台添加采集的功能+经验频道首页添加吸金榜单</td>
+    <td>已上线</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>资料频道附件下载功能优化</td>
+    <td>等测试</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>爱板网站论坛主页制作需求</td>
+    <td>等测试</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>爱板网bbs升级</td>
+    <td>等测试</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td rowspan="2">主站</td>
+    <td>与非网主站改</td>
+    <td>测试中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>贝能国际</td>
+    <td>测试中</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>社区</td>
+    <td>修改凌力尔特社区EDM</td>
+    <td>已提交</td>
+    <td>-</td>
+</tr>
+</table>  
+
 #### 2017/11/20~2017/11/24   
 
 <table>
