@@ -8,7 +8,7 @@
     <td>备注</td>
 </tr>
 <tr>
-    <td rowspan="5">爱板网</td>
+    <td rowspan="6">爱板网</td>
     <td>线上bug</td>
     <td>-</td>
     <td>活动页的排序待测试  下载页面的描述不对已上线</td>
@@ -34,14 +34,24 @@
     <td>-</td>
 </tr>
 <tr>
-    <td rowspan="2">主站</td>
-    <td>与非网主站改</td>
-    <td>测试中</td>
+    <td>移动端无法进入论坛</td>
+    <td>线上已修改完</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td rowspan="3">主站</td>
+    <td>与非网主站改版</td>
+    <td>等上线</td>
     <td>-</td>
 </tr>
 <tr>
     <td>贝能国际</td>
-    <td>测试中</td>
+    <td>已上线</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>泰克零距离</td>
+    <td>等上线</td>
     <td>-</td>
 </tr>
 <tr>
