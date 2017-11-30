@@ -19,18 +19,18 @@
 #### 2017/11/30
 * [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
     * 合并代码，准备上线
-* 升级社区论坛Discuz版本
+* [升级社区论坛Discuz版本](/eefocus/deploy/wiki/Upgrading-Discuz)
     * 初步合并完成
 
 #### 2017/11/29
 * [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
     * 测试完成，发现一处被覆盖的定制代码
-* 升级社区论坛Discuz版本
+* [升级社区论坛Discuz版本](/eefocus/deploy/wiki/Upgrading-Discuz)
 
 #### 2017/11/28
 * [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
     * 提交测试
-* 升级社区论坛Discuz版本
+* [升级社区论坛Discuz版本](/eefocus/deploy/wiki/Upgrading-Discuz)
     * 各社区代码是统一的，先基于ST社区做升级测试
 
 #### 2017/11/27
