@@ -83,7 +83,7 @@ sso.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/09
 account.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/11
 www.eeboard.com<br />jingyan.eeboard.com | php:5.6-apache | 董利军 | 2017/10/13
 search.eefocus.com | php:5.6-fpm | 徐晓诗 |  2017/11/06
-www.eehub.cn | node:carbon | 卢朋 | -
+www.eehub.cn | node:carbon | 卢朋 | 2017/12/01
 www.cirmall.com | node:carbon | 刘雷 | 2017/11/16
 bbs.cirmall.com | php:5.6-fpm | 卢朋 | 2017/11/15
 comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/08
