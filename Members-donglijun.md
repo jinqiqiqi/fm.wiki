@@ -15,6 +15,11 @@
     * 建设数据平台
 
 # Log Book
+#### 2017/12/04
+* 部门例会
+* [升级社区论坛Discuz版本](/eefocus/deploy/wiki/Upgrading-Discuz)
+
+----
 
 #### 2017/12/01
 * [升级爱板网论坛的Discuz版本](/eefocus/eeboard/wiki/Upgrading-Discuz)
