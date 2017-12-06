@@ -16,6 +16,10 @@
 
 # Log Book
 
+#### 2017/12/06
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 标记所有定制代码
+
 #### 2017/12/05
 * 部门例会
 * 了解下爱板网使用的WordPress情况
