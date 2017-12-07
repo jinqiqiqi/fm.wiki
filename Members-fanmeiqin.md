@@ -1,5 +1,12 @@
 **[>返回成员列表](Members)**  
+####2017/12/7
+* **docker**
+    *    安装docker报错，  
+` Cannot create container for service node-www-eehub-cn: Drive is unshareable`  
+`Encountered errors while bringing up the project.`  
+没有找到解决办法。  
 
+***
 #### 2017/12/1  
 * **爱板bbs升级** 3h  
     *    上线后发现了一些问题，已经跟踪修改完上线了。 
