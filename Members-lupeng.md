@@ -1,4 +1,10 @@
 **[>返回成员列表](Members)**
+### 2017/12/06
+   * 配合赵蜜更改eeboard/bbs 线上代码 
+   * 配合陈烨升级社区discuz ，并处理升级过程的错误
+      - 升级tensilica 过程出现错误，恢复数据库，并恢复代码
+   * 处理win10 docker www-cirmall过程错误，
+     - 因来会切换网卡导致docker无法识别网卡，因选switch to windows导致无法识别os 切换到swithc to linux顺得进行
 ### 2017/12/05
    * **更新代码**
       * eebaord 爱板网站论坛主页制作需求
