@@ -6,6 +6,11 @@
 `Encountered errors while bringing up the project.`  
 没有找到解决办法。  
 
+####2017/12/6
+* **docker测试环境**
+    *    社区的登陆注册入口都没有展示。   
+待解决。    
+
 ***
 #### 2017/12/1  
 * **爱板bbs升级** 3h  
