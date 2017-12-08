@@ -20,7 +20,7 @@ tensilica| OK | 无法测试 | 同nxpic社区
 * **与非网周年庆**  5H
     *    与非网周年庆活动测试，PC端已经上线。
 * **docker**
-    *    安装docker报错    
+    *    docker报错，build成功，启动容器时报错。      
 ` Cannot create container for service node-www-eehub-cn: Drive is unshareable`  
 `Encountered errors while bringing up the project.`  
 没有找到解决办法。  
