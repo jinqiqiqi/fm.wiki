@@ -20,7 +20,7 @@ tensilica| OK | 无法测试 | 升级后前台页面报错
 * **与非网周年庆**  5H
     *    与非网周年庆活动测试，PC端已经上线。
 * **docker**
-    *    安装docker报错，  
+    *    安装docker报错    
 ` Cannot create container for service node-www-eehub-cn: Drive is unshareable`  
 `Encountered errors while bringing up the project.`  
 没有找到解决办法。  
@@ -29,10 +29,18 @@ tensilica| OK | 无法测试 | 升级后前台页面报错
 * **docker测试环境**
     *    社区的登陆注册入口都没有展示。   
 待解决。    
-    *    按照步骤升级st社区，并记录了升级步骤以及一些注意事项[链接](https://github.com/eefocus/deploy/wiki/%E7%A4%BE%E5%8C%BA%E8%AE%BA%E5%9D%9B%E5%8D%87%E7%BA%A7%E6%B5%8B%E8%AF%95)  
+* **社区论坛升级测试**  
+* **线上DISCUZ勋章功能问题**  
+    *    线上bug，现在已经修复了。
 
 #### 2017/12/5  
+* **社区论坛升级测试**
+    *    按照步骤升级st社区，并记录了升级步骤以及一些注意事项[链接](https://github.com/eefocus/deploy/wiki/%E7%A4%BE%E5%8C%BA%E8%AE%BA%E5%9D%9B%E5%8D%87%E7%BA%A7%E6%B5%8B%E8%AF%95)  
 
+#### 2017/12/4  
+* **爱板网站论坛主页制作需求**
+    *    爱板论坛主页之前遗留了一些问题，这次集中修改了。  
+  
 ***
 #### 2017/12/1  
 * **爱板bbs升级** 3h  
