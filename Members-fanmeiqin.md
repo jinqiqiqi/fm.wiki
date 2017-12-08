@@ -11,10 +11,10 @@ analog | OK | OK |
 rf | OK | OK |
 infineonic | OK | OK |
 microchip | - | - | 没有这个社区的测试环境
-nxpic | OK | 无法测试 | 升级后前台页面报错
+nxpic | OK | 无法测试 | 升级后前台页面报错，可能是纵横搜索插件的关系
 stmcu | OK | OK |
 openhw | OK | 待测试 |
-tensilica| OK | 无法测试 | 升级后前台页面报错
+tensilica| OK | 无法测试 | 同nxpic社区
 
 #### 2017/12/7
 * **与非网周年庆**  5H
