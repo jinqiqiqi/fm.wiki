@@ -16,6 +16,16 @@
 
 # Log Book
 
+#### 2017/12/08
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 审查并合并差异代码
+    * 重构部分定制代码，尽可能消灭侵入式修改
+
+#### 2017/12/07
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 审查并合并差异代码
+    * 重构部分定制代码，尽可能消灭侵入式修改
+
 #### 2017/12/06
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 标记所有定制代码
