@@ -1,4 +1,21 @@
 **[>返回成员列表](Members)**  
+#### 2017/12/8
+* **社区论坛升级测试**
+    *    目前各个社区论坛的测试情况如下：  
+    
+社区 | 环境更新 | 测试 | 备注1 
+---- | ---- | ---- | ----
+LED | OK | OK |
+linear | OK | OK |
+analog | OK | OK |
+rf | OK | OK |
+infineonic | OK | OK |
+microchip | - | - | 没有这个社区的测试环境
+nxpic | OK | 无法测试 | 升级后前台页面报错
+stmcu | OK | OK |
+openhw | OK | 待测试 |
+tensilica| OK | 无法测试 | 升级后前台页面报错
+
 #### 2017/12/7
 * **docker**
     *    安装docker报错，  
