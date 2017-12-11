@@ -77,24 +77,24 @@
 
 ### 网站适配列表
 
-域名 | 基础镜像 | 适配人 | 时间 
----- | ---- | ---- | ----
-sso.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/09
-account.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/11
-www.eeboard.com<br />jingyan.eeboard.com | php:5.6-apache | 董利军 | 2017/10/13
-search.eefocus.com | php:5.6-fpm | 徐晓诗 |  2017/11/06
-www.eehub.cn | node:carbon | 卢朋 | 2017/12/01
-www.cirmall.com | node:carbon | 刘雷 | 2017/11/16
-bbs.cirmall.com | php:5.6-fpm | 卢朋 | 2017/11/15
-comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/08
-eefocus-community (pi) | php:5.6-fpm | 董利军 | 2017/11/10
-www.openhw.org | php:5.6-fpm | 卢朋 | 2017/11/22
-www.eefocus.com (main) | php:5.6-fpm | 徐晓诗 | 2017/11/22
-www.eefocus.com (article) | php:5.6-fpm | 徐晓诗 | 2017/11/22
-www.eefocus.com (legacy) | php:5.6-fpm | 徐晓诗 | 
-www.moore8.com | php:5.6-fpm | 徐晓诗 | 2017/11/07
-www.datasheet5.com | php:5.6-fpm | 董利军 | 2017/11/13
-\- | - | - | -
+域名 | 基础镜像 | 适配人 | 时间 | 能否正常访问 
+---- | ---- | ---- | ---- | ----
+sso.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/09 | 正常访问
+account.eefocus.com | php:5.6-fpm | 董利军 | 2017/10/11 | 正常访问
+www.eeboard.com<br />jingyan.eeboard.com | php:5.6-apache | 董利军 | 2017/10/13 | 正常访问
+search.eefocus.com | php:5.6-fpm | 徐晓诗 |  2017/11/06 | 正常访问
+www.eehub.cn | node:carbon | 卢朋 | 2017/12/01 | 
+www.cirmall.com | node:carbon | 刘雷 | 2017/11/16 | 配置文件换行符在windows下可能有问题
+bbs.cirmall.com | php:5.6-fpm | 卢朋 | 2017/11/15 | 正常访问
+comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/08 | 
+eefocus-community (pi) | php:5.6-fpm | 董利军 | 2017/11/10 | 正常访问
+www.openhw.org | php:5.6-fpm | 卢朋 | 2017/11/22 | 正常访问
+www.eefocus.com (main) | php:5.6-fpm | 徐晓诗 | 2017/11/22 | 
+www.eefocus.com (article) | php:5.6-fpm | 徐晓诗 | 2017/11/22| 
+www.eefocus.com (legacy) | php:5.6-fpm | 徐晓诗 |   | 
+www.moore8.com | php:5.6-fpm | 徐晓诗 | 2017/11/07 | 可以访问，无法上传图片跟视频
+www.datasheet5.com | php:5.6-fpm | 董利军 | 2017/11/13 | 可以访问，有部分页面打开错误
+\- | - | - | - | -
 
 ### 参考资料
 * [Docker运维之最佳实践](http://geek.csdn.net/news/detail/191112)
