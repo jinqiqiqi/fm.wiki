@@ -1,7 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-
+#### 2017/12/12
+* NXP开发板资料页面制作
+    * 完成了三个社区（nxp\st\microship）的各个页面
+    * 需要将各个内容分割成单独的块区，添加至模板里去
+    * nxp layout: `\\192.168.0.21\public\sns.eefocus.com\release\usr\theme\freescale\template\layout-demoboard.phtml`
 #### 2017/12/11
 * NXP开发板资料页面制作
 * ecbcamp网站添加备案信息
