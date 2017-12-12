@@ -16,6 +16,16 @@
 
 # Log Book
 
+#### 2017/12/12
+* 部门例会
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+
+#### 2017/12/11
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 重构SSO集成部分逻辑，整合到`mu-plugins`
+
+----
+
 #### 2017/12/08
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 审查并合并差异代码
