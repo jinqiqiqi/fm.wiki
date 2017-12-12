@@ -13,8 +13,18 @@
     <td>-</td>
 </tr>
 <tr>
-    <td>爱板网</td>
+    <td rowspan="3">爱板网</td>
     <td>爱板论坛主页制作需求</td>
+    <td>已上线</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>资料频道附件下载功能优化</td>
+    <td>已上线</td>
+    <td>-</td>
+</tr>
+<tr>
+    <td>爱板网bbs升级</td>
     <td>已上线</td>
     <td>-</td>
 </tr>
