@@ -19,6 +19,7 @@
 #### 2017/12/13
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 移除标签云相关的定制代码，定制需求应该通过函数参数传递，避免修改原生代码
+    * 更新文档
 * 定位爱板网文章阅读数不准确的问题
     * 排除`wp-postviews`插件的bug，基于`memcache`的`object cache`嫌疑很大，用`redis`方案代替
 
