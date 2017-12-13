@@ -4,7 +4,8 @@
 &nbsp;&nbsp;  Port 443
 
 ## github_key没有权限  
-ssh-add idrsa.pub - 2 ssh-add idrsa
+ssh-add id_rsa.pub  
+ssh-add id_rsa  
 ssh-agent -s   
 ssh-add -l  
 ssh-add idrsa   
