@@ -6,6 +6,15 @@
 
 # Log Book
 
+#### 2017/12/13
+* 爱板周年庆上线后的小改动
+* 数据中心来源统计上线
+    * 登录页面根据域名区分
+    * 修改tensilica社区注册标识
+        * 之前tensilica和microchip用了同一个标识（原ateml）
+        * pi系统注册链接配置config/{custom/}module.uclient.php
+* 切水果h5游戏调研
+
 #### 2017/12/12
 * 爱板周年庆BUG
     * 未登录论坛的用户无法同步周年币（周年庆页面通过iframe自动登录注册论坛）
