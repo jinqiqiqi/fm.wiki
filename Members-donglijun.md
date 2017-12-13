@@ -16,9 +16,18 @@
 
 # Log Book
 
+#### 2017/12/13
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 移除标签云相关的定制代码，定制需求应该通过函数参数传递，避免修改原生代码
+
 #### 2017/12/12
 * 部门例会
+    * 项目按时交付，按照评估时间点交付，瑞琴每周统计项目的按时交付率
+    * 继续强调代码自测，QA每周统计项目Bug数据
+    * Wiki日报及时写
+    * 重申请假、加班要提前申请，邮件抄送瑞琴
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复SSO集成中部分问题，可以正常登录及更新插件
 
 #### 2017/12/11
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
