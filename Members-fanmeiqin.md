@@ -4,18 +4,18 @@
     *    nxpic以及tensilica社区升级后无法打开的原因是由于启用了依赖于云平台的防水墙插件。 
     *    目前各个社区论坛的测试情况如下：  
     
-社区 | 环境更新 | 测试 | 备注1 
+社区 | 环境更新 | 测试 | 备注 
 ---- | ---- | ---- | ----
 LED | OK | OK |
 linear | OK | OK |
 analog | OK | OK |
 rf | OK | OK |
 infineonic | OK | OK |
-microchip | - | - | 没有这个社区的测试环境
-nxpic | OK | OK | OK
+nxpic | OK | OK | 
 stmcu | OK | OK |
 openhw | OK | OK |
-tensilica| OK | OK | OK  
+tensilica| OK | OK |   
+microchip | - | - | 没有这个社区的测试环境  
  
 * **爱板5周年庆活动**
     *    跟踪了上线后运营提出来的一些新的修改需求。  
