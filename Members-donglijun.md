@@ -20,6 +20,8 @@
 * 项目进度安排
     * 电路城改版
     * 常规商业项目分派
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 完善升级文档
 
 #### 2017/12/13
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
