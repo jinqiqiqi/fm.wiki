@@ -1,5 +1,32 @@
 **[< 返回成员列表](Members)**
 
+#### 2017/12/15
+* 移动端广告无法适配排查
+    * legacy tag可以自适应，ins不行
+    * 看代码，ins强制设定了大小，去除这部分。
+    * 测试ok
+* 研究bom2buy哪些可能需要移到国内
+    * 厂商logo现在从media.findchips.com获取，需要移到国内服务器然后用media.bom2buy.com来访问本地静态文件，暂时不考虑使用第三方服务
+    * analytics.supplyframe.cn
+    
+
+#### 2017/12/14
+* bom2buy新增qa.hampoo域名
+    * 需要在haproxy和nginx端添加允许
+    * 修改部署脚本要在hampoo里compass
+* eefocus所有网站速度慢分析
+    * cacti显示流量激增
+    * 所有网站都卡，应该是入口带宽不够
+    * 这次在线人数并不多，排查原因。发现有个图片尺寸很大。
+    * 这样可能大家载图片的时候占用了全部网速。
+    * 用小图片替换了大图。
+
+#### 2017/12/13
+* 跟Equinix HK沟通
+* 跟ChinaMobile HK沟通
+* 跟ChinaUnicom HK沟通
+
+
 #### 2017/12/12
 * bom2buy上线
     * 涉及到数据库结构更新
