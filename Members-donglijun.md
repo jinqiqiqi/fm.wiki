@@ -16,6 +16,10 @@
 
 # Log Book
 
+#### 2017/12/15
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 升级插件到最新版，兼容`4.9.1`
+
 #### 2017/12/14
 * 项目进度安排
     * 电路城改版
