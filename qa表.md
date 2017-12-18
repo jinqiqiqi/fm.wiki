@@ -13,7 +13,7 @@
     <td>-</td>
 </tr>
 <tr>
-    <td rowspan="4">社区</td>
+    <td rowspan="5">社区</td>
     <td>st社区左侧列表样式不对</td>
     <td>无法复现，怀疑是网络影响</td>
     <td>-</td>
