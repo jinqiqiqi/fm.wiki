@@ -1,4 +1,21 @@
 **[>返回成员列表](Members)**
+### 2017/12/18
+   * **更新代码**
+       * eeboard  爱板论坛新页面活跃度设置调整
+       * moore8  高通系列课程页面需求
+   * 配合赵蜜更改 eeboard线上代码
+   * 配合刘卓更改eehub数据库
+   * 升级测试环境eeboard php版 5.6.32
+   * 适配docker nginx版本eeboard 
+
+***
+### 2017/12/15
+   * **更新代码**
+      * eeboard/shop  NXP首页模块位置调整及开发板资料页面设计
+      * ecbcamp  硬禾实战营FPGA页面修改需求
+      * 社区   NXP首页模块位置调整及开发板资料页面设计
+   * 修复测试机器
+   * 适配 eeboard/bbs部份
 ### 2017/12/14
    * 升级eeboard测试环境apache 和php 并测试
    * 配置nginx版本的eeboard环境
