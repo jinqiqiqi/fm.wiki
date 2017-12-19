@@ -16,8 +16,14 @@
 
 # Log Book
 
+#### 2017/12/19
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 构建数据库、缓存等中间服务，为单机开发环境提供更灵活的选择
+
 #### 2017/12/18
 * 部门例会
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 构建数据库、缓存等中间服务，为单机开发环境提供更灵活的选择
 
 #### 2017/12/15
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
