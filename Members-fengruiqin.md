@@ -31,7 +31,7 @@ nxp1月9号颁奖礼直播edm需求
 - [ ] 与非网新年祝福图片制作
 
 #### 贵贵
-- [ ] 爱板板卡试用banner制作---Khadas VIM Basic/Pro
+- [x] 爱板板卡试用banner制作---Khadas VIM Basic/Pro
 - [ ] nxp颁奖礼直播banner需求
 
 #### 彦青
@@ -84,6 +84,7 @@ nxp1月9号颁奖礼直播edm需求
     * 爱板商城下单bug修复：安排美琴验证bug，星宇修复上线。
     * 爱板网文章点击数Bug：刘卓修复上线。
     * 经验频道发现一个BUG：运维处理。
+    * 爱板板卡试用banner制作---Khadas VIM Basic/Pro：贵贵设计完成。
 * cirmall
     * 贝能国际英飞凌专题页面：雪媛修改bug继续测试中。 
     * cirmall-毕业设计专题设计需求：安排开发，前端和后端都预估5-6天时间。
