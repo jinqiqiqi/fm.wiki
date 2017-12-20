@@ -17,6 +17,9 @@
 # Log Book
 
 #### 2017/12/20
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 尝试优化爱板网访问速度慢的问题
+        * 调整`cpu`、`memory`相关的参数
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 尝试定位爱板网随机跳主页问题
 
