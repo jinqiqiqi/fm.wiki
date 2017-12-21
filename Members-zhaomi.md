@@ -5,6 +5,22 @@
     * cirmall移动端穿插着做，每天分配3小时给cirmal
 
 
+#### 2017/12/21 
+
+* 毕业设计开始    6h
+* 生日会         1h
+
+
+#### 2017/12/20 
+
+* 安装配置docker             3h
+  * docker 启动成功，爱板本地数据库导入调试
+  * 学习 使用docker本地调试eeboard 
+    * 从git切换需要调试的分支 （master-zhaomi from master-donglijun）,修改deploy-local-wordpress.sh 文件后的对应分支后跑 www-eeboard-com/deploy-local-wordpress.sh命令即可，
+    * 升级wordpress需提前禁用插件，按步骤升级
+* 毕业设计开始    4h
+
+
 #### 2017/12/19 
 * 关于毕业设计的小型需求会议    1h
 * 安装配置docker             6h
