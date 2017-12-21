@@ -16,6 +16,9 @@
 
 # Log Book
 
+#### 2017/12/21
+* 知识分享：分享一些生产力工具
+
 #### 2017/12/20
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
     * 尝试优化爱板网访问速度慢的问题
@@ -23,6 +26,7 @@
 * 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 尝试定位爱板网随机跳主页问题
 * 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
+    * 版本确认和历史文档收集
 
 #### 2017/12/19
 * [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
