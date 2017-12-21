@@ -1,6 +1,6 @@
 ## 如何创建HTML5 Banner
 ### 准备工作
-1. 将所有banner相关内容全部上传至七牛，建议七牛上新开一个存储空间，方便管理。然后为了尽量不在原有代码上修改，请先将index.html和css文件备份一份。
+1. 将所有banner相关内容全部上传至七牛，建议七牛上新开一个存储空间，方便管理。然后为了尽量不在原有代码上修改，请先将index.html和css文件备份一份。注意有些图片可能会上传失败，因为文件名里包含特殊字符，或者太长，修改一下文件名再上传，但是要记住在html里也修改成修改过的文件名。
 2. 新建一个文件，将css内容复制到这个新文件里，开头加上```<style>```，最后加上```</style>```。然后取名，保存。目前给他取名为styles\_and_scripts.txt。
 3. 在styles\_and_scripts.txt里把main的position改成relative
 
@@ -60,7 +60,7 @@
     <img id="animation_bg_rings" src="http://oy3ys7hlf.bkt.clouddn.com/animation_bg_rings.png" />
     ```
 
-   
+   如果刚才上传七牛修改过文件名，这里要记得用修改过的文件名。
 8. 修改html里第一行的onclick内容
 
    原先是:
