@@ -1,4 +1,15 @@
 **[>返回成员列表](Members)**
+### 2017/12/21
+*   nxp颁奖礼直播banner修改 （100%）
+    * QQ和运营沟通，调整banner体现“时间”和“直播”元素
+    * 直播奖品变动及文案变更。
+*   部门分享
+    * 快速查找[一些又生产力的工具](https://github.com/eefocus/DevOps/wiki/Knowledge-Sharing-donglijun-20171221)
+*   nxp1月9号颁奖礼直播edm 
+    * 客户提供文字元素变更
+### 2017/12/20
+*   nxp颁奖礼直播banner设计及修改（100%）
+    * 版本提交后调整一些礼品元素
 ### 2017/12/19
 *   爱板板卡试用banner制作---Khadas VIM Basic/Pro （100%）
 *   请假
