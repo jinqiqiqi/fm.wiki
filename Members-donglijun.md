@@ -16,6 +16,12 @@
 
 # Log Book
 
+#### 2017/12/22
+* 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
+    * 初始化新版本代码分支
+    * 比对、标记定制代码
+    * 开始合并升级
+
 #### 2017/12/21
 * 知识分享：[分享一些生产力工具](Knowledge-Sharing-donglijun-20171221)
 
