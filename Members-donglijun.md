@@ -16,6 +16,11 @@
 
 # Log Book
 
+#### 2017/12/25
+* 部门例会
+* [升级社区论坛Discuz版本](/eefocus/deploy/wiki/Upgrading-Discuz)
+    * 合并代码，准备上线
+
 #### 2017/12/22
 * 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
     * 初始化新版本代码分支
@@ -101,7 +106,7 @@
 
 #### 2017/12/04
 * [升级社区论坛Discuz版本](/eefocus/deploy/wiki/Upgrading-Discuz)
-    * 负责整个升级流程，整理升级文档，交付测试
+    * 复测整个升级流程，整理升级文档，交付测试
 
 ----
 
