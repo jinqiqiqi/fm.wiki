@@ -15,6 +15,15 @@
     * 建设数据平台
 
 # Log Book
+#### 2017/12/27
+* 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
+
+#### 2017/12/26
+* 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
+    * 在代码比对过程中发现
+        * 定制化修改很多，尤其是针对NodeJS项目的适配
+        * 软件升级变动大，`SAML2`已经独立成composer中的包
+    * 需要重新看软件文档及代码实现，预期工作量增大
 
 #### 2017/12/25
 * 部门例会
@@ -25,7 +34,6 @@
 * 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
     * 初始化新版本代码分支
     * 比对、标记定制代码
-    * 开始合并升级
 
 #### 2017/12/21
 * 知识分享：[分享一些生产力工具](Knowledge-Sharing-donglijun-20171221)
