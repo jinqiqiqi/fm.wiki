@@ -1,19 +1,30 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/12/27
+* nxp添加开发板列表页
+    * 样式制作完毕，和刘卓配合，获取数据，写入模板 
+* win10 重新安装docker
+    * 打开docker报错，然后升级出错，直接重新安装 
+    * 使用管理员身份运行`CMD`，跳转至目标目录`../src`下执行`init-local-env.bat`
+    * 执行代码部署脚本
+    * 构建镜像 `docker-compose build --no-cache`
+    * 激活Nginx配置文件 `site-enable.bat all`
+    * 启动容器 `docker-compose up -d`
+
+| A | B |
+--- | ---
+`sso-eefocus-com\deploy-local.bat` | `account-eefocus-com\deploy-local.bat` 
+`www-eeboard-com\deploy-local-wordpress.bat` | 
 #### 2017/12/26
 * 与非网文章系统PC端需求更改
     * 标签高亮、正文字体增大等
-* nxp添加开发板列表页
-    * 样式制作完毕，需要和刘卓配合，获取数据，写入模板 
 * 配合晓诗，查看广告点击关闭失效的原因
     * 原因：在页面未加载完毕之前，点击关闭按钮有效；加载完毕之后，由于触发了`onload`函数，此函数给每一个`a`标签绑定了`onclick`事件，所以导致多个绑定事件被覆盖，无法关闭 
     * 解决：将之前的**关闭函数**放入在`href`里，即可避免这种冲突
 #### 2017/12/25
 * 例会
 * ecbcamp网站添加备案信息需求更改
-* nxp添加开发板列表页
-    * 根据设计稿制作 
 ***
 #### 2017/12/22
 * 与非网专题Dreamweaver模板制作【申请测试】
