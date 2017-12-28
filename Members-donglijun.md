@@ -15,8 +15,16 @@
     * 建设数据平台
 
 # Log Book
+#### 2017/12/28
+* 整理近期网站升级的材料，准备先分享一次
+
 #### 2017/12/27
 * 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
+* 评估[升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 合并**赵蜜**代码，解决了两个页面错位的问题
+* [基于Docker重构与非开发测试环境](Development-Environment-Based-On-Docker)
+    * 合并**卢朋**的Pull Request，尝试用Nginx替换爱板网用的Apache
+* 整理近期网站升级的材料，准备先分享一次
 
 #### 2017/12/26
 * 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
