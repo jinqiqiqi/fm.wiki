@@ -3,8 +3,10 @@
 # Log Book
 #### 2017/12/29
 * nxp添加开发板列表页【已上线】
-* 整体头部调整【申请测试】
+* 整体头部调整【申请测试】【已上线】
     * sso单独调取文件`\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\themes\passport\default\includes\entrance.php` 
+* 电路城底部添加工商网监，导致部分底部被遮挡【已修复】
+    * 在原有基础上，增高`html`的总高度
 
 #### 2017/12/28
 * nxp添加开发板列表页【申请测试】
