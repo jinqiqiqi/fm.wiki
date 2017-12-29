@@ -11,7 +11,7 @@
  *  升级后本地启动后，爱板新修改的资料详情页无法进入，后咨询星宇和卢朋后获知，需要修改本地的文件配置文件
     `` rewrite ^/download-detail/(zip|pdf)-([^/]+)$ /wp-content/plugins/download-monitor/download_detail.php?id=$2.$1 last;
      rewrite ^/download-detail/([^/]+)$ /wp-content/plugins/download-monitor/download_detail.php?id=$1 last; ``
-* 使用brew install安装了一下 iterm2/Beyond Compare/      3h
+* 使用brew install安装了一下 iterm2/Beyond Compare/oh-my-zsh/solarized       3h
   * brew 使用方式练习了一下  brew search（搜索） brew list  已安装软件  
 
 * 添加整理了一些对工作有帮助的网页   2h
