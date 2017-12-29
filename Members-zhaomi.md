@@ -4,6 +4,19 @@
     * 小脚丫bug修改与交互优化
     * cirmall移动端穿插着做，每天分配3小时给cirmal
 
+***
+
+#### 2017/12/29
+* 检查爱板升级后问题      2h
+ *  升级后本地启动后，爱板新修改的资料详情页无法进入，后咨询星宇和卢朋后获知，需要修改本地的文件配置文件
+    `` rewrite ^/download-detail/(zip|pdf)-([^/]+)$ /wp-content/plugins/download-monitor/download_detail.php?id=$2.$1 last;
+     rewrite ^/download-detail/([^/]+)$ /wp-content/plugins/download-monitor/download_detail.php?id=$1 last; ``
+* 使用brew install安装了一下 iterm2/Beyond Compare/      3h
+  * brew 使用方式练习了一下  brew search（搜索） brew list  已安装软件  
+
+* 添加整理了一些对工作有帮助的网页   2h
+
+
 
 #### 2017/12/28
 * 毕业设计修改bug（已经上线）      4.5h
