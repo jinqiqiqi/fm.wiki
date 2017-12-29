@@ -1,6 +1,17 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 2017/12/29
+* nxp添加开发板列表页【已上线】
+* 整体头部调整【申请测试】
+    * sso单独调取文件`\\192.168.0.21\public\sso.eefocus.com\release\modules\eefocus\themes\passport\default\includes\entrance.php` 
+
+#### 2017/12/28
+* nxp添加开发板列表页【申请测试】
+* 整体头部调整
+    * 所有网站头部去掉移动客户端，除硬来
+    * 不更改原有的功能模块，只是修改css文件，以及调取css文件的版本号
+    * 【移动端客户端】调取来自 `http://www.eehub.cn/`，测试环境为：`192.168.0.17 qa.eehub.cn`，url：`http://qa.eehub.cn:3000/`
 #### 2017/12/27
 * nxp添加开发板列表页
     * 样式制作完毕，和刘卓配合，获取数据，写入模板 
