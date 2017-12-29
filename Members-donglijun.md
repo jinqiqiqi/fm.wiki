@@ -15,8 +15,10 @@
     * 建设数据平台
 
 # Log Book
+
+
 #### 2017/12/28
-* 整理近期网站升级的材料，准备先分享一次
+* 分享`第三方开源软件升级介绍`
 
 #### 2017/12/27
 * 评估[升级单点登录SimpleSAMLphp](/eefocus/sso/wiki/Upgrading-SimpleSAMLphp)
