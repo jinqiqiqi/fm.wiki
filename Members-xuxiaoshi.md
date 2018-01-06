@@ -1,5 +1,15 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/01/05
+* bom2buy上线
+    * 发现上线后功能缺失
+    * 发现有些commit没有被merge进部署分支
+    * merge后重新部署
+* admaster广告适配
+    * 根据运营说，他们会提供两个链接，一个是landing page一个是tracking pixel
+    * 这么看来其实跟admaster关系不大，我们放一个图，然后clickurl设置一下，把tracking pixel放到advanced里面的附加代码
+    * 可以跟他们进行一下测试，看看是否可以监测到
+
 #### 2018/01/04
 * 被告知有未备案的网站导致端口被封
     * 但是没有说是哪个网站
