@@ -15,7 +15,8 @@
 		    /* [id543] 爱板网（eeboard） - 资料频道下载中心右侧380*228 */
 		    OA_show(543);
 		// ]]> --></script><noscript><a target='_blank' href='http://gg.eefocus.com/www/delivery/ck.php?n=c5c6558'><img border='0' alt='' src='http://gg.eefocus.com/www/delivery/avw.php?zoneid=543&n=c5c6558' /></a></noscript>
-	</div>  ``
+	</div> 
+  ``
 * stepfpga  小脚丫，除word以外，后期还有个别小问题需要后期优化的  (已修改部分，还需要再调整测试一下) 5h
   * io不用选择了，星宇从后台传固定的input、output值过来  
   * 右下角的取消和确认按钮,换成返回和保存   
