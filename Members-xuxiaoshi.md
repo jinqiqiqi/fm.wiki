@@ -10,6 +10,7 @@
     * 先getElementsByClassName然后再加onclick，后台代码位置: 
     main.eefocus.com/admin -> 系统 -> 设置
     engine.eefocus.com/admin -> 系统 -> 设置
+* bom2buy定时发送email脚本更新
 
 #### 2018/01/08
 * 尝试在主站短链接上加GA监测代码
