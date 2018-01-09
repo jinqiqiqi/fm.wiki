@@ -4,6 +4,12 @@
 * 文章抓取停住了
     * 发现laoyaba挂了
     * 把禁用的几个ofweek开启
+* 发现添加的文章页的监测代码影响了功能
+    * onclick覆盖了之前的onclick
+    * 因为只需要加pi widget的监测代码，所以打算还是在onload里
+    * 先getElementsByClassName然后再加onclick，后台代码位置: 
+    main.eefocus.com/admin -> 系统 -> 设置
+    engine.eefocus.com/admin -> 系统 -> 设置
 
 #### 2018/01/08
 * 尝试在主站短链接上加GA监测代码
