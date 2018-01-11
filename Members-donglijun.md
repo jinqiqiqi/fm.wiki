@@ -16,8 +16,19 @@
 
 # Log Book
 
+#### 2018/01/11
+* TE项目任务分配
+* NXP社区改版需求讨论
+
+#### 2018/01/10
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
+* TE项目需求讨论
+
 #### 2018/01/09
 * IDH项目讨论
+    * 整理成思维导图
+    * 需求待进一步确定
 * 主站修改讨论
 * 部门例会
 
