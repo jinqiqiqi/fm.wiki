@@ -16,9 +16,15 @@
 
 # Log Book
 
+#### 2018/01/12
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
+
 #### 2018/01/11
 * TE项目任务分配
 * NXP社区改版需求讨论
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
 
 #### 2018/01/10
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
