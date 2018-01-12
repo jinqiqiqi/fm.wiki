@@ -6,10 +6,13 @@
     * 测试环境配置varnish，测试
     * 上线varnish，未登录用户速度飞快。
 * eeboard还是很卡
-    * 发现每次后台操作会导致cpu压力大
-    * 尝试关闭wp-super-cache，看看是否是插件清了缓存。
-    * 关闭了super-cache，看看情况
-* [[Varnish缓存服务配置]]
+    * 发现每次后台操作会导致cpu压力大，尝试关闭wp-super-cache，看看是否是插件清了缓存。
+    * 关闭了super-cache，看看情况，发现后台操作还是卡。
+    * 查了下有人说是baidu的sitemap插件，下周会尝试关闭以后观察。
+* 想办法让eeboard不卡
+    * [[Varnish缓存服务配置]]
+    * 还需要调整一下配置，根据不同文件设置不用的ttl
+    * 然后可能有些地方需要强制purge缓存。
 
 #### 2018/01/11
 
