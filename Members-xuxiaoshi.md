@@ -7,8 +7,6 @@
     ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/ILzOdaMMXk0DZZr/upload.png)
     * 发现周末压力也很高，非常奇怪，因为看了下周末后台操作并不多，继续排查。
 
-    
-
 #### 2018/01/12
 * eeboard实在太卡
     * 考虑加varnish,在外面走一层缓存，然后进apache
@@ -24,6 +22,13 @@
     * 然后可能有些地方需要强制purge缓存。
 
 #### 2018/01/11
+* bom2buy的partsapi的问题
+    * 访问美国服务器正常返回数据，但是访问国内服务器返回404
+    * 怀疑是国内服务器没有配置好，查看java服务的配置，发现zookeper配置的国外服务器，调整回国内，两台都顺利启动。
+    * 但是还是返回404，查看日志，发现两种不同的请求：partsio如果发到load balancer上 请求是 xxxx/v1/xxxx，然后loadbalancer会转成 xxx/solr/partsio/xxx，直接发送到服务商不走lb是发送的xxx/solr/partsio/xxx
+    * 目前问题是我们国内服务器没有设置这个rewrite
+    * 加上rewrite，修复。
+
 
 #### 2018/01/10
 * eeboard文章点击重置问题
