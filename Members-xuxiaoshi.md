@@ -5,6 +5,7 @@
     * 这是前几天后台操作日志和服务器load对比
     ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/MPEWBrEFtHma1GQ/upload.png)
     ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/ILzOdaMMXk0DZZr/upload.png)
+    * 发现周末压力也很高，非常奇怪，因为看了下周末后台操作并不多，继续排查。
 
     
 
