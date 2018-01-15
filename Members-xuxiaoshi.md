@@ -5,7 +5,8 @@
     * 这是前几天后台操作日志和服务器load对比
     ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/MPEWBrEFtHma1GQ/upload.png)
     ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/ILzOdaMMXk0DZZr/upload.png)
-    * 发现周末压力也很高，非常奇怪，因为看了下周末后台操作并不多，继续排查。
+    * 发现周末压力也很高，非常奇怪，因为看了下周末后台操作并不多。发现
+    * 今天目前为止还ok，不知道是不是因为禁用了baidu-sitemap插件，再观察看看。
 
 #### 2018/01/12
 * eeboard实在太卡
