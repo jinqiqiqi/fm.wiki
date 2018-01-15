@@ -4,12 +4,12 @@
     * [图片](https://github.com/eefocus/DevOps/wiki/2018%E8%B4%B8%E6%B3%BD%E7%94%B5%E5%AD%90%E6%99%BA%C2%B7%E9%80%A0%E5%88%9B%E6%96%B0%E5%B3%B0%E4%BC%9A%E9%A1%B5%E9%9D%A2%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE)
 * 请年假（半天）
 ## 2018/1/11
-* cirmall edm 改版
+* cirmall edm 改版（100%）
     * 和运营沟通edm 主要元素（图片背景）过多会影响最初预设效果
 * IoT开发板试用 banner
     * 运营补充尺寸~
 ## 2018/1/10
-* 1.年会背景墙定稿
+* 1.年会背景墙定稿（100%）
 * 2.IoT开发板试用 banner
 ## 2018/1/9
 * 1.部门例会
