@@ -4,7 +4,11 @@
    * **更新代码**
       * eeboard  爱板商城bug修复
       * cirmall cirmall和摩尔吧网站下面添加工商网监标识
-  * eeboard 安装varnish 作为缓存
+  * eeboard  实在比较卡 安装varnish 作为缓存,让入口后端直接走varnish
+      - 和晓诗测试环境配置varnish
+      - 未登录用户访问速度比较快
+      - 登录用户访问还是比较卡，因redis每次在编辑文章后都要刷新缓存，尝试关闭wp-super-cache,发现后台操作还是比较卡
+      - varnish缓存配置还需要完善
 ### 2018/01/11
    * **更新代码**
       * eeboard/bbs 爱板论坛新页面设置调整
