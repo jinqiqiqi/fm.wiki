@@ -1,5 +1,13 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/01/15
+* 继续查eeboard
+    * 这是前几天后台操作日志和服务器load对比
+    ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/MPEWBrEFtHma1GQ/upload.png)
+    ![](https://s3.amazonaws.com/uploads.hipchat.com/9506/1415787/ILzOdaMMXk0DZZr/upload.png)
+
+    
+
 #### 2018/01/12
 * eeboard实在太卡
     * 考虑加varnish,在外面走一层缓存，然后进apache
