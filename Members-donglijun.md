@@ -16,6 +16,13 @@
 
 # Log Book
 
+#### 2018/01/15
+* 部门例会
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
+
+----
+
 #### 2018/01/12
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 修复bug
