@@ -1,4 +1,10 @@
 **[>返回成员列表](Members)**
+***
+### 2018/01/12
+   * **更新代码**
+      * eeboard  爱板商城bug修复
+      * cirmall cirmall和摩尔吧网站下面添加工商网监标识
+  * eeboard 安装varnish 作为缓存
 ### 2018/01/11
    * **更新代码**
       * eeboard/bbs 爱板论坛新页面设置调整
