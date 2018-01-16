@@ -16,10 +16,26 @@
 
 # Log Book
 
+#### 2018/01/16
+* 调研在线客服系统，为NXP社区的需求提供选型参考
+    * SaaS
+        * [阿里云客服](https://www.aliyun.com/product/ccs?spm=5176.8142029.388261.330.3836dbccaK6dHv)
+        * [百度夜莺](http://yunkefu.baidu.com/)
+        * [网易七鱼](http://qiyukf.com/)
+        * **[逸创云客服](http://www.kf5.com/)**
+        * **[美洽](https://meiqia.com/)**
+        * [DaoVoice](http://daovoice.io/)
+    * 开源方案
+        * [Mibew Messenger](https://mibew.org/)
+
 #### 2018/01/15
 * 部门例会
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 修复bug
+* IDH项目讨论
+    * 初步确定在电路城的基础上实现
+    * 功能参考[[https://www.hackster.io/]]
+    * 考虑在电路城改版中实现
 
 ----
 
