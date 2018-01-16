@@ -1,4 +1,10 @@
 **[>返回成员列表](Members)**
+### 2018/01/15
+   * 199 上redis无法连接
+     - 排查发现 iptables 加的规则在reject-with icmp-host-prohibited之后没有生效，调整规则
+   * 美琴docker环境无法运行
+     - 排查发现mysql没有运行
+  
 ***
 ### 2018/01/12
    * **更新代码**
