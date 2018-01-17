@@ -16,6 +16,10 @@
 
 # Log Book
 
+#### 2018/01/17
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
+
 #### 2018/01/16
 * 调研在线客服系统，为NXP社区的需求提供选型参考
     * SaaS
@@ -26,7 +30,29 @@
         * **[美洽](https://meiqia.com/)**
         * [DaoVoice](http://daovoice.io/)
     * 开源方案
-        * [Mibew Messenger](https://mibew.org/)
+        * **[Mibew Messenger](https://mibew.org/)**
+        * [Live Helper Chat](https://livehelperchat.com/)
+
+ \- | 逸创云客服 | 美洽 | DaoVoice | 网易七鱼
+---- | ---- | ---- | ---- | ----
+实时网页聊天 | Y | Y | Y | Y
+聊天窗口定制 | Y | Y | Y | Y
+聊天历史记录 | Y | Y | Y | Y
+发送图像和文件 | Y | Y | Y | -
+聊天记录发布到论坛 | - | - | - | -
+人多排队 | Y | Y | - | Y
+客服多人对话 | Y | Y | Y | Y
+客服聊天窗口移交 | Y | - | Y | Y
+多客服对一用户 | Y | - | - | -
+工单 | Y | Y | - | Y
+客服机器人 | Y | Y | - | Y
+对客服评价 | Y | Y | Y | Y
+快捷回复 | Y | Y | - | Y
+微信、微博集成 | Y | Y | 仅微信 | 仅微信
+统计报表 | Y | Y | Y | Y
+绑定企业域名 | Y | - | - | -
+收费模式 | 按功能和坐席数 | 按功能和坐席数 | 按功能和使用用户数 | 按功能和坐席数
+网址 | http://www.kf5.com/ | https://meiqia.com/ | http://daovoice.io/ | http://qiyukf.com/
 
 #### 2018/01/15
 * 部门例会
