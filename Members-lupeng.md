@@ -1,4 +1,13 @@
 **[>返回成员列表](Members)**
+### 2018/01/16
+   * **更新代码**
+      * eeboard  爱板网文章点击数Bug  万人FPGA大赛页面修改
+      * eeboard/bbs  用户不能登录访问的问题
+   * 199 wordpress 无法访问部分包含admin路径的css文件
+      - 排查发现include 中ssp 拒绝掉
+      - download规则加入
+   * sendy 导入用户超时，改成异步
+   
 ### 2018/01/15
    * 199 上redis无法连接
      - 排查发现 iptables 加的规则在reject-with icmp-host-prohibited之后没有生效，调整规则
