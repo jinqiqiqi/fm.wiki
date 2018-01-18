@@ -1,4 +1,12 @@
 **[>返回成员列表](Members)**
+### 2018/01/17
+   * **更新代码**
+      * moore 高通第四期页面上线
+   * 配合星宇更改主站rewrite
+      - rewrite ^/te_connectivity /activity/TeConnectivity last; 重写成功
+      - 但并没有在nginx往下走进入if匹配，而是直接进入代码
+      - 在入口处重写解决问题
+   
 ### 2018/01/16
    * **更新代码**
       * eeboard  爱板网文章点击数Bug  万人FPGA大赛页面修改
