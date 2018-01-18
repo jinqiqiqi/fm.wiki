@@ -19,6 +19,13 @@
     ```
     * 无法让mysql自动走这个index，在代码中添加了这个use index，页面可以打开了，但是还是不快，需要继续优化
     * 发现还有一句count也慢，加了use index。
+* bom2buy的fcl-search依然有些时候digikey和mouser不返回
+    * 上次加了延迟，并且platform更新了代码，现在稍微稳定点，但是达不到100%
+    * 会出问题的请求：
+    ```
+    curl "http://ilb:4080/v1/fcl-search?part=RCLAMP0524PATCT&distributorIds=1588&ip=180.108.227.50&userAgent=Mozilla/5.0%20(Macintosh;%20Intel%20Mac%20OS%20X%2010_12_1)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/63.0.3239.132%20Safari/537.36&h_crc=16e359cb-da56-4378-abe6-6b19b94c0688&site=bom2buy&country=chn&itemIdSearch=true&tinyUrl=false&softWaitTime=3000&hardWaitTime=5000&apiKey=kt7fQq7LELUvF7aYn3K2"
+    ```
+    这个有时候会返回空值
  
 
 
