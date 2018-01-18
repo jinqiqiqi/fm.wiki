@@ -1,9 +1,40 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/01/18
+* sendy的subscribers列表打开慢
+    * 发现有慢查询
+    ```
+    SELECT timestamp FROM subscribers WHERE timestamp <= 1508351798 AND list = 1260 AND unsubscribed=0 AND bounced = 0 AND complaint = 0 AND confirmed = 1;
+    ```
+    * 发现用了索引，但是不是最佳索引，尝试analyze table，没有效果
+    * 强制使用某个索引能优化很多
+    ```
+    mysql> SELECT timestamp FROM subscribers use index (s_list) WHERE timestamp <= 1508351798 AND list = 1260 AND 
+    unsubscribed=0 AND bounced = 0 AND complaint = 0 AND confirmed = 1;
+    Empty set (0.08 sec)
+
+    mysql> SELECT timestamp FROM subscribers  WHERE timestamp <= 1508351798 AND list = 1260 AND unsubscribed=0 AND bounced 
+    = 0 AND complaint = 0 AND confirmed = 1;
+    Empty set (10.08 sec)
+    ```
+    * 无法让mysql自动走这个index，在代码中添加了这个use index，页面可以打开了，但是还是不快，需要继续优化
+
+
+#### 2018/01/17
+* 有人反映bom2buy无法访问
+    * 显示是error，应该是直接走到了error页面，默认的50x.html
+
 #### 2018/01/16
 * 发现移动端打开是pc端页面
     * 应该是打开了缓存的页面
     * 缓存的时候需要分开pc端和移动端
+    * 还需要细分爬虫+pc 爬虫+mobile 普通+pc 普通+mobile
+* eeboard目前趋于稳定
+    * 检查百度抓取的相关信息
+* 全站搜索删除垃圾内容
+    * 记得以前做过，但是好像没有给blog启用
+    * 检查blog的代码，发现有小bug
+    * 修改bug，手动删除已经存在的垃圾blog，加上定时任务。
 
 #### 2018/01/15
 * 继续查eeboard
