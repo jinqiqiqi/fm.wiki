@@ -1,5 +1,11 @@
 **[>返回成员列表](Members)**
 ### 2018/01/18
+   * sendy的subscribers列表打开慢
+      - 经查询mysql  slowlog 发现 SELECT timestamp FROM subscribers WHERE timestamp <= 1508351798 AND list = 1260 AND unsubscribed=0 AND bounced = 0 AND complaint = 0 AND confirmed = 1; 发现用了索引，但是不是最佳索引
+      - 在代码中强制使用某个索引能优化很多 use index (s_list)
+  * 配合星宇更改测试环境sso account
+ 
+
 ### 2018/01/17
    * **更新代码**
       * moore 高通第四期页面上线
