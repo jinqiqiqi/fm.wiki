@@ -47,6 +47,19 @@ sub vcl_recv {
   if (req.http.Cookie ~ "wordpress_logged_in_") {
     return (pass);
   }
+  
+  # 只缓存百度蜘蛛
+  #if (req.http.user-agent !~ "Baiduspider") { 
+  #  return (pass);
+  #} 
+
+  # 不缓存主页
+  if (req.url == "/" ) {
+      return (pass);
+  }
+
+  # 蜘蛛和普通访问分开，移动和电脑分开
+  call normalize_useragent;
  
   # 清除 cookie，因为 WordPress 会根据用户 cookie 在评论框中直接输出昵称
   unset req.http.cookie;
@@ -67,13 +80,13 @@ sub vcl_pass {
 # 移动端和PC端页面缓存分开存
 sub normalize_useragent {
   if (req.http.user-agent ~ "Baiduspider") {
-    if (req.http.user-agent ~ "Android|webOS|iPhone|iPod|iPad|BlackBerry") {
+    if (req.http.user-agent ~ "Android|webOS|iPhone|iPod|iPad|BlackBerry|Mobile") {
       set req.http.X-UserAgent = "spider-mobile";
     } else {
       set req.http.X-UserAgent = "spider-pc";
     }
   } else {
-    if (req.http.user-agent ~ "Android|webOS|iPhone|iPod|iPad|BlackBerry") {
+    if (req.http.user-agent ~ "Android|webOS|iPhone|iPod|iPad|BlackBerry|Mobile") {
       set req.http.X-UserAgent = "normal-mobile";
     } else {
       set req.http.X-UserAgent = "normal-pc";
@@ -86,7 +99,6 @@ sub vcl_hash {
   # 这里使用 URL 做为键，如果是多域名站点，则需要使用 req.http.host + req.url
   hash_data(req.url);
   # 将useragent的缩略一起hash 
-  call normalize_useragent;
   hash_data(req.http.X-UserAgent);
   return (lookup);
 }
@@ -136,6 +148,11 @@ sub vcl_backend_response {
     set beresp.ttl = 48h;
     return (deliver);
   }
+  # else {
+  #  set beresp.uncacheable = true;
+  #  set beresp.ttl = 120s;
+  #  return (deliver);
+  #}
  
   unset beresp.http.set-cookie;
  
