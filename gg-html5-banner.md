@@ -371,6 +371,18 @@
 			
     </script>
     ```
+#### 注意事项
+1. 有些js是在body里加的onload，比如这样：
+```
+<body onload="init();" style="margin:0px;">
+```
+我们还是照常把body整个去了，然后在init函数上面外部加上
+```
+window.onload = function() {
+	init();
+};
+```
+记住这里修改的是style_and_scripts.txt里的内容，一会儿需要一并复制进advanced页面的。
 
 ### 创建Banner
 1. 进入 gg.eefocus.com,，进入需要创建Banner的Campaign里，选择“新建banner”。
