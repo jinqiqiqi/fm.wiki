@@ -1,7 +1,7 @@
 **[>返回成员列表](Members)**
 ### 2018/01/19
    * **更新代码**
-     *主站  2017与非网年终活动数据采集
+     * 主站  2017与非网年终活动数据采集
    * eeboard有人反映pc打开首页变成手机端样式
      - eeboard 前端加载varnish缓存了手机页面，完善user-agent加入iPhone|Mobile|iPod|Android|BB|BlackBerry|IEMobile|webOS|iPad|PlayBook|Xoom|P160U|SCH-I800|Nexus|Touch
 ### 2018/01/18
