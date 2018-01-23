@@ -16,6 +16,12 @@
 
 # Log Book
 
+#### 2018/01/22
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
+
+----
+
 #### 2018/01/19
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 尝试升级到PHP7环境
