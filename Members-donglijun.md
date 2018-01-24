@@ -16,9 +16,19 @@
 
 # Log Book
 
+#### 2018/01/24
+* 年终总结
+
+#### 2018/01/23
+* 部门例会
+* 面试
+    * 产品经理
+* 年终总结
+
 #### 2018/01/22
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 修复bug
+* 年终总结
 
 ----
 
