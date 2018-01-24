@@ -1,5 +1,14 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/01/23
+* bom2buy的502和digikey不显示
+    * digikey不显示的时候发现有dns错误，加大了dns的timeout，继续测试
+    * 502的情况是node报socket timeout，判断可能是concurrent的请求太多
+    * 在node里加了maxSockets，这样请求会被queue起来，继续观察
+* 广告被人刷了
+    * 发现有同一个ip在刷
+    * 封
+
 #### 2018/01/22
 * cndzz的diagram页打不开
     * 排查发现代码无改动，配置无改动，返回200
