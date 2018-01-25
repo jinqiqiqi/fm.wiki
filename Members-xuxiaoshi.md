@@ -1,5 +1,21 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/01/25
+* bom2buy的digikey价格错误
+    * 发现usd是正确的，但是没有获取到cny的价格，所以自己按照汇率换算了。
+    * digikey官网的价格不是根据汇率换算的，所以有对不上了。
+    * 应该是api端的datafeed有变化
+* bom2buy的js载不出来
+    * 发现路径下为空，没有能够生成
+    * 重新部署
+
+
+#### 2018/01/24
+* bom2buy的digikey exception排查
+    * 加上threadid，追踪请求
+    * 发现是sockettimeout，需要platform配合解决
+* 
+
 #### 2018/01/23
 * bom2buy的502和digikey不显示
     * digikey不显示的时候发现有dns错误，加大了dns的timeout，继续测试
