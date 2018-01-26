@@ -1,9 +1,7 @@
 **[>返回成员列表](Members)**
 #### 2017/1/23 周四
 * 绘制主要页面原型图
-* 完善摩尔吧功能图
-![default](https://user-images.githubusercontent.com/28645779/35422038-8ed14da8-0281-11e8-9f51-e777de4fbc4c.png)
-
+* 完善摩尔吧[功能图](https://github.com/eefocus/deploy/wiki/%E6%91%A9%E5%B0%94%E5%90%A7%E6%94%B9%E7%89%88%E5%8A%9F%E8%83%BD%E6%A1%86%E6%9E%B6%E5%9B%BE)
 
 #### 2017/1/23 周三
 * 浏览相关课程教育类的网站，查看各个功能点的不同
