@@ -1,10 +1,34 @@
 **[>返回成员列表](Members)**
 
 # TODO List
-* QQ机器人
 * 短信自动提醒/通知功能
 
 # Log Book
+
+#### 2018/1/26
+* 追踪代码调试，ga后台实时事件中无法查看到event value，等一天再进入行为/事件中查看记录情况
+* st社区论坛修改需求（刚开始）
+* te表单功能
+
+#### 2018/1/25
+* te追踪代码添加，与非主站采用_gaq.push方式
+* 短信自动提醒
+
+#### 2018/1/24
+* 短信自动提醒
+* te项目rewrite重写配置
+    * 同一台机器上nginx 同一个server下配置rewrite（url不跳转）失败，last参数rewrite一次后无法两次进server匹配 (rewrite ^/te_connectivity/?$ /activity/TeConnectivity/index/template-index last;)
+    * 线上可在入口服务器上配置
+
+#### 2018/1/23
+* 例会
+* 短信自动提醒
+
+#### 2018/1/22
+* 短信自动提醒
+* cndzz页面打不开：cndzz_user_act_logs库中日志表按月做了分表，18年后的日志表不存在，之前可能是手动创建
+
+---
 
 #### 2018/1/19
 * D5 QQ机器人欢迎语修改，添加追踪代码
