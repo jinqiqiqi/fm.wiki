@@ -5,7 +5,7 @@
    * 配置Let's Encrypt所有域名使用一个证书  
       - ./certbot-auto 执行安装
       - 需要在dnspod中加入一条txt记录，值为./certbot-auto certonly -d www.eehub.cn -d www.yanzhouren.org --manual --preferred-challenges dns  指定使用dns检测网站
-      - ./certbot-auto certonly -d www.eehub.cn -d www.yanzhouren.org --manual --preferred-challenges dns 会检测dnspod中是否有一条类似 _acme-challenge.www.yanzhouren.org的记录，如果没有会随生成一串value加入到dnspod并等待dnspod生效
+      - ./certbot-auto certonly -d www.eehub.cn -d www.yanzhouren.org --manual --preferred-challenges dns 会检测dnspod中是否有一条类似 _acme-challenge.www.yanzhouren.org的记录，如果没有会随生成一串value加入到dnspod并等待dnspod解析生效
       - 需要等待dnspod中加入的记录生效，可以使用nslookup -q=TXT _acme-challenge.www.yanzhouren.org进行测试
       - 
 ### 2018/01/25
