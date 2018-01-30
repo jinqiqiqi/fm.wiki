@@ -1,4 +1,17 @@
 **[>返回成员列表](Members)**
+### 2018/01/26 
+   * **更新代码**
+     * 主站 TE页面制作需求
+   * 配置Let's Encrypt所有域名使用一个证书  
+      - ./certbot-auto 执行安装
+      - 需要在dnspod中加入一条txt记录，值为./certbot-auto certonly -d www.eehub.cn -d www.yanzhouren.org --manual --preferred-challenges dns命令随机生成的value
+      - 需要等待dnspod中加入的记录生效，可以使用nslookup -q=TXT _acme-challenge.www.yanzhouren.org进行测试
+      - 
+### 2018/01/25
+   * **更新代码**
+     * 主站 名片录入数据汇总
+   * eeboard  docker环境无法正常访问，重启docker容器提示无法连接数据库，重启宿主机器恢复正常使用
+   * 研究Let's Encrypt所有域名使用一个证书
 ### 2018/01/24
    * 刘亚亚电脑慢
       - 安装乱七八糟软件太多，卸载，清理
