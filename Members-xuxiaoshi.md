@@ -1,8 +1,12 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/01/29 ~ 2018/02/02
+* 出差，见香港机房Equinix，China Mobile, China Unicom，安装，配置网络设备
+* bom2buy的threading有些问题，redis会过载，协助开发追溯问题源头。
+* bom2buy一直会报 “upstream prematurely closed connection while reading upstream”，后来发现是搜索搜不到结果会报这个错，需要查看搜索不出结果的情况有什么特殊处理。
+
 #### 2018/01/26
 * 尝试简化H5投放过程
-* 
 
 #### 2018/01/25
 * bom2buy的digikey价格错误
@@ -12,7 +16,6 @@
 * bom2buy的js载不出来
     * 发现路径下为空，没有能够生成
     * 重新部署
-
 
 #### 2018/01/24
 * bom2buy的digikey exception排查
