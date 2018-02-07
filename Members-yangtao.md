@@ -1,6 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180206
+* LPC大赛活动
+    * 需求更改
+    * 移动端测试完毕，已上线
+    * EDM制作准备
+* 半导体大赛英文版字段修改
 #### 20180205
 * [LPC大赛活动](http://www.nxpic.org/activity/LPCcontest)页面制作
     * PC端【已上线】
