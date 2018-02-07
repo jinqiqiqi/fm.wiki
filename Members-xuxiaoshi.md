@@ -4,6 +4,10 @@
 * bom2buy varnish架构梳理
 * 全站搜索三年内的统计，交给项目部
 * GA统计各个网站的campaign来源，交个项目部
+* openx后台一个ins tag的h5广告无法统计点击数
+    * 发现从ins tag获取到的广告hardcode了clickurl，导致ins tag的click tracker被忽略。
+    * 整个广告是在iframe里，无法修改
+    * 还在摸索中。
 
 #### 2018/02/06
 * 邮件打开数太低问题排查
