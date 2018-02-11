@@ -16,6 +16,12 @@
 
 # Log Book
 
+#### 2018/02/11
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 修复bug
+
+----
+
 #### 2018/02/09
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 修复bug
