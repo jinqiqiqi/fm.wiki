@@ -16,6 +16,10 @@
 
 # Log Book
 
+#### 2018/02/12
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 整理插件列表，方便确认无用的删掉
+
 #### 2018/02/11
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 修复bug
