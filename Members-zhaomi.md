@@ -17,6 +17,11 @@
      * 2，第三点中，需要给文章详情添加到bom2buy和d5的相关器件链接，但是这两个站是没有移动端的，是否继续添加？（不需要）
    *  境外手机 注册、登录手机验证 
      *  注册页面的手机验证已修改完毕（验证逻辑是：没有“+”的手机号认为是国内手机，按照之前的验证逻辑走，带“+”的手机号认为是国外手机号，限制长度为8~20位，不过不太清楚国际手机验证码短信是否能接收到，问过星宇了，说不太确定），还差登录页的（不过登录页目前的报错信息只会是非空和该账号不存在）
+     * 参考网站
+     * http://www.jackon.me/posts/validate-phone-number/
+     * http://conkeyn.iteye.com/blog/454277
+     * https://github.com/googlei18n/libphonenumber/
+     * https://15tianqi.cn/guojiquhao/ruishi/
 
 
 
