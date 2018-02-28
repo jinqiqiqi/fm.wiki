@@ -66,6 +66,7 @@
 * eeboard
     * 2018贸泽电子智·造创新峰会页面设计文案 edm：测试OK。 
 * cirmall
+    * Cirmall Edm改版：杨涛制作完成申请测试。 
 * moore8
 * 社区
     * openHW社区banner大小尺寸修改：安排贵贵修改图片大小。
