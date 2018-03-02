@@ -11,14 +11,17 @@
     * 之前一直都是可以的，因为不定义尺寸在移动端就会溢出页面。
     * 现在无法自适应尺寸了，发现sz参数似乎在doubleclick端变成了required parameter
     * 这个请求能获取内容
+
     ```
 https://ad.doubleclick.net/ddm/adj/N4481.eefocus/B20610747.214795641;dc_ver=41.108;dc_eid=40004000;sz=728x90;u_sd=2;kw=%5Burl_encoded_publisher_data%5D;dc_adk=319894096;ord=d24fwk;dc_rfl=0,http%3A%2F%2Fgg.eefocus.com%2Fwww%2Fadmin%2Fbanner-edit.php%3Fclientid%3D44%26campaignid%3D2957%26bannerid%3D11181$0;xdt=0;crlt=.hYEAZpOXS;sttr=94;prcl=s?
 
     ```
+
     * 这个获取不了（注意少了sz参数，是从ins tag里传入的）
     ```
-    https://ad.doubleclick.net/ddm/adj/N4481.eefocus/B20610747.214795641;dc_ver=41.108;dc_eid=40004000;u_sd=2;kw=%5Burl_encoded_publisher_data%5D;dc_adk=319894096;ord=98z5zn;dc_rfl=0,http%3A%2F%2Fgg.eefocus.com%2Fwww%2Fadmin%2Fbanner-edit.php%3Fclientid%3D44%26campaignid%3D2957%26bannerid%3D11181$0;xdt=0;crlt=8ovbNwNOMT;sttr=86;prcl=s?
+ https://ad.doubleclick.net/ddm/adj/N4481.eefocus/B20610747.214795641;dc_ver=41.108;dc_eid=40004000;u_sd=2;kw=%5Burl_encoded_publisher_data%5D;dc_adk=319894096;ord=98z5zn;dc_rfl=0,http%3A%2F%2Fgg.eefocus.com%2Fwww%2Fadmin%2Fbanner-edit.php%3Fclientid%3D44%26campaignid%3D2957%26bannerid%3D11181$0;xdt=0;crlt=8ovbNwNOMT;sttr=86;prcl=s?
     ```
+
     * 交由前端杨涛同学处理
 
 #### 2018/03/01
