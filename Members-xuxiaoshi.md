@@ -1,5 +1,11 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/03/02
+* 本机配置Go环境
+    * Eclipse最新版Oxygen
+    * GoClipse插件
+    * 安装Gugu以及其他配件 https://studygolang.com/articles/11546?fr=sidebar
+
 #### 2018/03/01
 * ADI社区广告投放问题
     * 发现同一个页面无法投放多个广告
