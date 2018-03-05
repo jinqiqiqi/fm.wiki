@@ -12,6 +12,7 @@
 * 前端开发
     * [赵蜜](Members-zhaomi)
     * [杨涛](Members-yangtao)
+    * [张辉](Members-zhanghui)
 * 后端开发
     * [刘卓](Members-liuzhuo)
     * [季星宇](Members-jixingyu)
