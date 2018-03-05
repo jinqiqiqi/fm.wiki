@@ -4,7 +4,7 @@
     * 负责人：卢朋
 * 开通邮箱
     * 负责人：赵姝
-* 开通Github账号，加入与非仓库
+* 开通Github账号，加入eefocus组织
     * 负责人：董利军
 * 加入讨论组
     * QQ
@@ -26,6 +26,12 @@
 * 内部沟通工具
     * 邮件
         * 正式工作流程（包括需求变动、上线通知、延迟说明等等）都通过邮件沟通，并抄送有关人
+        * 常用邮件组：
+            * 公司全体成员 - `everyone@eefocus.com`
+            * 技术部全体成员 - `tech@eefocus.com`
+            * 运维组 - `op@eefocus.com`
+            * 测试组 - `qa@eefocus.com`
+            * 开发组 - `developer@eefocus.com`
     * QQ
     * 微信
 * [工作日报](Members)
