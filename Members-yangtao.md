@@ -4,7 +4,7 @@
 
 #### 20180306
 * 参加刘雷关于[《Node异步流程控制实践总结分享会》](https://ray1121.gitbooks.io/node-flow-control/content/)
-    * 了解Node相关的资料
+    * 了解Node相关的文档
 * 慕尼黑上海电子展：看TE直播，享技术盛宴活动素材修改
     * EDM需求更改 
 #### 20180305
