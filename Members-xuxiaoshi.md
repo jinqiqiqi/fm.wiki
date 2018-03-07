@@ -1,5 +1,27 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/03/07
+* 广告系统备用服务器
+    * 在nginx端把163作为了backup
+    * 修复更新脚本
+* 邮件筛选某账户发送失败的
+   ```
+    先 grep "from=<stmcu@mail.eefocus.com>" 20180224.log  | awk -F' ' '{print $6}' | sort | uniq 找出所有uniq的id
+    然后 grep "F419A403C9:\|F41BC4038D:\|F41FC4037F:\|F420B4037B:\|F422740310:" 20180224.log | grep "to=" | grep -v "status=sent"
+   不知道如何合并成一条
+   ```
+#### 2018/03/06
+* bom2buy服务器redis问题
+    * 一直会突然crash然后所有key都丢失
+    * 伴随着backend save error
+    * 观察发现rdb存储路径和名称都被篡改了，跟 https://github.com/antirez/redis/issues/3594 描述的很像，是被attack的
+    * 发现不连vpn也能直接ssh了
+    * 汇报给network team，修复了vpn。有一些nat rule没有起作用，删除了一些nat session。
+* 社区服务器木马问题排查
+    * 有人上传了reverse shell
+    * 暂时无法定位源头位置，英飞凌可能性比较大。
+    * 加固权限
+
 #### 2018/03/02
 * 本机配置Go环境
     * Eclipse最新版Oxygen
