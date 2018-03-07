@@ -4,11 +4,12 @@
     
     * cirmall移动端穿插着做，每天分配3小时给cirmal
 
-https://github.com/eefocus/deploy/tree/primary-v1.7.33
+
 
 #### 2018/03/7
 * te修改，下载列表部分，新增了两个附件（已上线）  2.5h
-* 尝试如何使用GitPages搭建个人主页  （本地启动） 3h
+  * 修复了之前隐藏的一个jsbug   https://github.com/eefocus/deploy/tree/primary-v1.7.33
+* 尝试如何使用GitPages搭建个人主页  （本地启动） 1.5h
 * 了解canvas点阵画布的一些特效和知识点          1.5h
 
 #### 2018/03/6
