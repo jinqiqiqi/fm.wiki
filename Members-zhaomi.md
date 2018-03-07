@@ -4,6 +4,35 @@
     
     * cirmall移动端穿插着做，每天分配3小时给cirmal
 
+https://github.com/eefocus/deploy/tree/primary-v1.7.33
+
+
+#### 2018/03/6
+
+* 学习Es6的新特性    3h
+  * 一个令人兴奋的ES6新特性：解构赋值 / ES6为字符串String带来哪些好玩的特性？
+* 了解一些新技术Heml  2h
+  * 之前雪媛研究过这个，所以资源什么的都很方便找到，发现一个新特性，即
+`` 
+ <style heml-ignore>
+      /* HEML will not modify the CSS in here */
+ </style>
+``
+* 刘雷的技术分享  2h
+  *  https://github.com/ray1121/ray1121.github.io
+  *  对GitPages 和gitBook非常感兴趣，GitPages 非常实用，准备自己也搭建一个个人主页
+
+
+
+#### 2018/03/5
+
+* 学习Es6的新特性    5h
+  * ES6中另一个不得不说的关键字const / 教你如何快速让浏览器兼容ES6特性
+
+* 例会  1h
+
+***
+
 #### 2018/03/2
 * 研究 [KineticJS](https://github.com/ericdrowell/KineticJS)     4h
 *  te表单修改  3h 
