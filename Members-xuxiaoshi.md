@@ -3,7 +3,8 @@
 #### 2018/03/07
 * 广告系统备用服务器
     * 在nginx端把163作为了backup
-    * 修复更新脚本
+    * 修复更新脚本，广告系统的log : release/var/debug.log
+    * 然后出现了一些权限问题，修复。发现昨天137广告系统没有在工作，还好163是backup，接管了过来，投放正常，没有广告数据丢失。
 * 邮件筛选某账户发送失败的
    ```
     先 grep "from=<stmcu@mail.eefocus.com>" 20180224.log  | awk -F' ' '{print $6}' | sort | uniq 找出所有uniq的id
