@@ -21,6 +21,11 @@
 
 # Log Book
 
+#### 2018/03/08
+* 主站投票功能的头脑风暴讨论
+* [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
+    * 爱板网插件梳理信息更新
+
 #### 2018/03/07
 * 筛选简历
 
