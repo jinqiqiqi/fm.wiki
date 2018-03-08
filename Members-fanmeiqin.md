@@ -20,6 +20,12 @@
 |eeboard-plunify-notification |-|-|-|
 |eeboard-horizontal-notification |-|-|-|
 
+`不能使用自定义模块的模板回归`
+
+|模板|
+| ---- |
+|http notification |
+|eeboard_forum_leads-notification |
 
 #### 2018/3/7  
 * **社区论坛编辑器bug**
