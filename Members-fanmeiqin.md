@@ -6,17 +6,17 @@
 
 |自定义内容|必填|选填|
 | ---- | ---- | ---- |
-|文本框 |ok|ok|
-|多选题 |ok|ok|
-|下拉框 |ok|ok|
-|单选题 |ok|ok|  
+|文本框 |已测试|已测试|
+|多选题 |已测试|已测试|
+|下拉框 |已测试|已测试|
+|单选题 |已测试|已测试|  
 
  `自定义模块跟模板之间的测试，每个模板都选择自定义模块里的四种选项，每个选择设置两个`
                   
 |模板 pc/移动|必填|选填|没有自定义内容|   
 | ---- | ---- | ---- | ---- |
-|leads notification |ok|ok|-|
-|eeboard-plunify-notification |ok|ok|-|
+|leads notification |已测试|已测试|-|
+|eeboard-plunify-notification |已测试|已测试|-|
 |eeboard-horizontal-notification |-|-|-|
 
 
