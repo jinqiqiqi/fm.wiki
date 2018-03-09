@@ -16,7 +16,7 @@
                   
 |模板 pc/移动|必填|选填|没有自定义内容|   
 | ---- | ---- | ---- | ---- |
-|leads notification |-|-|-|
+|leads notification |ok|ok|-|
 |eeboard-plunify-notification |-|-|-|
 |eeboard-horizontal-notification |-|-|-|
 
