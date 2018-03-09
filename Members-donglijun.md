@@ -21,6 +21,14 @@
 
 # Log Book
 
+#### 2018/03/09
+* 智能客服系统讨论
+* 项目进度讨论安排
+    * 电路城
+    * 摩尔吧
+    * 投票
+* 面试
+
 #### 2018/03/08
 * 主站投票功能的头脑风暴讨论
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
