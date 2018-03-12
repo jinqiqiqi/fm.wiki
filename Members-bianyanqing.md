@@ -2,8 +2,7 @@
 #### 2018/03/09 周五
 * 投票功能需求确认
 * 搜索查询投票案例
-* 投票[功能框架图!default]
-https://github.com/eefocus/deploy/wiki/%E4%B8%8E%E9%9D%9E%E6%8A%95%E7%A5%A8%E6%A8%A1%E5%9D%97%E5%8A%9F%E8%83%BD
+* 投票[功能框架图!![default](https://user-images.githubusercontent.com/28645779/37261987-38c522a4-25db-11e8-9eaa-ff347bc2b6a7.png)
     * 按优先级制作
 
 #### 2018/03/08 周四
