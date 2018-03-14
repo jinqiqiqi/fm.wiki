@@ -12,7 +12,7 @@
 7. 打开html文件，将顶部引用的js文件来源改成七牛的链接。
 ![](http://ourn452f7.bkt.clouddn.com/gg5.png)
 8. 将html文件上传至七牛，成功后复制外链，然后试试在浏览器里是否可以打开，能打开说明已经成功90%了。
-9. 在gg上新建一个banner，注意要选 ~supplyframe html banner - url~类型的banner，填入banner尺寸和着陆页url。
+9. 在gg上新建一个banner，注意要选 supplyframe html banner - url 类型的banner，填入banner尺寸和着陆页url。
 ![](http://ourn452f7.bkt.clouddn.com/gg6.png)
 10. 将此段代码修改并粘贴到代码框。要修改的地方：
     * 顶部的width和height改成广告的尺寸。
