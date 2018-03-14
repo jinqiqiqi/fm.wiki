@@ -41,7 +41,7 @@
 # 测试
 * [[测试设备]]
 * [[新版浏览器企业网盘不能上传文件的处理方案]]
-
+* [Sendy平台使用手册](https://github.com/eefocus/DevOps/wiki/Sendy%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
 # 设计
 * [[社区广告设计]]
 
