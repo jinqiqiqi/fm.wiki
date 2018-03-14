@@ -15,6 +15,15 @@
 9. 在gg上新建一个banner，注意要选 supplyframe html banner - url 类型的banner，填入banner尺寸和着陆页url。
 ![](http://ourn452f7.bkt.clouddn.com/gg6.png)
 10. 将此段代码修改并粘贴到代码框。要修改的地方：
+```
+<div style="width:300px;height: 250px;position: relative;">
+    <a href="{clickurl}" target="_blank">
+        <div style="position: absolute;top: 0;left: 0;width: 100%;height: 100%;z-index: 10;"></div>
+    </a>
+    <iframe src="http://p4use9fnq.bkt.clouddn.com/3779.html" style="width: 100%; height: 100%" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" vspace="0" hspace="0">
+    </iframe>
+</div>
+```
     * 顶部的width和height改成广告的尺寸。
     * src改成html的七牛链接。
 ![](http://ourn452f7.bkt.clouddn.com/gg7.png)
