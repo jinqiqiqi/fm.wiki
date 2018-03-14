@@ -1,14 +1,14 @@
 ### EDM发送步骤：
 ##### 1、选择发送账号（各站运营用特定账号登录后，没有这一选项）
 ##### 2、点击新建按钮
-![pic1](https://user-images.githubusercontent.com/16069185/37379791-48d45f7a-2770-11e8-9dea-601c5af1cac3.png)
+![pic1](https://user-images.githubusercontent.com/16069185/37389644-152d19a2-27a0-11e8-946e-7d25f1c314c4.png)
 ##### 3、填写EDM 主题
 ##### 4、红框4中的内容选填，根据各个站的实际需求
-![pic2](https://user-images.githubusercontent.com/16069185/37379879-c974ec30-2770-11e8-89c9-b7e7e473b23b.png)
+![pic2](https://user-images.githubusercontent.com/16069185/37389724-5e42635e-27a0-11e8-89d3-096490d5a4ef.png)
 ### 导入EDM源码方式一：
 ##### 5、点击“选择文件”按钮，选择本地EDM源码文件
 ##### 6、导入文件后，点击“Upload template”按钮，可看到预览样式
-![pic3](https://user-images.githubusercontent.com/16069185/37379886-d68d7fb8-2770-11e8-8e49-0e84f524126e.png)
+![pic3](https://user-images.githubusercontent.com/16069185/37389781-94ceb76a-27a0-11e8-9568-13103f958c44.png)
 ![pic4](https://user-images.githubusercontent.com/16069185/37379231-98cd819e-276d-11e8-910e-7b593c283b7e.png)
 ![pic5](https://user-images.githubusercontent.com/16069185/37379242-a380440a-276d-11e8-8256-72b40cc4f8f9.png)
 ##### 7、点击“源码”按钮
@@ -17,7 +17,7 @@
 ##### 9、双击本地EDM源码文件，在浏览器中右击“查看源代码”，全选（Ctrl+A）浏览器打开的源码页面，复制（Ctrl+C）后并粘贴（Ctrl+V）到红框8位置
 ##### 10、最终如图红框10所示
 ![pic7](https://user-images.githubusercontent.com/16069185/37379522-c4e9c82c-276e-11e8-8e24-18bc1b86c884.png)
-![pic8](https://user-images.githubusercontent.com/16069185/37379541-e17c6378-276e-11e8-8ed7-803b01f4755c.png)
+![pic8](https://user-images.githubusercontent.com/16069185/37389900-04193f32-27a1-11e8-9b04-7a8ce0e22e6e.png)
 ##### 11、导入完EDM源码后，点击“Save & next”按钮
 ![pic9](https://user-images.githubusercontent.com/16069185/37379700-c28a8ebc-276f-11e8-8fc3-829ea900f1fd.png)
 ##### 12、选择lists中需要发送的列表（添加列表的步骤见补充内容）
