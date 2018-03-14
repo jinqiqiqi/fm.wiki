@@ -1,7 +1,6 @@
 **[>返回成员列表](Members)**
 ### 2018/03/13
-   * 测试七牛自动上传工具 [上传脚本]  (https://github.com/eefocus/DevOps/wiki/%E8%87%AA%E5%8A%A8%E5%8C%96%E4%B8%8A%E4%BC%A0%E4%B8%83%E7%89%9B%E4%BA%91%E9%85%8D%E7%BD%AE)     
-[工具下载](https://developer.qiniu.com/kodo/tools/1302/qshell)
+   * 测试七牛自动上传工具 [上传脚本]  (https://github.com/eefocus/DevOps/wiki/%E8%87%AA%E5%8A%A8%E5%8C%96%E4%B8%8A%E4%BC%A0%E4%B8%83%E7%89%9B%E4%BA%91%E9%85%8D%E7%BD%AE)
    * 投放banner广告
 ###  2018/03/12
    * **更新代码**
