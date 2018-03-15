@@ -2,36 +2,10 @@
 
 # Log Book
 #### 20180315
-* **关于本次主站头部优化测试完毕投放各个分支项的细节说明**
-* 登录（sso下的master-sync-yangtao）
-    * `\\192.168.0.31\vhosts\sso.eefocus.com\release\modules\eefocus\themes\passport\default\includes\top-bar.php` 
-    * `\\192.168.0.31\vhosts\sso.eefocus.com\release\modules\eefocus\themes\passport\default\includes\header-login.php` 
-    * 问题：引入css时使用了http，被https直接block掉了
-    * 解决：将css文件(`../header.css`)引入到本站下，使用本站资源地址
-    * 注意：保留了之前的`entrance.php`，新建`top-bar.php`
+* 主站通用头部优化
+    * 整理记录[关于主站通用头部优化wiki](https://github.com/eefocus/deploy/wiki/%E5%85%B3%E4%BA%8E%E4%B8%BB%E7%AB%99%E9%80%9A%E7%94%A8%E5%A4%B4%E9%83%A8%E4%BC%98%E5%8C%96)
+* 2018贸泽电子智·造创新峰会页面添加直播视频链接
 
-* 注册（deploy下的user-yangtao）
-    * `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\theme\user\template\layout-front.phtml` 
-    * `\\192.168.0.31\vhosts\account.eefocus.com\release\usr\module\system\template\block\user-bar.phtml` 
-
-* 搜索首页、结果页（eefocus_search下的master）
-    * 开发环境没有代码，更新了测试环境（`192.168.0.5 search.eefocus.com`）
-    * `\\192.168.0.21\public\search.eefocus.com\www\search\views\_entrance.php`
-
-* 主站页面、博客、博客详情页、以及error页（deploy下的primary-yt）
-    * 模块路径： 
-        * 主要位置： `\\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\eefocus\template\header\top-bar.phtml` 
-        * 博客详情页：`\\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\blogger\template\header\top-bar.phtml`
-    * 主站logo位置调整： 同上`..\template\header\logo-bar.phtml`
-    * 右侧登录后布局调整：`\\192.168.0.31\vhosts\www.eefocus.com\release\usr\custom\module\system\template\block\user-bar.phtml`
-
-* 文章页（deploy下的article-yangtao）
-    * 同主站页面【主要位置 】，`eefocus`文件和`channel`文件下的都已替换
-
-* 活动页面（deploy下的primary-yt）
-    * 为了保持原有活动头部不变，保留`activity`下模板里的`top-bar.phtml`，对于新建活动使用`top-bar-2018.phtml` 
-    * 将之前的`user-bar.phtml`更名为`user-bar-older.phtml`（后台已由刘卓配置）
-    * 即，现有的`user-bar.phtml`为新文件，新增活动引用头部使用`top-bar-2018.phtml` 即可
 #### 20180314
 * 网站通用头部优化
     * 测试完毕，整理静态文件，嵌入到各个块里去
