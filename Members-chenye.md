@@ -3,6 +3,8 @@
 * 网站头部优化
     * 是否需要适配pad，待确定
 ![image](https://user-images.githubusercontent.com/16069185/37440339-413262d6-2837-11e8-9cae-3070c7e9065b.png)
+
+[各个屏幕尺寸统计](http://blog.csdn.net/wxz1179503422/article/details/73733813)
 #### 2018/03/14
 #### 2018/03/13
 #### 2018/03/12
