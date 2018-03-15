@@ -21,9 +21,15 @@
 
 # Log Book
 
+#### 2018/03/16
+* 日志平台进度规划讨论
+
 #### 2018/03/15
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
     * 清理一部分无用插件并测试
+* 七牛CDN调研和测试
+    * **卢朋**负责
+    * 先从Discuz论坛开始实施
 
 #### 2018/03/14
 * 了解Vuejs
