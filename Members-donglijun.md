@@ -22,6 +22,8 @@
 # Log Book
 
 #### 2018/03/16
+* 电路城改版后端技术规划讨论
+* 筛选简历
 
 #### 2018/03/15
 * [升级爱板网WordPress版本](/eefocus/eeboard/wiki/Upgrading-WordPress)
