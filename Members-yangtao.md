@@ -1,6 +1,13 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180316
+* 参加关于STM32中国峰会页面制作需求（PC+移动端）的会议
+* 主站通用头部优化
+    * 关于`new.eefocus.com`（指向`www.eefocus.com.article`）下的`bootstrap`相关插件的版本升级（升至v3.1.1)
+    * 关于`eefocus_search`下的移动端样式修改
+    * 关于`account`下的移动端样式修改
+    * 目前，主站移动端有两套：一为之前做过的移动端模板，二为依据PC做的响应式
 #### 20180315
 * 主站通用头部优化
     * 整理记录[关于主站通用头部优化wiki](https://github.com/eefocus/deploy/wiki/%E5%85%B3%E4%BA%8E%E4%B8%BB%E7%AB%99%E9%80%9A%E7%94%A8%E5%A4%B4%E9%83%A8%E4%BC%98%E5%8C%96)
