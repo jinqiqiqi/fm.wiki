@@ -15,6 +15,7 @@
 * [例会](Weekly-Meetings)
 * __[Documenting Plan](Documenting-Plan)__
 * [知识分享](Knowledge-Sharing)
+* [项目安排](Project Arrangement)
 
 # 开发
 * 项目列表
