@@ -1,6 +1,5 @@
 **[>返回成员列表](Members)**  
 #### 未完成的   
-*  cirmall论坛升级
 *  爱板wordpress升级
 *  完善调查表单模块功能
 *  discuz后台插件调查  
