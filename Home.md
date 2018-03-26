@@ -13,6 +13,7 @@
 * [成员列表](Members)
 * [入职指南](Getting-Started-Guide)
 * [例会](Weekly-Meetings)
+* [书架](Bookshelf)
 * __[Documenting Plan](Documenting-Plan)__
 * [知识分享](Knowledge-Sharing)
 * [项目安排](Project-Arrangement)
