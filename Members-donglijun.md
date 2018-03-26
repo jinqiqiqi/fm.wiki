@@ -21,6 +21,12 @@
 
 # Log Book
 
+#### 2018/03/26
+* 简历筛选
+* 部门例会
+
+----
+
 #### 2018/03/22
 * [DS5 TI数据更新工作安排](/eefocus/datasheet5/wiki/ti-feed-update-weekly)
 
