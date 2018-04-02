@@ -1,6 +1,20 @@
 ## 各网站日志文件路径
 
-| 网站  | 类型 | 服务器IP | 日志
+| 网站  | 类型 | 服务器IP | 日志文件路径
 | -------------| ------------- | ------------- | ------------- |
 | www.eefocus.com | 主站 | 192.168.0.163 | /var/log/nginx/www.eefocus.com/access.log /var/log/nginx/www.eefocus.com/error.log
 |  | | 192.168.0.181 | /var/log/nginx/www.eefocus.com/access.log /var/log/nginx/www.eefocus.com/error.log
+
+
+{| class="wikitable"
+|-
+! scope="col"| 网站
+! scope="col"| 类型
+! scope="col"| 服务器IP
+! scope="col"| 日志文件路径
+|-
+! scope="row"| www.eefocus.com
+| 主站
+| 192.168.0.163
+| /var/log/nginx/www.eefocus.com/access.log <<br>>; 123
+|}
