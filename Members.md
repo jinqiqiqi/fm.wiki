@@ -16,6 +16,7 @@
     * [刘卓](Members-liuzhuo)
     * [季星宇](Members-jixingyu)
     * [殷管中](Members-guanzhong)
+    * [朱澍东](Members-zhushudong)
 * 实习生
     * [刘雷](Members-liulei)
     * [齐雪媛](Members-xueyuan)
