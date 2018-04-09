@@ -1,9 +1,15 @@
 **[>返回成员列表](Members)**  
+
+#### 2018/4/8
+*  **docker**
+     *  配置docker，爱板wordpress升级到php7  
+*  **社区服务器迁移测试**
+
 #### 2018/4/8
 *  **直播活动模板优化需求**
      *  测试，移动端已上线。  
 *  **wordpress升级后跟踪**
-     *  运营提出wordpress升级后后台使用的问题，记录在git上。 
+     *  运营提出wordpress升级后后台使用的问题，记录在git上 
 *  **docker**
      *  配置docker，升级到php7  
 
