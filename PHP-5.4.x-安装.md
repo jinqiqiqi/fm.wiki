@@ -16,7 +16,42 @@ ln -s /etc/php/php-5.4.x.ini /etc/php/php.ini
 mkdir -p /etc/php-fpm
 cp /usr/local/php-5.4.19/etc/php-fpm.conf.default /etc/php-fpm/test-eefocus-com.conf
 mkdir -p /var/log/php/
+
+# 安装apc模块
+# 最新稳定版3.1.9会报错，故安装最新beta版
+wget http://pecl.php.net/get/APC-3.1.13.tgz
+tar xzf APC-3.1.13.tgz
+cd APC-3.1.13
+/usr/local/php-5.4.19/bin/phpize
+./configure --with-php-config=/usr/local/php-5.4.19/bin/php-config
+make
+make install
+或者通过pecl安装，参加“错误排查”
+
+# 安装memcached模块
+wget http://pecl.php.net/get/memcached-2.1.0.tgz
+tar xzf memcached-2.1.0.tgz
+cd memcached-2.1.0
+/usr/local/php-5.4.19/bin/phpize
+./configure --with-php-config=/usr/local/php-5.4.19/bin/php-config
+make
+make install
+或者通过pecl安装，参加“错误排查”
+
+# 安装memcache模块
+wget http://pecl.php.net/get/memcache-2.2.7.tgz
+tar xzf memcache-2.2.7.tgz
+cd memcache-2.2.7
+/usr/local/php-5.4.19/bin/phpize
+./configure --with-php-config=/usr/local/php-5.4.19/bin/php-config
+make
+make install
+或者通过pecl安装，参加“错误排查”
+
+# 按需安装其他模块
+
 ```
+
 
 ### 注意事项
 1. 安装过程中可能提示某些依赖包缺失，比如:
