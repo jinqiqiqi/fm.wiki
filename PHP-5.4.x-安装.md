@@ -30,6 +30,21 @@ yum -y install libicu-devel
 # 如果还有其他缺失，百度一下包名，然后安装。
 ```
 2. 方便起见, 可以使用 yum 安装，然后根据需要安装扩展。
+3. 可以用如下命令进行调试
+```
+/usr/local/php/bin/php -r 'print_r(phpinfo());'
+```
+如果有错误会在最上方显示。
+
+### 错误排查
+1. 
+```undefined symbol: zend_new_interned_string in Unknown on line 0```
+尝试重新用pecl安装模块
+```
+cd /usr/local/php/bin
+./pecl uninstall apc
+./pecl install apc
+```
 
 
 
