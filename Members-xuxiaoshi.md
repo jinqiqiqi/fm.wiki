@@ -5,6 +5,7 @@
 * 金蝶开会讨论方案等
 * squid代理加上http验证权限
     * 没有办法给所有ip加上白名单
+    * curl -x http://eefocus:eefocus@139.196.74.71:30888  www.baidu.com
 
 #### 2018/04/10
 * 应supplyframe要求整理所有苏州上海办公室的ip。
