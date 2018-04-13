@@ -1,4 +1,15 @@
 **[>返回成员列表](Members)**
+#### 2018/04/13
+#### 2018/04/12
+* Cirmall论坛插件功能统计（3.5h）
+    * 剩余一个插件未统计完
+* Wordpress+PHP升级测试（4h）
+    * 测试完成，提出bug，测试点已整理到git[Wordpress升级测试点](https://github.com/eefocus/eeboard/wiki/wordpress%E5%8D%87%E7%BA%A7%E6%B5%8B%E8%AF%95%E7%82%B9)
+#### 2018/04/11
+* Wordpress+PHP升级测试（2h）
+    * Docker环境测试，整理出测试点，方便以后测试 
+* OpenHW社区大赛页面制作（5.5h）
+    * 测试环境PC端+移动端测试，目前已上线，线上测试ok
 #### 2018/04/10
 * Wordpress+PHP升级测试（1.5h）
     * Docker环境测试，整理出测试点，方便以后测试
