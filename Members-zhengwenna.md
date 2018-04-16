@@ -2,7 +2,7 @@
 
 # 工作日志
 
-* [电路城4周年庆https://github.com/eefocus/deploy/wiki/%E7%94%B5%E8%B7%AF%E5%9F%8E4%E5%91%A8%E5%B9%B4%E5%BA%86]
+* [电路城4周年庆](https://github.com/eefocus/deploy/wiki/%E7%94%B5%E8%B7%AF%E5%9F%8E4%E5%91%A8%E5%B9%B4%E5%BA%86)
 
 #### 2018/4/13  周五
 *  电路城4周年庆活动初稿制作完成。（100%）
