@@ -1,4 +1,11 @@
 **[>返回成员列表](Members)**
+### 2018/04/13
+   * **更新代码**
+     * eeboard/bbs
+     * 社区
+   * 配合刘卓配置线上新社区rohm
+   * 开启wordpress wp-super-cache，因为有错误，无法定位cachehome一直出现警告信息
+   * 修复运营连接VPN ，因为空间用满
 ### 2018/04/12
    * eeboard st社区很卡排查（没错排查了一整天）
      - 发现61缓存服务器只有100M的带宽，eeboard的redis和社区memcache占满了全部带宽
