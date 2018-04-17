@@ -3,7 +3,7 @@
 * OpenHW社区页面（2h）
     * 测试环境内容以及兼容性ok，目前已上线，线上没问题
 * CDN cirmall bbs测试（4h）
-    * 测试url：http://dev.bbs.cirmall.com/，测试ok
+    * 测试url：http://dev.bbs.cirmall.com/  测试ok
 #### 2018/04/16
 * 学习Loadrunner
 * 例会
