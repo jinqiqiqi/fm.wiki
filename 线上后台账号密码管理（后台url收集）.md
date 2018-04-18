@@ -29,7 +29,7 @@ userid:3470578
 | 社区-openhw | --- | http://www.openhw.org/admin |
 | 社区-openhw论坛 | http://www.openhw.org/module/forum/forum.php | 管理员账号前台登陆进入 |
 | 爱板-wordpress | http://www.eeboard.com/ | 管理员账号前台登陆进入 |
-| 爱板-商城| http://www.eeboard.com/ | 管理员账号前台登陆进入 |
+| 爱板-商城| http://www.eeboard.com/shop | 管理员账号前台登陆进入 |
 | 爱板-经验| --- | http://jingyan.eeboard.com/admin |
 | 爱板-论坛| http://www.eeboard.com/bbs | 管理员账号前台登陆进入 |
 | 电路城 | http://www.cirmall.com/ | 管理员账号前台登陆进入 |
