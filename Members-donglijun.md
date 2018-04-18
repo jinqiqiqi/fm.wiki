@@ -9,7 +9,6 @@
 * Short term
     * 设计一个练习项目，为部门小伙伴儿提供一个了解、实施新技术的平台
     * 整理运维文档
-    * 解决爱板网链接随机跳主页的问题
     * 项目
         * 摩尔吧改版
         * 电路城改版
@@ -25,6 +24,12 @@
 * 爱板网WordPress优化
     * 试用`WP-Optimize`
         * 用于优化数据库
+    * [WordPress SQL Optimization](/eefocus/eeboard/wiki/WordPress-SQL-Optimization)
+* 电路城四周年活动
+    * 需求还有不明确的地方，需要讨论
+* 摩尔吧设计
+    * **彦青**提前了解微信公众号和小程序设计
+* Bom2buy微信端设计讨论
 
 #### 2018/04/17
 * 爱板网WordPress优化
