@@ -1,3 +1,12 @@
+#### 以下整理出来的后台，除了D5其余都有技术部门专门的线上账号。  
+通用账号相关信息：  
+```javascript
+userid:3470578  
+用户名：eefocustech  
+密码：******  
+注册邮箱：2362744621@qq.com    
+注册邮箱密码：******
+```
 | 站点 | 前台的地址 | 后台地址 |
 | --- | --- | --- |
 | account | --- | http://account.eefocus.com/admin |
@@ -32,3 +41,5 @@
 | --- | --- | --- |
 | D5 | --- | http://www.datasheet5.com/root |
 | edm发送平台 | --- | sendy.eefocus.com |
+*  D5的后台测试几乎没用到过，后台也没找到添加管理员的功能。
+
