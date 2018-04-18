@@ -21,7 +21,16 @@
 
 # Log Book
 
+#### 2018/04/18
+* 爱板网WordPress优化
+    * 试用`WP-Optimize`
+        * 用于优化数据库
+
 #### 2018/04/17
+* 爱板网WordPress优化
+    * 试用`W3 Total Cache`插件
+        * 可以作为`Super Cache`替代品
+        * 可以考虑购买商业功能
 * 项目讨论
     * ST网站托管项目
         * 硬件需求和成本已明确
