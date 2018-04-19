@@ -4,6 +4,11 @@
 # TO-Do
 
 # 日报
+## 2018-04-19
+解决sso升级导致的第三方登陆绑定失败的问题
+服务docker化,CI&CD 环境规划及讨论
+升级win7至win10并安装docker
+
 ## 2018-04-18
 *sp端代码集成到openhw
 *idp代码部署到测试haunj
