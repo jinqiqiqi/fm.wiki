@@ -20,6 +20,9 @@
 
 # Log Book
 
+#### 2018/04/20
+* 电路城四周年活动需求讨论
+
 #### 2018/04/19
 * 爱板网WordPress优化
     * [代码优化](/eefocus/eeboard/wiki/WordPress-Code-Optimization)
