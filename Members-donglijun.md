@@ -20,6 +20,12 @@
 
 # Log Book
 
+#### 2018/04/19
+* 爱板网WordPress优化
+    * [代码优化](/eefocus/eeboard/wiki/WordPress-Code-Optimization)
+    * PHP7兼容性问题修复
+* SSO升级及Docker环境规划讨论
+
 #### 2018/04/18
 * 爱板网WordPress优化
     * 试用`WP-Optimize`
