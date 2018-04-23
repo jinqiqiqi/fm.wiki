@@ -1,8 +1,9 @@
 
 **[>返回成员列表](Members)**
 ## 2018/4/20
-*  主站banner
-*  cirmall-服务商入驻流程
+*  主站banner（100%）
+*  cirmall-服务商入驻流程（70%）
+*  修改25号直播推广banner（含billboard）（100%）
 ## 2018/4/19
 *  cirmall-服务商部分
 *  主站banner（20%）
