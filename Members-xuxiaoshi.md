@@ -1,5 +1,11 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/04/24
+* 测试环境main.eefocus.com/admin无法登陆
+    * 发现配置有问题，修改docker的配置
+    * 发现可以正常显示，还是无法登陆，咨询刘卓，需要特定的代码版本。更换代码
+    * 无法登陆，Remote access error: Error in cURL request: Failed to connect to account.eefocus.com port 80: Connection refused。
+
 #### 2018/04/12
 * eeboard st社区很卡排查（没错排查了一整天）
     * 发现61缓存服务器只有100M的带宽，eeboard的redis和社区memcache占满了全部带宽
