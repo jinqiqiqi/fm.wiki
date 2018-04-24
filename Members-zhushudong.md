@@ -2,8 +2,16 @@
 
 
 # TO-Do
-
+[项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
+
+## 2018-04-23
+* 基于alpine构建php基础镜像
+* 安装php所需要的扩展
+
+## 2018-04-20
+* 基于alpine构建php基础镜像
+
 ## 2018-04-19
 * 解决sso升级导致的第三方登陆绑定失败的问题
 * 服务docker化,CI&CD 环境规划及讨论
