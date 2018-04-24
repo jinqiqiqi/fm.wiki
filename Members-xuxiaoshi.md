@@ -5,6 +5,9 @@
     * 发现配置有问题，修改docker的配置
     * 发现可以正常显示，还是无法登陆，咨询刘卓，需要特定的代码版本。更换代码
     * 无法登陆，Remote access error: Error in cURL request: Failed to connect to account.eefocus.com port 80: Connection refused。
+    * 需要把account.eefocus.com配置成nginx容器的端口ip，docker inspect <容器id>
+    * 登录ok，主页有一些样式不显示，重新在测试环境21上打包下载data。
+* 下午请假了
 
 #### 2018/04/12
 * eeboard st社区很卡排查（没错排查了一整天）
