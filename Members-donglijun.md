@@ -24,6 +24,8 @@
 #### 2018/04/24
 * TE项目引起的客户支持问题讨论
 * 电路城四周年活动技术评审
+* 爱板网WordPress优化
+    * [代码优化](/eefocus/eeboard/wiki/WordPress-Code-Optimization)
 
 #### 2018/04/23
 * 部门例会
