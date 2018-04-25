@@ -7,6 +7,9 @@
 * eeboard阿里云服务器
     * 相关数据先复制到阿里云sys服务器
     * 想一下哪些服务器可以去掉，nfs不需要了，lb不需要了，webserver直接面对外网好了。
+* 老主站使用情况
+    * http://jsedu.eefocus.com/article/api.php?do=community&c=Analog-Power
+    * 
     
 
 #### 2018/04/24
