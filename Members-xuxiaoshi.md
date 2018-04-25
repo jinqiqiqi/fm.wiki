@@ -9,7 +9,8 @@
     * 想一下哪些服务器可以去掉，nfs不需要了，lb不需要了，webserver直接面对外网好了。
 * 老主站使用情况
     * http://jsedu.eefocus.com/article/api.php?do=community&c=Analog-Power
-    * 
+    * /impression/eefocus/ 只有nxpic有
+    * jsedu.eefocus.com 大赛一年一次
     
 
 #### 2018/04/24
