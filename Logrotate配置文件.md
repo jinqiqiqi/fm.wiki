@@ -60,3 +60,36 @@
     endscript
 }
 ```
+
+#### gg.eefocus.com
+```
+# nginx access
+/var/log/nginx/gg.eefocus.com/access.log {
+    copytruncate
+    daily
+    rotate 1
+    compress
+    missingok
+    dateext
+    dateyesterday
+    lastaction 
+        datetime=`date -d yesterday +%Y%m%d`
+        rsync -a --rsync-path="mkdir -p /data/log-new/gg.eefocus.com/192.168.0.163/nginx/access && rsync" /var/log/nginx/gg.eefocus.com/access.log-$datetime.gz copylog@192.168.0.42:/data/log-new/gg.eefocus.com/192.168.0.163/nginx/access
+    endscript
+}
+
+# nginx error
+/var/log/nginx/gg.eefocus.com/error.log {
+    copytruncate
+    daily
+    rotate 1
+    compress
+    missingok
+    dateext
+    dateyesterday
+    lastaction 
+        datetime=`date -d yesterday +%Y%m%d`
+        rsync -a --rsync-path="mkdir -p /data/log-new/gg.eefocus.com/192.168.0.163/nginx/error && rsync" /var/log/nginx/gg.eefocus.com/error.log-$datetime.gz copylog@192.168.0.42:/data/log-new/gg.eefocus.com/192.168.0.163/nginx/error
+    endscript
+}
+```
