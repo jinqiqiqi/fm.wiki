@@ -5,6 +5,11 @@
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
 
+## 2018-04-24
+* 完成alpine构建php基础镜像，镜像仓库的集成
+* 参加电路城活动页评审会
+* jenkins 环境搭建
+
 ## 2018-04-23
 * 基于alpine构建php基础镜像
 * 安装php所需要的扩展
