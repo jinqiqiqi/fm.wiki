@@ -24,6 +24,8 @@
 #### 2018/04/25
 * 爱板网WordPress优化
     * 升级到PHP7，Bug和兼容性修复
+    * 使用`image-watermark`插件替换`smart-watermark`，应该可以解决编辑想要定制化打水印的需求
+    * 使用`W3 Total Cache`插件替换`WP Super Cache`插件，易用性更好
 
 #### 2018/04/24
 * TE项目引起的客户支持问题讨论
