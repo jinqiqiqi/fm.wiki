@@ -5,7 +5,7 @@
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
 
-## 2018-04-24
+## 2018-04-25
 * 本地jenkins 环境搭建
 * jenkins和github 集成
 * jenkins任务构建脚本配置
