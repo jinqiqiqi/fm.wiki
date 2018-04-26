@@ -6,6 +6,11 @@
 # 日报
 
 ## 2018-04-24
+* 本地jenkins 环境搭建
+* jenkins和github 集成
+* jenkins任务构建脚本配置
+
+## 2018-04-24
 * 完成alpine构建php基础镜像，镜像仓库的集成
 * 参加电路城活动页评审会
 * jenkins 环境搭建
