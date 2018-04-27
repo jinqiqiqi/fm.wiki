@@ -1,4 +1,14 @@
 **[>返回成员列表](Members)**
+### 2018/04/26
+  * **更新代码**
+     * 社区
+     * eeboard
+     * moore8
+     * cirmall
+  * 排查线上eeboard升级php7产生的错误
+    - 更改数据表字符集
+    - 将ALTER TABLE wp_redirection_404 CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci; 
+  * 将d5处理数据的脚本，用python编写
 ### 2018/04/25
   * **更新代码**
     * eeboard
