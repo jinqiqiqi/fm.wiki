@@ -1,7 +1,7 @@
 **[>返回成员列表](Members)**  
 #### 2018/4/27
 *  **爱板网性能测试**
-     *  写了个初步的测试方案[爱板网性能比较测试计划](https://github.com/eefocus/DevOps/wiki/%E7%88%B1%E6%9D%BF%E7%BD%91%E6%80%A7%E8%83%BD%E6%AF%94%E8%BE%83%E6%B5%8B%E8%AF%95%E8%AE%A1%E5%88%92)
+     *  写了个初步的测试方案[测试-爱板网性能比较计划](https://github.com/eefocus/DevOps/wiki/%E6%B5%8B%E8%AF%95-%E7%88%B1%E6%9D%BF%E7%BD%91%E6%80%A7%E8%83%BD%E6%AF%94%E8%BE%83%E8%AE%A1%E5%88%92)
 
 #### 2018/4/26
 *  **摩尔吧直播模板接口修改**
