@@ -2,7 +2,7 @@
 #### 2018/4/28
 *  **爱板wordpress插件相关**
      *  docker下安装wp touch/w3 total cache
-     *  测试相关文档记载[测试 爱板wordpress插件相关](https://github.com/eefocus/DevOps/wiki/%E6%B5%8B%E8%AF%95-%E7%88%B1%E6%9D%BFwordpress%E6%8F%92%E4%BB%B6%E7%9B%B8%E5%85%B3)
+     *  测试相关文档记载[测试-爱板wordpress插件相关](https://github.com/eefocus/DevOps/wiki/%E6%B5%8B%E8%AF%95-%E7%88%B1%E6%9D%BFwordpress%E6%8F%92%E4%BB%B6%E7%9B%B8%E5%85%B3)
 #### 2018/4/27
 *  **爱板网性能测试**
      *  写了个初步的测试方案[测试-爱板网性能比较计划](https://github.com/eefocus/DevOps/wiki/%E6%B5%8B%E8%AF%95-%E7%88%B1%E6%9D%BF%E7%BD%91%E6%80%A7%E8%83%BD%E6%AF%94%E8%BE%83%E8%AE%A1%E5%88%92)
