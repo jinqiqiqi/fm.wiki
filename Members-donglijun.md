@@ -22,7 +22,10 @@
 # Log Book
 
 #### 2018/04/28
-* 爱板网商城需求评审
+* 爱板网WordPress优化
+    * [收集模板中频繁调用的函数，转化为全局变量](/eefocus/eeboard/wiki/WordPress-Code-Optimization)
+    * [整理关键页面对应的文件](/eefocus/eeboard/wiki/WordPress-URL-summary)
+    * 升级缓存模块
 
 #### 2018/04/27
 * 研究生设计大赛需求讨论
