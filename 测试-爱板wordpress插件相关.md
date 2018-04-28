@@ -24,6 +24,14 @@
     * 新版设置
 
     ![_20180428155156](https://user-images.githubusercontent.com/16069185/39393832-904427c8-4afc-11e8-8148-d1f894e043fc.png)
+* 菜单-图标集设置不一样（新版比旧版少一部分，不知道旧版是否为自己上传）
+    * 旧版
+
+    ![_20180428172802](https://user-images.githubusercontent.com/16069185/39394854-93674f22-4b09-11e8-9b18-5d1daa7208e6.png)
+
+    * 新版设置
+
+    ![_20180428172910](https://user-images.githubusercontent.com/16069185/39394861-ad254b08-4b09-11e8-81b2-c6f890a30e5a.png)
 
 ### 按照旧版插件修改的地方
 * 修改主题颜色
