@@ -32,6 +32,10 @@
     * 新版设置
 
     ![_20180428172910](https://user-images.githubusercontent.com/16069185/39394861-ad254b08-4b09-11e8-81b2-c6f890a30e5a.png)
+* 旧版有设置导航下拉菜单选项的地方，新版未找到
+    * 旧版设置
+
+![_20180428173249](https://user-images.githubusercontent.com/16069185/39394902-2ee1d88c-4b0a-11e8-901f-55f123449347.png)
 
 ### 按照旧版插件修改的地方
 * 修改主题颜色
