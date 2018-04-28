@@ -11,6 +11,9 @@
    *  解决方法参考：https://wordpress.org/support/topic/w3-total-cache-causes-wp-touch-to-be-disabled/
 *  清缓存时报错
    *  插件升级到最新0.9.7，解决问题。
+*  使用情况
+   *  docker安装后，发布文章/访问页面没有发现什么错误，还有些细节问题需要再测试。  
+
 ## WPtouch
 ### 新旧插件对比
 * 过滤URL（设置-一般-显示），旧版有此设置，新版需要升级到Pro
