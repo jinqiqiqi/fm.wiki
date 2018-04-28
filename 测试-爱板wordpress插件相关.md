@@ -12,3 +12,23 @@
 *  清缓存时报错
    *  插件升级到最新0.9.7，解决问题。
 ## WPtouch
+### 新旧插件对比
+* 过滤URL（设置-一般-显示），旧版有此设置，新版需要升级到Pro
+
+    ![_20180428152311](https://user-images.githubusercontent.com/16069185/39393507-86485efa-4af8-11e8-8c51-2989c99da5ad.png)
+* 设置博客列表样式，设置是一样的，但是展示样式不一样（不知道是否需要修改其他地方）
+    * 旧版设置
+
+    ![_20180428155209](https://user-images.githubusercontent.com/16069185/39393816-5af4e120-4afc-11e8-925e-7b6997b2c5b1.png)
+
+    * 新版设置
+
+    ![_20180428155156](https://user-images.githubusercontent.com/16069185/39393832-904427c8-4afc-11e8-8148-d1f894e043fc.png)
+
+### 按照旧版插件修改的地方
+* 修改主题颜色
+
+![_20180428160839](https://user-images.githubusercontent.com/16069185/39393996-9dbaaeca-4afe-11e8-90f7-45a5164d48bb.png)
+* 修改博客设置
+
+![_20180428155156](https://user-images.githubusercontent.com/16069185/39393832-904427c8-4afc-11e8-8148-d1f894e043fc.png)
