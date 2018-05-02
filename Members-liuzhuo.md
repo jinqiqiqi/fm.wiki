@@ -14,7 +14,7 @@
 
 #### 2018/4/27
 * 主站订阅失效修改
-  * 经查，由于调用http://gongyu.eefocus.com的接口，域名已经失效，已经替换为http://jsedu.eefocus.com，已经可以成功订阅
+  * 经查，由于调用 http://gongyu.eefocus.com 的接口，域名已经失效，已经替换为 http://jsedu.eefocus.com ，已经可以成功订阅
   * 后来查看是否订阅与sendy平台里的用户组有关联
 * 爱板用户权限需求修改
 
