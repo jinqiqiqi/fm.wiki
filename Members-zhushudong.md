@@ -5,10 +5,11 @@
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
 
+## 2018-05-02
 
 ## 2018-04-28
-*调研consul-template用于自动生成nginx配置
-*本地搭建consul ,docker service register 等组建
+* 调研consul-template用于自动生成nginx配置
+* 本地搭建consul ,docker service register 等组建
 
 ## 2018-04-27
 * 解决docker部署服务伸缩导致的端口依赖问题
