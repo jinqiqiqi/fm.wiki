@@ -5,6 +5,20 @@
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
 
+
+## 2018-04-28
+*调研consul-template用于自动生成nginx配置
+*本地搭建consul ,docker service register 等组建
+
+## 2018-04-27
+* 解决docker部署服务伸缩导致的端口依赖问题
+* 调研consul和docker register 用于docker的服务发现
+
+## 2018-04-26
+* php基础镜像集成supervisord
+* 搭建rsync
+* jenkins 与rsync集成
+
 ## 2018-04-25
 * 本地jenkins 环境搭建
 * jenkins和github 集成
