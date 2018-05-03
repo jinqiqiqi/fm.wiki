@@ -6,7 +6,8 @@
 # 日报
 
 ## 2018-05-02
-
+* 梳理nginx 配置
+* 本地将原有项目docker化
 ## 2018-04-28
 * 调研consul-template用于自动生成nginx配置
 * 本地搭建consul ,docker service register 等组建
