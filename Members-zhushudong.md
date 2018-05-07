@@ -5,7 +5,7 @@
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
 ## 2018-05-04
-* eehub,cirmal 本地docker化
+* eehub,cirmal 等node项目本地docker化
 ## 2018-05-03
 * openhw ,moore8,sso本地docker化
 ## 2018-05-02
