@@ -4,7 +4,10 @@
 # Projects
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
-
+## 2018-05-04
+* eehub,cirmal 本地docker化
+## 2018-05-03
+* openhw ,moore8,sso本地docker化
 ## 2018-05-02
 * 梳理nginx 配置
 * 本地将原有项目docker化
