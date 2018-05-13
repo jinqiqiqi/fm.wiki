@@ -4,6 +4,28 @@
 # Projects
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
+
+## 2018-05-11
+* 测试环境安装配置consul consul-template
+* 测试环境部署sso
+
+## 2018-05-10
+* 测试环境搭建
+* 测试环境安装docker docker-registry jenkins nginx
+* 配置nginx-proxy ,docker-prjs-config 等jenkins构建任务
+ 
+## 2018-05-09
+* eeboard,eeboard-shop,eeboard-bbs,eeboard-jingyan本地docker化
+* eeboard-jingyan 升级到CI3
+
+## 2018-05-08
+* search项目本地docker化
+* 升级search项目所用的ci框架，从ci2 升到ci3(php7只支持ci3)
+
+## 2018-05-07
+* cirmal 使用node9 本地docker化
+* 基于alpine，php5构建镜像及安装相关扩展
+
 ## 2018-05-04
 * eehub,cirmal 等node项目本地docker化
 ## 2018-05-03
