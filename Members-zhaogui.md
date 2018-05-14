@@ -5,8 +5,9 @@
 ***
 ## 2018/5/11
 *  爱板活动banner制作---免费申请荔枝派NANO（100%）
+*  mouserbanner设计修改（100%）
 ## 2018/5/10
-*  爱板活动banner制作---免费申请荔枝派NANO（90%）
+*  爱板活动banner制作---免费申请荔枝派NANO（80%）
 *  mouserbanner设计修改（100%）
 ## 2018/5/9
 *  mouserbanner设计（100%）
