@@ -1,4 +1,15 @@
 **[>返回成员列表](Members)**
+### 2018/05/15
+   * **更新代码**
+      * 主站
+      * 文章
+      * eeboard
+      * eeboard/bbs  eeboard/shop jingyan
+      * cndzz
+      * d5
+   * 配置新的服务器用于eeboard/bbs shop jingyan
+   * 配合美琴查看要切换备案的网站
+   
 ### 2018/05/14
    * **更新代码**
       * eeboard/shop
