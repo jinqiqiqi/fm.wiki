@@ -1,4 +1,8 @@
 **[>返回成员列表](Members)**
+### 2018/05/16
+   * 配置eeboard的新环境服务器 d5 openhw
+   * 调试openhw因为更新出现白屏，发现是因为nginx和php用户调整后无法创建  simplesamlphp.log 加入软链接就好了
+   * eeboard/bbs后台经常跳出，排查是因为要修改线上跳转503页面的proxy_redirect 与原有的配置冲突，注释就好了    
 ### 2018/05/15
    * **更新代码**
       * 主站
