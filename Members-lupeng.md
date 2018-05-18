@@ -1,4 +1,11 @@
 **[>返回成员列表](Members)**
+### 2018/05/17
+   * **更新代码**
+     * moore8
+     * cndzz
+     * eeboard eeboard/bbs eeboard/shop jingyan
+   * 排查线下sendy新增用户出现白屏，发现升级后apps数据表需要增加三个字段campaigns_only，templates_only，lists_only
+   * 新配置的eeboard/bbs服务器经常出会现404，调试代码发现没有权限写入log日志，修改权限即可
 ### 2018/05/16
    * 配置eeboard的新环境服务器 d5 openhw
    * 调试openhw因为更新出现白屏，发现是因为nginx和php用户调整后无法创建  simplesamlphp.log 加入软链接就好了
