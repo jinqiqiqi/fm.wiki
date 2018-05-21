@@ -4,6 +4,25 @@
 # Projects
 [项目docker化及CI&CD](https://github.com/eefocus/deploy/projects/7)
 # 日报
+## 2018-05-18
+* 测试环境部署 article community stepfpga
+* 编写jenkins任务脚本
+
+## 2018-05-17
+* 测试环境部署 account cirmall-bbs eeboard-bbs eeboard-main 
+* 编写jenkins任务脚本
+
+## 2018-05-16
+* 测试环境部署 cirmall eehub datasheet5 eeboard-shop
+* 编写jenkins任务脚本
+
+## 2018-05-15
+* 测试环境部署openhw,moore8,eefocus
+* 编写jenkins任务脚本
+
+## 2018-05-14
+* 测试环境部署nginx-proxy,docker-prjs-config,sso,search
+* 编写jenkins任务脚本
 
 ## 2018-05-11
 * 测试环境安装配置consul consul-template
