@@ -1,6 +1,9 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180518
+* 网站备案切换工作之信息提示修改、备案信息修改
+    * 涉及到的网站有：eebaord、cirmall、moore8、datasheet5、nxpic、eehub、cndzz、(bom2buy)
 #### 20180517
 * 凌力尔特2018年6月份的banner添加着陆页
 * leads表单bug修复
