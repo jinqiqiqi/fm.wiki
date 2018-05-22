@@ -1,4 +1,15 @@
 **[>返回成员列表](Members)**
+### 2018/05/21
+   * **更新代码**
+     * eeboard bbs shop jingyan
+     * d5
+     * cndzz
+     * openhw
+     * eefocus
+   * yanzhoureng论坛按东岳要求进行关闭
+   * 用户openhw论坛登陆不上，提示密码错误次数过多，15分钟后在试，删除数据数表中登陆限制的ip恢复正常
+   * 配置d5新的服务器
+***
 ### 2018/05/18
    * **更新代码**
      * eeboard eeboard/bbs eeboard/shop jingyan
