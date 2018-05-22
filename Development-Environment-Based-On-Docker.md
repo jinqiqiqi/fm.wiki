@@ -89,8 +89,8 @@ bbs.cirmall.com | php:5.6-fpm | 卢朋 | 2017/11/15 | 正常访问
 comm.eefocus.com (pi) | php:5.6-fpm | 董利军 | 2017/11/08 | 
 eefocus-community (pi) | php:5.6-fpm | 董利军 | 2017/11/10 | 正常访问
 www.openhw.org | php:5.6-fpm | 卢朋 | 2017/11/22 | 正常访问
-www.eefocus.com (main) | php:5.6-fpm | 徐晓诗 | 2017/11/22 | 
-www.eefocus.com (article) | php:5.6-fpm | 徐晓诗 | 2017/11/22| 
+www.eefocus.com (main) | php:5.6-fpm | 徐晓诗 | 2017/11/22 | 正常访问
+www.eefocus.com (article) | php:5.6-fpm | 徐晓诗 | 2017/11/22| 正常访问
 www.eefocus.com (legacy) | php:5.6-fpm | 徐晓诗 |   | 
 www.moore8.com | php:5.6-fpm | 徐晓诗 | 2017/11/07 | 可以访问，无法上传图片跟视频
 www.datasheet5.com | php:5.6-fpm | 董利军 | 2017/11/13 | 可以访问，有部分页面打开错误
