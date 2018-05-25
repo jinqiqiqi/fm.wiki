@@ -1,5 +1,13 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/05/25
+* 还原昨天的eefocusmail的配置
+    * 本来说因为没有备案这个发邮件的域名eefocusmail.com需要修改成eefocusmail.eefocus.com
+    * dns，postfix，sendy配置完毕后发现他们只要这个域名无法访问就行
+    * 不用重新换域名发邮件了，还原之前做的配置。
+* 文章抓取
+    * 三个新站 elecfanstech1 elecfanstech2 elecfansapply
+
 #### 2018/04/25
 * 给半数服务器配置logrotate
     * 因为需要验证，所以先一半
