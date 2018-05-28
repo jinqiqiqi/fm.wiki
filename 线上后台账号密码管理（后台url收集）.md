@@ -7,7 +7,7 @@ userid:3470578
 注册邮箱：2362744621@qq.com    
 注册邮箱密码：******
 ```
-| 站点 | 前台的地址 | 后台地址 |
+| 站点 | 前台的地址 | 后台地址 |2018年5月份是否修改密码|
 | --- | --- | --- |
 | account | --- | http://account.eefocus.com/admin |
 | 主站-main | --- | http://main.eefocus.com/admin |
