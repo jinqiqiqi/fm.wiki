@@ -26,7 +26,7 @@ userid:3470578
 | 社区-nxpic论坛 | http://www.nxpic.org/module/forum/forum.php | 管理员账号前台登陆进入 |
 | 社区-stmcu | --- | http://www.stmcu.org/admin |
 | 社区-stmcu论坛 | http://www.stmcu.org/module/forum/forum.php | 管理员账号前台登陆进入 |
-| 社区-openhw | --- | http://www.openhw.org/admin |
+| 社区-openhw | 先登录后台，在后台内修改密码 | http://www.openhw.org/admin |
 | 社区-openhw论坛 | http://www.openhw.org/module/forum/forum.php | 管理员账号前台登陆进入 |
 | 爱板-wordpress | http://www.eeboard.com/ | 管理员账号前台登陆进入 |
 | 爱板-商城| http://www.eeboard.com/shop | 管理员账号前台登陆进入 |
