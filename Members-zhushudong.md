@@ -6,6 +6,32 @@
 
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
+
+## 2018-05-25
+* 测试环境部署调试cirmall, cirmall-bbs 
+## 2018-05-24
+* 测试环境部署调试 stepfpga wiki 和bbs 
+* 将stepfpga docker降低至 php5
+## 2018-05-23
+* 测试环境部署调试community包括：
+rf.eefocus.com
+rohm.eefocus.com 
+www.nxpic.org  #nxpic
+www.freescaleic.org #nxpic
+www.stmcu.org
+
+## 2018-05-22
+* 测试环境部署调试community包括：
+www.infineonic.org
+analog.eefocus.com
+adi.eefocus.com 
+atmel.eefocus.com #atmel
+mircrpchip.eefocus.com #atmel
+
+## 2018-05-21
+* 测试环境部署调试openhw 老社区 和老论坛
+
+
 ## 2018-05-18
 * 测试环境部署 article community stepfpga
 * 编写jenkins任务脚本
