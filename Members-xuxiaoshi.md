@@ -1,5 +1,33 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/05/28
+* 周末摩尔吧被攻击
+    * 周末摩尔吧突然上不去，重启数据库后修复。
+    * 早上卢朋发现tmp下有木马，然后发现/data/vhosts/www.moore8.com/src/config里多出一个shell文件夹，咨询星宇后发现里面全是木马。
+    * 开始查日志，发现shell文件夹里的内容大概是17:30左右传上来，继续查源头。
+    * 通过/opt/vhosts/www.moore8.com/www/moore8/logs/里记录的日志发现stat_code从15:50左右开始有异样，查看stat_code文件，发现多处了一句话木马。
+    * 查日志，发现有修改记录，星宇说这个是管理员登录后台就可以修改，应该是moore8超管权限被爆破了。查看日志，确实有很多admin/login尝试登录的记录。
+    * 星宇去掉了后台的这个功能，并通知摩尔吧修改密码。
+* 登录系统account出现一些问题
+    * 星宇发现开发模式被开启，表示很诡异。
+    * 联想到摩尔吧的攻击，查看日志发现确实攻击了account的数据库。新建了用户，改成了超级管理员。并修改了页脚内容。
+* 时间轴
+```
+account.eefoucs.com 05/26
+15:50 通过moore8把一句话木马传进stat_code
+17:06 往uploads里传了一个1.php，但是没有用
+17:25 注册了一个用户
+17:30 往config/shell里传了一堆木马，并且修改了routes
+17:41 - 19:09 对数据库进行攻击，看日志似乎在寻找我们的用户db，但是查了两个小时没有找到。
+21:23 找到了pi_account_eefocus这个库，开始研究了我们account的工作原理
+21:30 修改页脚 eef_core_config where id = 8，加了phpinfo
+21:41 发现了管理员的关键字段,应该是通过select * from eef_core_user_account where id = 1;
+21:42 修改自己注册的用户成admin
+21:53 修改自己注册的用户的userid
+22:24 似乎发现了我们account的工作原理，修改了数据里的页脚
+```
+
+
 #### 2018/05/25
 * 还原昨天的eefocusmail的配置
     * 本来说因为没有备案这个发邮件的域名eefocusmail.com需要修改成eefocusmail.eefocus.com
