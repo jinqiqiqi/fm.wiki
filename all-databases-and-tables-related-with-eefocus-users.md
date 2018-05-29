@@ -50,4 +50,10 @@ eefocus_uid | int(11) | UNIQUE KEY
 
 # 摩尔吧
 
+`mysql://*.*.*.*:3315/moore8`
 
+### member
+
+Field | Type | Memo
+--- | --- | ---
+user_id| int(10) | UNIQUE KEY
