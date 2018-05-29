@@ -399,6 +399,37 @@ bbs_plugin_auction_message | uid | mediumint(8) unsigned |
 bbs_plugin_auctionapply | uid | mediumint(8) unsigned | KEY
 bbs_plugin_czrain_down | uid | mediumint(8) unsigned | KEY
 bbs_portal_article_title | uid | mediumint(8) unsigned |
+bbs_portal_attachment | uid | mediumint(8) unsigned |
+bbs_portal_category | uid | mediumint(8) unsigned |
+bbs_portal_category_permission | uid | mediumint(8) unsigned | KEY
+bbs_portal_comment | uid | mediumint(8) unsigned |
+bbs_portal_topic | uid | mediumint(8) unsigned |
+bbs_portal_topic_pic | uid | mediumint(8) unsigned |
+bbs_security_eviluser | uid | mediumint(8) unsigned | PRIMARY KEY
+bbs_security_failedlog | uid | mediumint(8) unsigned | KEY
+bbs_threadlink_base | maker | mediumint(8) unsigned |
+bbs_threadlink_link | authorid | mediumint(8) unsigned |
+bbs_ucenter_feeds | uid | mediumint(8) unsigned | KEY
+bbs_ucenter_friends | uid | mediumint(8) unsigned | KEY
+\- | friendid | mediumint(8) unsigned | KEY
+bbs_ucenter_mailqueue | touid | mediumint(8) unsigned |
+bbs_ucenter_memberfields | uid | mediumint(8) unsigned | PRIMARY KEY
+bbs_ucenter_members | uid | mediumint(8) unsigned | PRIMARY KEY
+bbs_ucenter_newpm | uid | mediumint(8) unsigned | PRIMARY KEY
+bbs_ucenter_pm_lists | authorid | mediumint(8) unsigned | KEY
+bbs_ucenter_pm_members | uid | mediumint(8) unsigned | KEY
+bbs_ucenter_pm_messages_0 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_1 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_2 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_3 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_4 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_5 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_6 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_7 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_8 | authorid | mediumint(8) unsigned |
+bbs_ucenter_pm_messages_9 | authorid | mediumint(8) unsigned |
+bbs_ucenter_protectedmembers | uid | mediumint(8) unsigned |
+bbs_wq_links | uid | mediumint(8) unsigned |
 
 # 摩尔吧
 
