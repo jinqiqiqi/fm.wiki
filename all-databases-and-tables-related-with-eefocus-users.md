@@ -230,5 +230,5 @@ yl_user | user_id | int(10) unsigned  |
 yl_user_info | user_id | int(10) unsigned  | 
 yl_user_tag | user_id | int(10) unsigned  | 
 yl_vcard | user_id | int(10) unsigned  | PRIMARY KEY
-yl_weixin_bound | user_id | int(10) unsigned  | 
-yl_wx_wall | user_id | int(10) unsigned  | 
+yl_weixin_bound | user_id | int(15)  | 
+yl_wx_wall | user_id | int(11)  | 
