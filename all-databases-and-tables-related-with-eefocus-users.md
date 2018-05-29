@@ -150,6 +150,14 @@ visitor_id | int(11) | KEY
 
 ## 论坛
 
+`mysql://*.*.*.*:3306/temp_eeboards`
+
+### bbs_ucenter_members
+
+Field | Type | Memo
+--- | --- | ---
+eefocus_uid | int(11) | UNIQUE KEY
+
 # 电路城
 
 `mysql://192.168.0.81:3307/cndzz`
