@@ -297,6 +297,8 @@ bbs_forum_tradecomment | raterid | mediumint(8) unsigned  | KEY
 
 event、offline、wish、message 相关表已不在使用
 
+Moore8很多表使用了外键，需要先建一个临时ID做中转 INSERT INTO member (user_id) VALUES(2000000000);
+
 Table | Field | Type | Memo
 --- | --- | --- | ---
 member | user_id | int(10) unsigned  | PRIMARY KEY
