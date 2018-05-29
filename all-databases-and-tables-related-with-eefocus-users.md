@@ -172,8 +172,53 @@ uid| mediumint(8) unsigned | UNIQUE KEY
 
 `mysql://192.168.0.81:3315/moore8`
 
-### member
-
-Field | Type | Memo
---- | --- | ---
-user_id| int(10) | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+member | user_id | int(10) unsigned  | PRIMARY KEY
+answer | user_id | int(10) unsigned  | FOREIGN KEY
+answer_comment | user_id | int(10) unsigned  | FOREIGN KEY
+answer_vote | user_id | int(10) unsigned  | FOREIGN KEY
+app_user_favorites | user_id | int(10) unsigned  | 
+app_user_tokens | user_id | int(10) unsigned  | PRIMARY KEY
+course | owner_id | int(10) unsigned  | FOREIGN KEY
+course_announcement | user_id | int(10) unsigned  | FOREIGN KEY
+course_review | user_id | int(10) unsigned  | FOREIGN KEY
+course_version | owner_id | int(10) unsigned  | 
+course_version_Eagle | owner_id | int(10) unsigned  | 
+favorites | user_id | int(10) unsigned  | FOREIGN KEY
+file | user_id | int(10) unsigned  | FOREIGN KEY
+instructor | user_id | int(10) unsigned  | FOREIGN KEY
+instructor_individual | user_id | int(10) unsigned  | 
+instructor_organization | user_id | int(10) unsigned  | 
+instructor_profile | user_id | int(10) unsigned  | 
+instructor_revenue_log | user_id | int(10) unsigned  | FOREIGN KEY
+lecture_progress | user_id | int(10) unsigned  | FOREIGN KEY
+notification | user_id | int(10) unsigned  | FOREIGN KEY
+order | user_id | int(10) unsigned  | FOREIGN KEY
+question | user_id | int(10) unsigned  | FOREIGN KEY
+question_follower | user_id | int(10) unsigned  | FOREIGN KEY
+read_announcement | user_id | int(10) unsigned  | FOREIGN KEY
+special_user | user_id | int(10) unsigned  | 
+sponsor_individual | user_id | int(10) unsigned  | PRIMARY KEY
+sponsor_organization | user_id | int(10) unsigned  | PRIMARY KEY
+sponsors_in_review | user_id | int(10) unsigned  | PRIMARY KEY
+student | user_id | int(10) unsigned  | FOREIGN KEY
+user_action_log | user_id | int(10) unsigned  | 
+user_coupon | user_id | int(10) unsigned  | FOREIGN KEY
+user_info | user_id | int(10) unsigned  | PRIMARY KEY
+user_prize | user_id | int(10) unsigned  | FOREIGN KEY
+yl_action_log | user_id | int(10) unsigned  | 
+yl_captcha | user_id | int(10) unsigned  | 
+yl_event | user_id | int(10) unsigned  | 
+yl_favorites | user_id | int(10) unsigned  | 
+yl_notice | user_id | int(10) unsigned  | FOREIGN KEY
+yl_order | user_id | int(10) unsigned  | 
+yl_recommend_user | user_id | int(10) unsigned  | PRIMARY KEY
+yl_signin | user_id | int(10) unsigned  | 
+yl_signup | user_id | int(10) unsigned  | 
+yl_user | user_id | int(10) unsigned  | 
+yl_user_info | user_id | int(10) unsigned  | 
+yl_user_tag | user_id | int(10) unsigned  | 
+yl_vcard | user_id | int(10) unsigned  | PRIMARY KEY
+yl_weixin_bound | user_id | int(10) unsigned  | 
+yl_wx_wall | user_id | int(10) unsigned  | 
