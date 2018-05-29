@@ -172,13 +172,35 @@ id| int(11) | UNIQUE KEY
 
 `mysql://192.168.0.81:3307/cndzz_forum`
 
-** 电路城论坛没有使用eefocus_uid，所有使用uid的表都需要更新 **
+**电路城论坛没有使用eefocus_uid，所有使用uid的表都需要更新**
 
-### bbs_common_member
 
-Field | Type | Memo
---- | --- | ---
-uid| mediumint(8) unsigned | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+bbs_common_admincp_cmenu | uid | mediumint(8) unsigned  | KEY
+bbs_common_admincp_member | uid | int(10) unsigned  | PRIMARY KEY
+bbs_common_admincp_session | uid | mediumint(8) unsigned | KEY
+bbs_common_block | uid | mediumint(8) unsigned |
+bbs_common_block_favorite | uid | mediumint(8) unsigned |
+bbs_common_block_item_data | uid | mediumint(8) unsigned |
+bbs_common_block_permission | uid | mediumint(8) unsigned | KEY
+bbs_common_card | uid | mediumint(8) unsigned |
+bbs_common_card_log | uid | mediumint(8) unsigned |
+bbs_common_credit_log | uid | mediumint(8) unsigned | KEY
+bbs_common_credit_rule_log | uid | mediumint(8) unsigned | KEY
+bbs_common_credit_rule_log_field | uid | mediumint(8) unsigned | KEY
+bbs_common_devicetoken | uid | int(10) unsigned  | PRIMARY KEY
+bbs_common_diy_data | uid | mediumint(8) unsigned |
+bbs_common_grouppm | authorid | mediumint(8) unsigned |
+bbs_common_invite | uid | mediumint(8) unsigned |
+- | fuid | mediumint(8) unsigned |
+bbs_common_magiclog | uid | mediumint(8) unsigned | KEY
+- | targetuid | mediumint(8) unsigned | KEY
+bbs_common_member | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_action_log | uid | mediumint(8) unsigned | KEY
+bbs_common_member_connect | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_count | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_crime | uid | mediumint(8) unsigned | KEY
 
 # 摩尔吧
 
