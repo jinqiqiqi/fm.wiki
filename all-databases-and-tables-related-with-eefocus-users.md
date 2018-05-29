@@ -34,7 +34,7 @@ eefocus_uid | int(11) | UNIQUE KEY
 
 ## 商城
 
-`mysql://192.168.0.81:3307/temp_eeboards_shop`
+`mysql://192.168.0.81:3306/temp_eeboards_shop`
 
 ### users
 
