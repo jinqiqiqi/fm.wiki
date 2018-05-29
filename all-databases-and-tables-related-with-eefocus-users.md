@@ -237,6 +237,48 @@ bbs_connect_feedlog | uid | mediumint(8) unsigned |
 bbs_connect_memberbindlog | uid | mediumint(8) unsigned |
 bbs_connect_postfeedlog | uid | mediumint(8) unsigned |
 bbs_dsu_paulsign | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_access | uid | mediumint(8) unsigned  | PRIMARY KEY
+\- | adminuser | mediumint(8) unsigned  | 
+bbs_forum_activity | uid | mediumint(8) unsigned | KEY
+bbs_forum_activityapply | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_0 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_1 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_2 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_3 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_4 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_5 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_6 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_7 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_8 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_9 | uid | mediumint(8) unsigned | KEY
+bbs_forum_attachment_unused | uid | mediumint(8) unsigned | KEY
+bbs_forum_collection | uid | mediumint(8) unsigned | KEY
+bbs_forum_collectioncomment | uid | mediumint(8) unsigned | KEY
+bbs_forum_collectionfollow | uid | mediumint(8) unsigned | KEY
+bbs_forum_collectioninvite | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_collectionteamworker | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_creditslog | uid | mediumint(8) unsigned | KEY
+bbs_forum_debate | uid | mediumint(8) unsigned | KEY
+bbs_forum_debatepost | uid | mediumint(8) unsigned | KEY
+bbs_forum_forumfield | founderuid | mediumint(8) unsigned |
+bbs_forum_forumrecommend | authorid | mediumint(8) unsigned |
+\- | moderatorid | mediumint(8) unsigned |
+bbs_forum_groupcreditslog | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_groupinvite | uid | mediumint(8) unsigned  |
+bbs_forum_groupuser | uid | mediumint(8) unsigned  | KEY
+bbs_forum_hotreply_member | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_medallog | uid | mediumint(8) unsigned  | KEY
+bbs_forum_memberrecommend | recommenduid | mediumint(8) unsigned  | KEY
+bbs_forum_moderator | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_modwork | uid | mediumint(8) unsigned  | KEY
+bbs_forum_order | uid | mediumint(8) unsigned  | KEY
+bbs_forum_polloption_image | uid | mediumint(8) unsigned  | KEY
+bbs_forum_pollvoter | uid | mediumint(8) unsigned  | KEY
+bbs_forum_post | authorid | mediumint(8) unsigned  | KEY
+bbs_forum_post_location | uid | mediumint(8) unsigned  | KEY
+bbs_forum_postcomment | authorid | mediumint(8) unsigned  | KEY
+
 
 # 摩尔吧
 
