@@ -180,7 +180,7 @@ uid| mediumint(8) unsigned | UNIQUE KEY
 
 `mysql://192.168.0.81:3315/moore8`
 
-event、offline、wish 相关表已不在使用
+event、offline、wish、message 相关表已不在使用
 
 Table | Field | Type | Memo
 --- | --- | --- | ---
