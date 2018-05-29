@@ -8,9 +8,9 @@
 
 # 爱板网
 
-`mysql://*.*.*.*:3306/temp_eeboards`
-
 ## WordPress
+
+`mysql://*.*.*.*:3306/temp_eeboards`
 
 ### wp_users
 
@@ -19,6 +19,12 @@ Field | Type | Memo
 eefocus_uid | int(11) | UNIQUE KEY
 
 ## 商城
+
+### users
+
+Field | Type | Memo
+--- | --- | ---
+eefocus_uid | int(11) | UNIQUE KEY
 
 ## 经验
 
