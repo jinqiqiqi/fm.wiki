@@ -1,8 +1,22 @@
 # 与非网
+`mysql://*.*.*.*:3314/pi_main_eefocus`
+
+### eef_common_member
+  
+Field | Type | Memo
+--- | --- | ---
+uid | mediumint(8) unsigned | UNIQUE KEY
 
 ## 文章
-
+`mysql://*.*.*.*:3314/pi_article_eefocus`
 ## 用户系统
+`mysql://*.*.*.*:3311/pi_account_eefocus`
+
+### eef_core_user_account
+
+Field | Type | Memo
+--- | --- | ---
+id | int(10) unsigned  | UNIQUE KEY
 
 ## ...
 
