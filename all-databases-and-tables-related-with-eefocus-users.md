@@ -167,8 +167,12 @@ eefocus_uid | int(11) | UNIQUE KEY
 Field | Type | Memo
 --- | --- | ---
 id| int(11) | UNIQUE KEY
+
 ## 论坛
+
 `mysql://192.168.0.81:3307/cndzz_forum`
+
+** 电路城论坛没有使用eefocus_uid，所有使用uid的表都需要更新 **
 
 ### bbs_common_member
 
