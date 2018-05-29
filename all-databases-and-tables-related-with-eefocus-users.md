@@ -44,6 +44,110 @@ eefocus_uid | int(11) | UNIQUE KEY
 
 ## 经验
 
+`mysql://*.*.*.*:3307/eeboards_jingyan`
+
+### article_comments
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+last_reply_user_id | int(11) | KEY
+delete_by | int(11) | KEY
+
+### article_likes
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+
+### article_replies
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+delete_by | int(11) | KEY
+
+### article_versions
+
+Field | Type | Memo
+--- | --- | ---
+owner_id | int(11) | KEY
+
+### articles
+
+Field | Type | Memo
+--- | --- | ---
+owner_id | int(11) | KEY
+
+### articles_reviewed
+
+Field | Type | Memo
+--- | --- | ---
+reviewer_id | int(11) | KEY
+
+### favorites
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+
+### files
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+
+### hot_users
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | PRIMARY KEY
+
+### month_stars
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+
+### notifications
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+
+### stars
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+
+### user_bans
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+operator_user_id | int(11) |
+
+### user_followers
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+follower_id | int(11) | KEY
+
+### users
+
+Field | Type | Memo
+--- | --- | ---
+id | int(11) | PRIMARY KEY
+
+### visitors
+
+Field | Type | Memo
+--- | --- | ---
+user_id | int(11) | KEY
+visitor_id | int(11) | KEY
+
 ## 论坛
 
 # 电路城
