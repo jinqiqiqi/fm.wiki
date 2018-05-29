@@ -278,6 +278,17 @@ bbs_forum_pollvoter | uid | mediumint(8) unsigned  | KEY
 bbs_forum_post | authorid | mediumint(8) unsigned  | KEY
 bbs_forum_post_location | uid | mediumint(8) unsigned  | KEY
 bbs_forum_postcomment | authorid | mediumint(8) unsigned  | KEY
+bbs_forum_postlog | uid | mediumint(8) unsigned  | KEY
+bbs_forum_promotion | uid | mediumint(8) unsigned  |
+bbs_forum_ratelog | uid | mediumint(8) unsigned  | KEY
+bbs_forum_spacecache | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_thread | authorid | mediumint(8) unsigned  | KEY
+bbs_forum_threadhidelog | uid | mediumint(8) unsigned  | UNIQUE KEY
+bbs_forum_threadlog | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_forum_threadmod | uid | mediumint(8) unsigned  |
+bbs_forum_threadpartake | uid | mediumint(8) unsigned  | KEY
+bbs_forum_trade | sellerid | mediumint(8) unsigned  | KEY
+bbs_forum_tradecomment | raterid | mediumint(8) unsigned  | KEY
 
 
 # 摩尔吧
