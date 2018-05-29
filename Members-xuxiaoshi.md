@@ -1,5 +1,23 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/05/29
+* 修复sso第三方登录
+    * 线上加日志，发现在判断state时候失败，就是没有获取到之前存的session。
+    * 发现callback等文件开头调用了session_start，默认是走的php的session，所以生成的cookie是PHPSESSIONID，我们sso的为了和php的区分开了已经改成了eefocus_sess。
+    * 在session_start之前调用session_name然后设置成配置中的名字。
+* bom2buy数据不一致
+    * 两次bom上传之后推荐的型号厂商不同。
+    * 线上把fclsearch的response放在redis中方便查看。
+    * 发现fcl多个任务的时候outgoingmap里面有些是空的，没有去获取feed，导致获取数据不一致。发送给platform。
+* 尝试修改某用户的昵称失败
+    * 发现测试环境是手机号primarykey没填，''冲突。修改后能修改了。
+    * 线上发现是昵称冲突。
+* 有些论坛无法登陆，无法发帖。
+    * 因为uid被改的太长，超出了有些地方，比如论坛字段限制，需要找出所有这些用到uid的地方，批量修改已经存入的uid，复原之前被改大的uid。
+* 跟马悦开会讨论bom2buy数据的问题。
+* 文章抓取几个新站：21ic, catech, tuicool
+
+
 #### 2018/05/28
 * 周末摩尔吧被攻击
     * 周末摩尔吧突然上不去，重启数据库后修复。
