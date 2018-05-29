@@ -1,6 +1,8 @@
 # 与非网
 `mysql://192.168.0.81:3314/pi_main_eefocus`
 
+主站也有discuz数据库，使用了与非用户ID作为uid
+
 Table | Field | Type | Memo
 --- | --- | --- | ---
 eef_activity_activity | submitter | int(10) unsigned  | KEY
