@@ -208,6 +208,7 @@ order | user_id | int(10) unsigned  | FOREIGN KEY
 question | user_id | int(10) unsigned  | FOREIGN KEY
 question_follower | user_id | int(10) unsigned  | FOREIGN KEY
 read_announcement | user_id | int(10) unsigned  | FOREIGN KEY
+special_ee_user | uid | int(10) unsigned  | 
 special_user | user_id | int(10) unsigned  | 
 sponsor_individual | user_id | int(10) unsigned  | PRIMARY KEY
 sponsor_organization | user_id | int(10) unsigned  | PRIMARY KEY
