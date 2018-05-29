@@ -1,11 +1,63 @@
 # 与非网
 `mysql://192.168.0.81:3314/pi_main_eefocus`
 
-### eef_common_member
-  
-Field | Type | Memo
---- | --- | ---
-uid | mediumint(8) unsigned | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+eef_activity_activity | submitter | int(10) unsigned  | KEY
+eef_activity_admin_user | user_id | int(11)  | 
+eef_activity_answer_log | user_id | int(11)  | 
+eef_activity_award_log | user_id | int(11)  | 
+eef_activity_burnon_ans | uid | int(11)  | 
+eef_activity_downmsg | user_id | int(10)  | 
+eef_activity_draw_times | user_id | int(11)  | 
+eef_activity_engineer_comment | user_id | int(11)  | 
+eef_activity_engineerday2015_votelist | uid | int(11)  | 
+eef_activity_engineerday_comment | user_id | int(11)  | 
+eef_activity_engineerday_like | user_id | int(11)  | 
+eef_activity_engineerday_like | liker | int(11)  | 
+eef_activity_invite | invite_id | bigint(20) unsigned  | 
+eef_activity_invite | invited_id | bigint(20) unsigned  | 
+eef_activity_like_log | user_id | int(11)  | 
+eef_activity_like_log | liker | int(11)  | 
+eef_activity_personinfo | uid | int(20)  | 
+eef_activity_project | uid | int(10)  | 
+eef_activity_questions | uid | int(10)  | 
+eef_activity_questions | invite_id | int(11)  | 
+eef_activity_task | user_id | int(11)  | 
+eef_activity_te_connectivity | user_id | int(11) unsigned  | 
+eef_activity_tek_ans | user_id | int(11)  | PRIMARY KEY
+eef_activity_tek_ans | inviter_id | int(11)  | 
+eef_activity_tek_award | user_id | int(11)  | 
+eef_activity_tek_invite | user_id | int(11)  | 
+eef_activity_visit | uid | int(10) unsigned  | 
+eef_activity_vote_log | voter_id | int(15)  | 
+eef_blog_article | uid | int(10) unsigned  | 
+eef_blog_author | uid | int(10) unsigned  | 
+eef_blog_block | uid | int(10) unsigned  | 
+eef_blog_category | uid | int(10) unsigned  | 
+eef_blog_footprint | uid | int(10) unsigned  | 
+eef_blog_media | uid | int(10) unsigned  | 
+eef_blog_visit | uid | int(10) unsigned  | 
+eef_comment_post | uid | int(10) unsigned  | 
+eef_comment_root | author | int(10) unsigned  | 
+eef_core_audit | user | int(10) unsigned  | 
+eef_core_session | uid | int(10) unsigned  | 
+eef_core_user_data | uid | int(10) unsigned  | 
+eef_core_user_role | uid | int(10) unsigned  | 
+eef_enewsletter_archive | submitter | int(10) unsigned  | 
+eef_enewsletter_log | user_id | int(11)  | 
+eef_enewsletter_user | user_id | int(11)  | 
+eef_member_member | uid | int(10) unsigned  | 
+eef_member_profile | uid | int(10) unsigned  | 
+eef_resource_article | uid | int(10) unsigned  | 
+eef_resource_draft | uid | int(10) unsigned  | 
+eef_resource_media | uid | int(10) unsigned  | 
+eef_survey_data | uid | int(10) unsigned  | 
+eef_survey_project | uid | int(10) unsigned  | 
+eef_survey_record | uid | int(10) unsigned  | 
+eef_uclient_log | uid | int(10) unsigned  | 
+eef_vote_answer_log | user_id | int(11)  | 
+eef_vote_poll | user_id | int(11)  | 
 
 ## 文章
 `mysql://192.168.0.81:3314/pi_article_eefocus`
