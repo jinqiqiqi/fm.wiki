@@ -343,7 +343,62 @@ bbs_forum_threadmod | uid | mediumint(8) unsigned  |
 bbs_forum_threadpartake | uid | mediumint(8) unsigned  | KEY
 bbs_forum_trade | sellerid | mediumint(8) unsigned  | KEY
 bbs_forum_tradecomment | raterid | mediumint(8) unsigned  | KEY
-
+\- | rateeid | mediumint(8) unsigned | KEY
+bbs_forum_tradelog | sellerid | mediumint(8) unsigned  | KEY
+\- | buyerid | mediumint(8) unsigned | KEY
+bbs_forum_warning | operatorid | mediumint(8) unsigned |
+\- | authorid | mediumint(8) unsigned  | KEY
+bbs_home_album | uid | mediumint(8) unsigned | KEY
+bbs_home_appcreditlog | uid | mediumint(8) unsigned  | KEY
+bbs_home_blacklist | uid | mediumint(8) unsigned  | PRIMARY KEY
+\- | buid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_home_blog | uid | mediumint(8) unsigned | KEY
+bbs_home_blogfield | uid | mediumint(8) unsigned  | KEY
+bbs_home_class | uid | mediumint(8) unsigned | KEY
+bbs_home_clickuser | uid | mediumint(8) unsigned | KEY
+bbs_home_comment | uid | mediumint(8) unsigned |
+\- | authorid | mediumint(8) unsigned | KEY
+bbs_home_docomment | uid | mediumint(8) unsigned |
+bbs_home_doing | uid | mediumint(8) unsigned | KEY
+bbs_home_favorite | uid | mediumint(8) unsigned | KEY
+bbs_home_feed | uid | mediumint(8) unsigned | KEY
+bbs_home_feed_app | uid | mediumint(8) unsigned | KEY
+bbs_home_follow | uid | mediumint(8) unsigned | PRIMARY KEY
+bbs_home_follow_feed | uid | mediumint(8) unsigned | KEY
+bbs_home_follow_feed_archiver | uid | mediumint(8) unsigned | KEY
+bbs_home_friend | uid | mediumint(8) unsigned | PRIMARY KEY
+\- | fuid | mediumint(8) unsigned | PRIMARY KEY
+bbs_home_friend_request | uid | mediumint(8) unsigned | PRIMARY KEY
+\- | fuid | mediumint(8) unsigned | PRIMARY KEY
+bbs_home_friendlog | uid | mediumint(8) unsigned | PRIMARY KEY
+\- | fuid | mediumint(8) unsigned | PRIMARY KEY
+bbs_home_notification | uid | mediumint(8) unsigned | KEY
+\- | authorid | mediumint(8) unsigned |
+\- | from_id | mediumint(8) unsigned | KEY
+bbs_home_pic | uid | mediumint(8) unsigned | KEY
+bbs_home_poke | uid | mediumint(8) unsigned | PRIMARY KEY
+\- | fromuid | mediumint(8) unsigned | PRIMARY KEY
+bbs_home_pokearchive | pokeuid | mediumint(8) unsigned | KEY
+\- | uid | mediumint(8) unsigned |
+\- | fromuid | mediumint(8) unsigned |
+bbs_home_share | uid | mediumint(8) unsigned | KEY
+\- | fromuid | mediumint(8) unsigned |
+bbs_home_show | uid | mediumint(8) unsigned | PRIMARY KEY
+bbs_home_specialuser | uid | mediumint(8) unsigned | KEY
+\- | opuid | mediumint(8) unsigned |
+bbs_home_userapp | uid | mediumint(8) unsigned | KEY
+bbs_home_userappfield | uid | mediumint(8) unsigned | KEY
+bbs_home_visitor | uid | mediumint(8) unsigned | PRIMARY KEY
+\- | vuid | mediumint(8) unsigned | PRIMARY KEY
+bbs_hux_dzp_user | uid | mediumint(8) unsigned |
+bbs_hux_dzp_userjp | uid | mediumint(8) unsigned |
+bbs_mobile_wechat_authcode | uid | mediumint(8) unsigned |
+bbs_moodwall | uid | mediumint(8) unsigned |
+bbs_plugin_auction | uid | mediumint(8) unsigned | KEY
+bbs_plugin_auction_message | uid | mediumint(8) unsigned |
+bbs_plugin_auctionapply | uid | mediumint(8) unsigned | KEY
+bbs_plugin_czrain_down | uid | mediumint(8) unsigned | KEY
+bbs_portal_article_title | uid | mediumint(8) unsigned |
 
 # 摩尔吧
 
