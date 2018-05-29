@@ -34,6 +34,8 @@ eefocus_uid | int(11) | UNIQUE KEY
 
 ## 商城
 
+`mysql://*.*.*.*:3307/temp_eeboards_shop`
+
 ### users
 
 Field | Type | Memo
