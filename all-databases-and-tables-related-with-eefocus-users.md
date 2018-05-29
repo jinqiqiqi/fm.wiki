@@ -8,6 +8,8 @@
 
 # 爱板网
 
+`mysql://*.*.*.*:3306/temp_eeboards`
+
 ## WordPress
 
 ## 商城
