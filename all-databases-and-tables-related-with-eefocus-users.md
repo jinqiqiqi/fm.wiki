@@ -12,6 +12,12 @@
 
 ## WordPress
 
+### wp_users
+
+Field | Type | Memo
+--- | --- | ---
+eefocus_uid | int(11) | UNIQUE KEY
+
 ## 商城
 
 ## 经验
