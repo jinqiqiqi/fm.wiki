@@ -193,14 +193,50 @@ bbs_common_devicetoken | uid | int(10) unsigned  | PRIMARY KEY
 bbs_common_diy_data | uid | mediumint(8) unsigned |
 bbs_common_grouppm | authorid | mediumint(8) unsigned |
 bbs_common_invite | uid | mediumint(8) unsigned |
-- | fuid | mediumint(8) unsigned |
+\- | fuid | mediumint(8) unsigned |
 bbs_common_magiclog | uid | mediumint(8) unsigned | KEY
-- | targetuid | mediumint(8) unsigned | KEY
+\- | targetuid | mediumint(8) unsigned | KEY
 bbs_common_member | uid | mediumint(8) unsigned  | PRIMARY KEY
 bbs_common_member_action_log | uid | mediumint(8) unsigned | KEY
 bbs_common_member_connect | uid | mediumint(8) unsigned  | PRIMARY KEY
 bbs_common_member_count | uid | mediumint(8) unsigned  | PRIMARY KEY
 bbs_common_member_crime | uid | mediumint(8) unsigned | KEY
+\- | operatorid | mediumint(8) unsigned |
+bbs_common_member_field_forum | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_field_home | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_forum_buylog | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_grouppm | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_log | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_magic | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_medal | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_newprompt | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_profile | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_security | uid | mediumint(8) unsigned | KEY
+bbs_common_member_secwhite | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_stat_field | users | mediumint(8) unsigned |
+bbs_common_member_status | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_validate | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_verify | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_verify_info | uid | mediumint(8) unsigned | KEY
+bbs_common_member_wechat | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_member_wechatmp | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_myinvite | fromuid | mediumint(8) unsigned |
+\- | touid | mediumint(8) unsigned | KEY
+bbs_common_mytask | uid | mediumint(8) unsigned | KEY
+bbs_common_onlinetime | uid | mediumint(8) unsigned  | PRIMARY KEY
+bbs_common_plugin_luckypost | uid | mediumint(8) unsigned | KEY
+bbs_common_plugin_luckypost_collectionlog | uid | mediumint(8) unsigned | KEY
+bbs_common_report | uid | mediumint(8) unsigned |
+bbs_common_searchindex | uid | mediumint(8) unsigned |
+bbs_common_session | uid | mediumint(8) unsigned | KEY
+bbs_common_statuser | uid | mediumint(8) unsigned | KEY
+bbs_common_template_permission | uid | mediumint(8) unsigned | KEY
+bbs_common_uin_black | uid | mediumint(8) unsigned | KEY
+bbs_connect_disktask | uid | mediumint(8) unsigned |
+bbs_connect_feedlog | uid | mediumint(8) unsigned |
+bbs_connect_memberbindlog | uid | mediumint(8) unsigned |
+bbs_connect_postfeedlog | uid | mediumint(8) unsigned |
+bbs_dsu_paulsign | uid | mediumint(8) unsigned  | PRIMARY KEY
 
 # 摩尔吧
 
