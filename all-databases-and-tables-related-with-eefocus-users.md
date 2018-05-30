@@ -85,7 +85,7 @@ eef_vote_poll | user_id | int(11)  |
 * ~~pi_tensilica_eefocus~~ (可访问)
 * ~~pi_tm_eefocus~~
 
-论坛xbigwheels转盘有相关表
+论坛xbigwheels，dsu等插件存在uid相关表
 
 Table | Field | Type | Memo
 --- | --- | --- | ---
