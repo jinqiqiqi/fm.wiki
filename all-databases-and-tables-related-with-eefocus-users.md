@@ -5,6 +5,7 @@
 
 Table | Field | Type | Memo
 --- | --- | --- | ---
+eef_core_user_account | id | int(10) unsigned  | PRIMARY KEY
 eef_activity_activity | submitter | int(10) unsigned  | KEY
 eef_activity_admin_user | user_id | int(11)  | 
 eef_activity_answer_log | user_id | int(11)  | 
@@ -51,6 +52,7 @@ eef_enewsletter_log | user_id | int(11)  |
 eef_enewsletter_user | user_id | int(11)  | 
 eef_member_member | uid | int(10) unsigned  | 
 eef_member_profile | uid | int(10) unsigned  | 
+eef_page_page | user | int(10) unsigned  | 
 eef_resource_article | uid | int(10) unsigned  | 
 eef_resource_draft | uid | int(10) unsigned  | 
 eef_resource_media | uid | int(10) unsigned  | 
@@ -78,6 +80,7 @@ eef_message_message | uid_from | int(11) unsigned  |
 eef_message_message | uid_to | int(11) unsigned  | 
 eef_message_notification | uid | int(11) unsigned  | 
 eef_organization_profile | uid | int(10) unsigned  | 
+eef_page_page | user | int(10) unsigned  | 
 eef_user_compound | uid | int(10) unsigned  | 
 eef_user_custom_connection | uid | int(10) unsigned  | 
 eef_user_custom_education | uid | int(10) unsigned  | 
