@@ -63,6 +63,28 @@ eef_uclient_log | uid | int(10) unsigned  |
 eef_vote_answer_log | user_id | int(11)  | 
 eef_vote_poll | user_id | int(11)  | 
 
+## 社区
+
+* pi_ams_eefocus
+* pi_analog_eefocus
+* pi_atmel_eefocus
+* pi_automotive_eefocus
+* pi_designspark_eefocus
+* pi_eeboards_eefocus
+* pi_fairchild_eefocus
+* pi_freescale_eefocus
+* pi_infineon_eefocus
+* pi_ledlight_eefocus
+* pi_linear_eefocus
+* pi_maximmini_eefocus
+* pi_mcu_eefocus
+* pi_openhw_eefocus
+* pi_rf_eefocus
+* pi_rohm_eefocus
+* pi_st_eefocus
+* pi_tensilica_eefocus
+* pi_tm_eefocus
+
 ## 文章
 `mysql://192.168.0.81:3314/pi_article_eefocus`
 ## 用户系统
