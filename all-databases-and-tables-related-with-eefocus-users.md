@@ -248,11 +248,73 @@ bbs_ucenter_members | eefocus_uid | int(11) | UNIQUE KEY
 
 `mysql://192.168.0.81:3307/cndzz`
 
-### users
-
-Field | Type | Memo
---- | --- | ---
-id| int(11) | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+users | id | int(11) unsigned  | PRIMARY KEY
+activity | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_comments | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_comments | last_reply_user_id | int(11) unsigned  | FOREIGN KEY
+circuit_comments | delete_by | int(11) unsigned  | 
+circuit_likes | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_prize | user_id | int(11) unsigned  | 
+circuit_purchases | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_replies | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_replies | delete_by | int(11) unsigned  | 
+circuit_rereplies | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_rereplies | delete_by | int(11) unsigned  | 
+circuit_review | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_status_changes | user_id | int(11) unsigned  | FOREIGN KEY
+circuit_view_log | user_id | int(11) unsigned  | KEY
+circuit_wishlist | user_id | int(11) unsigned  | FOREIGN KEY
+circuits | owner_id | int(11) unsigned  | FOREIGN KEY(sellers)
+circuits_reviewed | reviewer_id | int(11) unsigned  | FOREIGN KEY
+coupon_used | user_id | int(11) unsigned  | FOREIGN KEY
+coupons | user_id | int(11) unsigned  | FOREIGN KEY
+earnings_stat | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+earnings_stat | confirm_by | int(11) unsigned  | FOREIGN KEY
+feedback_replies | user_id | int(11) unsigned  | FOREIGN KEY
+feedbacks | user_id | int(11) unsigned  | FOREIGN KEY
+files | user_id | int(11) unsigned  | FOREIGN KEY
+graduation_comment | user_id | int(11) unsigned  | 
+hot_sellers | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+invite_codes | user_id | int(11) unsigned  | FOREIGN KEY
+manufacturers | user_id | int(11) unsigned  | 
+notifications | user_id | int(11) unsigned  | FOREIGN KEY
+orders | user_id | int(11) unsigned  | FOREIGN KEY
+seller_banking | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+seller_contact_info | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+seller_earnings | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+seller_payment_log | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+seller_payment_log | paid_by | int(11) unsigned  | FOREIGN KEY
+seller_payments | user_id | int(11) unsigned  | FOREIGN KEY(sellers)
+seller_payments | paid_by | int(11) unsigned  | FOREIGN KEY
+sellers | user_id | int(11) unsigned  | FOREIGN KEY
+ti_pinglun | user_id | int(11) unsigned  | 
+topic_answer | user_id | int(11) unsigned  | 
+topic_invite | user_id | int(11) unsigned  | 
+topic_invite | inviter_id | int(11) unsigned  | 
+topic_prize | user_id | int(11) unsigned  | 
+topic_profile | user_id | int(11) unsigned  | 
+topic_vote | user_id | int(11) unsigned  | KEY
+user_award_log | user_id | int(11) unsigned  | 
+user_bans | user_id | int(11) unsigned  | FOREIGN KEY
+user_bans | operator_user_id | int(11) unsigned  | FOREIGN KEY
+user_coupons | user_id | int(11) unsigned  | 
+user_draw_times | user_id | int(11) unsigned  | 
+user_draw_times_common | user_id | int(11) unsigned  | 
+user_followers | user_id | int(11) unsigned  | FOREIGN KEY
+user_followers | follower_id | int(11) unsigned  | FOREIGN KEY
+user_invite_codes | user_id | int(11) unsigned  | FOREIGN KEY
+user_profile | user_id | int(11) unsigned  | FOREIGN KEY
+user_tasks | user_id | int(11) unsigned  | 
+user_tokens | user_id | int(11) unsigned  | FOREIGN KEY
+users_fouryears | user_id | int(11) unsigned  | PRIMARY KEY
+wish_comments | user_id | int(11) unsigned  | FOREIGN KEY
+wish_comments | delete_by | int(11) unsigned  | 
+wish_helper | user_id | int(11) unsigned  | 
+wish_likes | user_id | int(11) unsigned  | FOREIGN KEY
+wishlist | user_id | int(11) unsigned  | FOREIGN KEY
+wishlist | delete_by | int(11) unsigned  | FOREIGN KEY
 
 ## 论坛
 
