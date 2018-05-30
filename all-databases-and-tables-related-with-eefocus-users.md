@@ -87,6 +87,7 @@ eef_vote_poll | user_id | int(11)  |
 
 ## 文章
 `mysql://192.168.0.81:3314/pi_article_eefocus`
+
 Table | Field | Type | Memo
 --- | --- | --- | ---
 eef\_comment\_post | uid | int(10) unsigned  | KEY
