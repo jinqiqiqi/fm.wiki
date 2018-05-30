@@ -85,6 +85,62 @@ eef_vote_poll | user_id | int(11)  |
 * ~~pi_tensilica_eefocus~~ (可访问)
 * ~~pi_tm_eefocus~~
 
+论坛xbigwheels转盘有相关表
+
+Table | Field | Type | Memo
+--- | --- | --- | ---
+eef_core_user_account | id | int(10) unsigned  | PRIMARY KEY
+eef_article_article | uid | int(10) unsigned  | KEY
+eef_article_draft | uid | int(10) unsigned  | KEY
+eef_article_media | uid | int(10) unsigned  | KEY
+eef_article_visit | uid | int(10) unsigned  | 
+eef_core_audit | user | int(10) unsigned  | 
+eef_core_session | uid | int(10) unsigned  | 
+eef_core_user_data | uid | int(10) unsigned  | 
+eef_core_user_role | uid | int(10) unsigned  | 
+eef_document_detail | uid | int(10) unsigned  | 
+eef_member_member | uid | int(10) unsigned  | 
+eef_member_profile | uid | int(10) unsigned  | 
+eef_page_page | user | int(10) unsigned  | 
+eef_search_log | uid | int(10) unsigned  | 
+eef_survey_submission | uid | int(10) unsigned  | 
+eef_video_video | submitter | int(10) unsigned  | 
+--- | --- | --- | ---
+eef_activity_game_log | uid | int(10) unsigned  | 
+eef_activity_activity | submitter | int(10) unsigned  | KEY
+eef_activity_visit | uid | int(10) unsigned  | 
+eef_activity_arm_votelist_cm | uid | int(11)  | KEY
+eef_activity_vote_log | voter_id | int(15)  | 
+eef_faq_answer | submitter | int(10) unsigned  | 
+eef_faq_question | submitter | int(10) unsigned  | 
+
+#### pi_freescale_eefocus
+eef_activity_bbs_post_tags | user_id | int(11)  | 
+eef_activity_ftfactivity2017 | inviter | int(11)  | 
+eef_activity_lpc_personinf | uid | int(10)  | 
+eef_activity_lpccontest_synchronize | authorid | int(10)  | 
+eef_blog_article | uid | int(10) unsigned  | KEY
+eef_blog_author | uid | int(10) unsigned  | KEY
+eef_blog_block | uid | int(10) unsigned  | KEY
+eef_blog_category | uid | int(10) unsigned  | KEY
+eef_blog_footprint | uid | int(10) unsigned  | 
+eef_blog_media | uid | int(10) unsigned  | KEY
+eef_blog_visit | uid | int(10) unsigned  | 
+eef_comment_post | uid | int(10) unsigned  | 
+eef_comment_root | author | int(10) unsigned  | 
+eef_solution_solution | uid | int(10) unsigned  | 
+
+#### pi_infineon_eefocus
+eef_industryhall_contact | user_id | int(11)  | 
+eef_industryhall_favor | user_id | int(11)  | 
+eef_techarticle_article | uid | int(10) unsigned  | 
+eef_techarticle_draft | uid | int(10) unsigned  | 
+eef_techarticle_media | uid | int(10) unsigned  | 
+eef_techarticle_visit | uid | int(10) unsigned  | 
+
+#### pi_ledlight_eefocus
+eef_member_visitor | uid | int(10) unsigned  | 
+
 ## 文章
 `mysql://192.168.0.81:3314/pi_article_eefocus`
 
