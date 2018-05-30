@@ -66,11 +66,31 @@ eef_vote_poll | user_id | int(11)  |
 ## 用户系统
 `mysql://192.168.0.81:3311/pi_account_eefocus`
 
-### eef_core_user_account
-
-Field | Type | Memo
---- | --- | ---
-id | int(10) unsigned  | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+eef_core_user_account | id | int(10) unsigned  | PRIMARY KEY
+eef_campaign_info | uid | int(10) unsigned  | 
+eef_core_audit | user | int(10) unsigned  | 
+eef_core_session | uid | int(10) unsigned  | 
+eef_core_user_data | uid | int(10) unsigned  | 
+eef_core_user_role | uid | int(10) unsigned  | 
+eef_message_message | uid_from | int(11) unsigned  | 
+eef_message_message | uid_to | int(11) unsigned  | 
+eef_message_notification | uid | int(11) unsigned  | 
+eef_organization_profile | uid | int(10) unsigned  | 
+eef_user_compound | uid | int(10) unsigned  | 
+eef_user_custom_connection | uid | int(10) unsigned  | 
+eef_user_custom_education | uid | int(10) unsigned  | 
+eef_user_custom_interest | uid | int(10) unsigned  | 
+eef_user_custom_invite | uid | int(10) unsigned  | 
+eef_user_custom_invite | inviter | int(10) unsigned  | 
+eef_user_custom_social | uid | int(10) unsigned  | 
+eef_user_custom_subscription | uid | int(10) unsigned  | 
+eef_user_custom_work | uid | int(10) unsigned  | 
+eef_user_log | uid | int(10) unsigned  | 
+eef_user_privacy_user | uid | int(10) unsigned  | 
+eef_user_profile | uid | int(10) unsigned  | 
+eef_user_timeline_log | uid | int(10) unsigned  | 
 
 ## ...
 
