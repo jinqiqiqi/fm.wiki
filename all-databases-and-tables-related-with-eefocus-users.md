@@ -100,21 +100,17 @@ eef_user_timeline_log | uid | int(10) unsigned  |
 
 `mysql://192.168.0.81:3306/temp_eeboards`
 
-### wp_users
-
-Field | Type | Memo
---- | --- | ---
-eefocus_uid | int(11) | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+wp_users | eefocus_uid | int(11) | UNIQUE KEY
 
 ## 商城
 
 `mysql://192.168.0.81:3306/temp_eeboards_shop`
 
-### users
-
-Field | Type | Memo
---- | --- | ---
-eefocus_uid | int(11) | UNIQUE KEY
+Table | Field | Type | Memo
+--- | --- | --- | ---
+users | eefocus_uid | int(11) | UNIQUE KEY
 
 ## 经验
 
