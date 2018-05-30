@@ -314,7 +314,7 @@ wish_comments | delete_by | int(11) unsigned  |
 wish_helper | user_id | int(11) unsigned  | 
 wish_likes | user_id | int(11) unsigned  | FOREIGN KEY
 wishlist | user_id | int(11) unsigned  | FOREIGN KEY
-wishlist | delete_by | int(11) unsigned  | FOREIGN KEY
+wishlist | delete_by | int(11) unsigned  | 
 
 ## 论坛
 
