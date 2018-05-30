@@ -87,6 +87,12 @@ eef_vote_poll | user_id | int(11)  |
 
 ## 文章
 `mysql://192.168.0.81:3314/pi_article_eefocus`
+Table | Field | Type | Memo
+--- | --- | --- | ---
+eef\_comment\_post | uid | int(10) unsigned  | KEY
+
+文章系统只有评论区会和用户交互，其他都只能是运营编辑发帖编辑之类的。
+
 
 ## 用户系统
 `mysql://192.168.0.81:3311/pi_account_eefocus`
