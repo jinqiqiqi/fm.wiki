@@ -87,6 +87,8 @@ eef_vote_poll | user_id | int(11)  |
 
 ## 文章
 `mysql://192.168.0.81:3314/pi_article_eefocus`
+文章系统不对外，只有公司编辑用户才有权限，文章只能是编辑发，用户博客在pi_main_eefocus里，该数据库没有被污染。
+
 ## 用户系统
 `mysql://192.168.0.81:3311/pi_account_eefocus`
 
