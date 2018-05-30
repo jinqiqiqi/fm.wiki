@@ -115,6 +115,8 @@ eef_faq_answer | submitter | int(10) unsigned  |
 eef_faq_question | submitter | int(10) unsigned  | 
 
 #### pi_freescale_eefocus
+Table | Field | Type | Memo
+--- | --- | --- | ---
 eef_activity_bbs_post_tags | user_id | int(11)  | 
 eef_activity_ftfactivity2017 | inviter | int(11)  | 
 eef_activity_lpc_personinf | uid | int(10)  | 
@@ -131,6 +133,8 @@ eef_comment_root | author | int(10) unsigned  |
 eef_solution_solution | uid | int(10) unsigned  | 
 
 #### pi_infineon_eefocus
+Table | Field | Type | Memo
+--- | --- | --- | ---
 eef_industryhall_contact | user_id | int(11)  | 
 eef_industryhall_favor | user_id | int(11)  | 
 eef_techarticle_article | uid | int(10) unsigned  | 
@@ -139,6 +143,8 @@ eef_techarticle_media | uid | int(10) unsigned  |
 eef_techarticle_visit | uid | int(10) unsigned  | 
 
 #### pi_ledlight_eefocus
+Table | Field | Type | Memo
+--- | --- | --- | ---
 eef_member_visitor | uid | int(10) unsigned  | 
 
 ## 文章
