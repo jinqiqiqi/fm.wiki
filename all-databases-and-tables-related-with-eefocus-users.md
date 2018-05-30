@@ -74,7 +74,7 @@ eef_vote_poll | user_id | int(11)  |
 * ~~pi_fairchild_eefocus~~
 * pi_freescale_eefocus
 * pi_infineon_eefocus
-* pi_ledlight_eefocus
+* ~~pi_ledlight_eefocus~~ (可访问)
 * pi_linear_eefocus
 * ~~pi_maximmini_eefocus~~
 * ~~pi_mcu_eefocus~~
@@ -82,7 +82,7 @@ eef_vote_poll | user_id | int(11)  |
 * pi_rf_eefocus
 * pi_rohm_eefocus
 * pi_st_eefocus
-* pi_tensilica_eefocus
+* ~~pi_tensilica_eefocus~~ (可访问)
 * ~~pi_tm_eefocus~~
 
 ## 文章
