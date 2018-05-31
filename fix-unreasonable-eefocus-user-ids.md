@@ -33,6 +33,8 @@
 php 1-drop-foreign-key.php
 
 # 从用户中心的表中查出所有不正常的大用户id，并匹配正常的用户自增id，结果保存到csv文件
+# 如果生成过测试数据，正式执行前需要先删除，避免收集的用户id不全
+#rm -f data/id-map.csv
 php 2-build-id-map.php
 
 # 读取csv保存的用户id对应关系，更新所有数据库中跟用户id有关的字段
