@@ -6,6 +6,12 @@
 
 # Log Book
 
+#### 2018/5/31
+* Moore8改版
+    * 课程预览相关功能
+    * 首页分类调整，标签页分页问题
+* 直播迁移CC可能的[问题](https://github.com/eefocus/oe/wiki/CC-cloudseeding)
+
 #### 2018/5/30
 * 整理与非用户ID关联的数据库表
     * Moore8 & cirmall 使用了外键约束
