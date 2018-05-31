@@ -571,7 +571,7 @@ user_info | user_id | int(10) unsigned  | PRIMARY KEY
 user_prize | user_id | int(10) unsigned  | FOREIGN KEY
 yl_action_log | user_id | int(10) unsigned  | 
 yl_captcha | user_id | int(10) unsigned  | 
-yl_event | user_id | int(10) unsigned  | 
+yl_event | owner_id | int(10) unsigned  | 
 yl_favorites | user_id | int(10) unsigned  | 
 yl_notice | user_id | int(10) unsigned  | FOREIGN KEY
 yl_order | user_id | int(10) unsigned  | 
