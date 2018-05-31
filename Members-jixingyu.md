@@ -9,6 +9,7 @@
 #### 2018/5/31
 * Moore8改版
     * 课程预览相关功能
+    * 添加试听开放开关
     * 首页分类调整，标签页分页问题
 * 直播迁移CC可能碰到的[问题](https://github.com/eefocus/oe/wiki/CC-cloudseeding)
 
