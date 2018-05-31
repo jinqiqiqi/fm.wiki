@@ -524,6 +524,7 @@ bbs_ucenter_pm_messages_8 | authorid | mediumint(8) unsigned |
 bbs_ucenter_pm_messages_9 | authorid | mediumint(8) unsigned |
 bbs_ucenter_protectedmembers | uid | mediumint(8) unsigned |
 bbs_wq_links | uid | mediumint(8) unsigned |
+bbs_xbigwheel_history | userid | int(11) |
 
 # 摩尔吧
 
