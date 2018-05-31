@@ -46,3 +46,7 @@ php 4-reset-auto_increment.php
 # 修复bbs中产生的极值uid用户，尝试替换成正常的uid
 php 5-fix-bbs.php >log/5.log
 ```
+
+# 注意
+
+脚本`3-update-user-id.php`和`5-fix-bbs.php`会输出大量日志，最好重定向到文件保存
