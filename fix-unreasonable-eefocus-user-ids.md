@@ -63,6 +63,15 @@ php 5-fix-bbs.php >log/5.log
 
 ### 数据更新情况
 
+#### 孤立数据
+
+库 | 表 | 字段 | 值 | 备注
+--- | --- | --- | --- | ---
+cirmall | topic_invite | inviter_id | 2147483647 |
+cirmall | user_draw_times_common | user_id | 2147483647 |
+
+
+
 ### auto_increment修复情况
 
 ```log
