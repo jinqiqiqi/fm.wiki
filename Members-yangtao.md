@@ -1,6 +1,28 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180531
+* OpenHW社区logo更改
+    * 头部直接修改图片资源即可
+    * 底部通过后台配置，正在查看如何配置
+* 表单地区选项修改
+    * 需要添加在地区二三级城市选择前默认值为【请选择】
+    * 修改js文件 `http://account.eefocus.com/asset/module-user/common/eefocus-linkage.min.js`
+    * 路径 `H:\github\deploy\usr\custom\module\user\asset\common\eefocus-linkage.min.js`
+    * 在二级三级获取数据时多加一个参数(true)即可 `while (f < d) { c.render(f++, true}`
+    * 问题：点击提交，对于二三级并没有对值是否为【请选择】的判断
+
+#### 20180530
+* [与非网工程师节活动](http://www.eefocus.com/activity/engineerday2018)制作
+    * 移动端测试修复，PC、移动端已上线 
+#### 20180529
+* 与非网工程师节活动制作
+    * 移动端制作
+    * 测试修改
+#### 20180528
+* 与非网工程师节活动制作
+    * 数据交互，功能完善，申请测试
+***
 #### 20180525
 * 与非网工程师节活动制作
 #### 20180524
