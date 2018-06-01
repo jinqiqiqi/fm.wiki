@@ -72,7 +72,7 @@ cirmall | user_draw_times_common | user_id | 2147483647 |
 eefocus-account | eef_core_user_data | uid | 123999999 | 
 eefocus-community-atmel | eef_member_profile | uid | 4000064 | 
 eefocus-community-atmel | eef_member_profile | uid | 4000065 | 
-eefocus-main | eef_activity_tek_ans | inviter_id | 43170 | 
+eefocus-main | eef_activity_tek_ans | inviter_id | 43170 | 错误使用`varchar`字段，应该为`int`
 eefocus-main | eef_member_member | uid | 4000028 | 
 eefocus-main | eef_member_member | uid | 4000030 | 
 eefocus-main | eef_member_member | uid | 4000031 | 
@@ -85,7 +85,7 @@ eefocus-main | eef_member_profile | uid | 4000031 |
 eefocus-main | eef_member_profile | uid | 4000033 | 
 eefocus-main | eef_member_profile | uid | 4000036 | 
 eefocus-main | eef_member_profile | uid | 4000039 | 
-moore8 | member | user_id | 123999999 | 
+moore8 | member | user_id | 123999999 | 实际用户是`admin`，uid应该为1
 moore8 | notification | user_id | 123999999 | 
 moore8 | user_coupon | user_id | 123999999 | 
 
@@ -95,7 +95,6 @@ moore8 | user_coupon | user_id | 123999999 |
 --- | --- | --- | --- | ---
 eefocus-community-analog | eef_member_profile | uid | 3483175 |
 eefocus-community-st | eef_member_profile | uid | 3483175 |
-
 
 ### auto_increment修复情况
 
