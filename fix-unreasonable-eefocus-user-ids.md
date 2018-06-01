@@ -15,11 +15,13 @@
 ├── 3-update-user-id.php
 ├── 4-reset-auto_increment.php
 ├── 5-fix-bbs.php
+├── 6-fix-special-data.php
 ├── batch-update-user-id.sh
 ├── conf
 │   ├── db.php
 │   ├── foreign-keys.php
-│   └── id-fields.php
+│   ├── id-fields.php
+│   └── special-data.php
 ├── data
 ├── lib
 │   └── func.php
@@ -47,6 +49,9 @@ php 4-reset-auto_increment.php
 
 # 修复bbs中产生的极值uid用户，尝试替换成正常的uid
 php 5-fix-bbs.php >log/5.log
+
+# 修复一些特殊的数据
+php 6-fix-special-data.php
 ```
 
 # 注意
@@ -86,8 +91,8 @@ eefocus-main | eef_member_profile | uid | 4000033 |
 eefocus-main | eef_member_profile | uid | 4000036 | 
 eefocus-main | eef_member_profile | uid | 4000039 | 
 moore8 | member | user_id | 123999999 | 实际用户是`admin`，uid应该为1
-moore8 | notification | user_id | 123999999 | 
-moore8 | user_coupon | user_id | 123999999 | 
+moore8 | notification | user_id | 123999999 | 实际用户是`admin`，uid应该为1
+moore8 | user_coupon | user_id | 123999999 | 实际用户是`admin`，uid应该为1
 
 #### 冲突数据
 
