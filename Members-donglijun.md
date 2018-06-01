@@ -21,8 +21,13 @@
 
 # Log Book
 
+#### 2018/06/01
+* [修复超大与非用户id](/eefocus/DevOps/wiki/fix-unreasonable-eefocus-user-ids)
+    * 结果日志复核
+
 #### 2018/05/31
 * [修复超大与非用户id](/eefocus/DevOps/wiki/fix-unreasonable-eefocus-user-ids)
+    * 晚上在线修复，用时1小时
 
 #### 2018/05/30
 * 用户表产生超大id，需要设法恢复正常
