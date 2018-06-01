@@ -10,7 +10,7 @@
     * 修改js文件 `http://account.eefocus.com/asset/module-user/common/eefocus-linkage.min.js`
     * 路径 `H:\github\deploy\usr\custom\module\user\asset\common\eefocus-linkage.min.js`
     * 在二级三级获取数据时多加一个参数(true)即可 `while (f < d) { c.render(f++, true}`
-    * 问题：点击提交，对于二三级并没有对值是否为【请选择】的判断
+    * 问题：点击提交，未对二三级的值是否为【请选择】，作出判断
 
 #### 20180530
 * [与非网工程师节活动](http://www.eefocus.com/activity/engineerday2018)制作
