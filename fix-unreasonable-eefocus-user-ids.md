@@ -69,7 +69,32 @@ php 5-fix-bbs.php >log/5.log
 --- | --- | --- | --- | ---
 cirmall | topic_invite | inviter_id | 2147483647 |
 cirmall | user_draw_times_common | user_id | 2147483647 |
+eefocus-account | eef_core_user_data | uid | 123999999 | 
+eefocus-community-atmel | eef_member_profile | uid | 4000064 | 
+eefocus-community-atmel | eef_member_profile | uid | 4000065 | 
+eefocus-main | eef_activity_tek_ans | inviter_id | 43170 | 
+eefocus-main | eef_member_member | uid | 4000028 | 
+eefocus-main | eef_member_member | uid | 4000030 | 
+eefocus-main | eef_member_member | uid | 4000031 | 
+eefocus-main | eef_member_member | uid | 4000033 | 
+eefocus-main | eef_member_member | uid | 4000036 | 
+eefocus-main | eef_member_member | uid | 4000039 | 
+eefocus-main | eef_member_profile | uid | 4000028 | 
+eefocus-main | eef_member_profile | uid | 4000030 | 
+eefocus-main | eef_member_profile | uid | 4000031 | 
+eefocus-main | eef_member_profile | uid | 4000033 | 
+eefocus-main | eef_member_profile | uid | 4000036 | 
+eefocus-main | eef_member_profile | uid | 4000039 | 
+moore8 | member | user_id | 123999999 | 
+moore8 | notification | user_id | 123999999 | 
+moore8 | user_coupon | user_id | 123999999 | 
 
+#### 冲突数据
+
+库 | 表 | 字段 | 值 | 备注
+--- | --- | --- | --- | ---
+eefocus-community-analog | eef_member_profile | uid | 3483175 |
+eefocus-community-st | eef_member_profile | uid | 3483175 |
 
 
 ### auto_increment修复情况
