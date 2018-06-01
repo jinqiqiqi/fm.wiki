@@ -24,6 +24,7 @@
 #### 2018/06/01
 * [修复超大与非用户id](/eefocus/DevOps/wiki/fix-unreasonable-eefocus-user-ids)
     * 结果日志复核
+* 单点登录系统故障总结
 
 #### 2018/05/31
 * [修复超大与非用户id](/eefocus/DevOps/wiki/fix-unreasonable-eefocus-user-ids)
