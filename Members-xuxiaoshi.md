@@ -8,6 +8,10 @@
     * 直接从ruby.io装环境，装好之后发现还是编译失败，发现需要source rvm，然后要禁止set -u，然后要用1.9.3版本，然后要装特定版本的旧gem。
     * 成功。
     * 将hk.bom2buy.com设置成cname lb.hk1.hkg.supplyframe.io
+* 把bom2buy上的厂商数据移到阿里云上
+    * 目前是通过调用datasheet.eefocus.com的api来获取数据的。
+    * 把所有数据都拉成json，放到阿里云，调整里面的logourl，把logo也都放到阿里云上。
+    * 修改代码从阿里云获取数据。
 
 #### 2018/05/29
 * 修复sso第三方登录
