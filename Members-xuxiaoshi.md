@@ -1,5 +1,14 @@
 **[< 返回成员列表](Members)**
 
+#### 2018/06/01
+* 香港服务器jenkins
+    * 连续部署失败
+    * 需要ruby环境，但是不能用全局的ruby，只能是jenkins user的private env。
+    * 尝试用插件，但是插件需要sudo，咨询美国运维，帮装了一些系统需求的包，但是插件还是不好用。
+    * 直接从ruby.io装环境，装好之后发现还是编译失败，发现需要source rvm，然后要禁止set -u，然后要用1.9.3版本，然后要装特定版本的旧gem。
+    * 成功。
+    * 将hk.bom2buy.com设置成cname lb.hk1.hkg.supplyframe.io
+
 #### 2018/05/29
 * 修复sso第三方登录
     * 线上加日志，发现在判断state时候失败，就是没有获取到之前存的session。
