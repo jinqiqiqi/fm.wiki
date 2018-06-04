@@ -15,7 +15,8 @@ jenkins addr.: http://192.168.0.196:8080/
 * 解决测试环境consul-template意外退出的问题
 * 测试环境部署new_cms:mm_nxpic项目
 ## 2018-05-29
-* 测试环境部署调试eeboard-shop, 分析解决线上第三方登陆失败的问题
+* 测试环境部署调试eeboard-shop
+* 分析解决线上第三方登陆失败的问题
 ## 2018-05-28
 * 测试环境部署调试eeboard-shop, eeboard-bbs
 
