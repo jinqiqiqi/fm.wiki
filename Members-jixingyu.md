@@ -6,6 +6,16 @@
 
 # Log Book
 
+#### 2018/6/4
+* 例会
+* [直播迁移](https://github.com/eefocus/oe/wiki/CC-cloudseeding)
+    * CC直播相关接口调研
+    * 数据结构需要调整
+    * gensee录播数据没有接口可以直接下载，只有观看URL
+* Moore8改版BUG
+
+---
+
 #### 2018/6/1
 * 爱板医疗电子活动表单修改
 * 直播平台迁移会议
