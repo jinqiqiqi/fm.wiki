@@ -21,12 +21,20 @@
 
 # Log Book
 
+#### 2018/06/04
+* 部门例会
+
+----
+
 #### 2018/06/01
 * [修复超大与非用户id](/eefocus/DevOps/wiki/fix-unreasonable-eefocus-user-ids)
     * 结果日志复核
 * 单点登录系统故障总结
+    * 晓诗发总结邮件
 * 摩尔吧直播平台迁移到cc电话会议
+    * 下周二约守颖讨论
 * st网站维护及开发电话会议
+    * 无任何文档，待评估
 
 #### 2018/05/31
 * [修复超大与非用户id](/eefocus/DevOps/wiki/fix-unreasonable-eefocus-user-ids)
