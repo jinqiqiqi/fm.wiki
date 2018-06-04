@@ -6,6 +6,17 @@
 
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
+## 2018-06-01
+* 测试环境部署调试eefocus-article, 编写基于docker部署的CI文档
+## 2018-05-31
+* 测试环境部署调试eefocus, eefocus-bbs 
+## 2018-05-30
+* 解决测试环境consul-template意外退出的问题
+* 测试环境部署new_cms:mm_nxpic项目
+## 2018-05-29
+* 测试环境部署调试eeboard-shop, 分析解决线上第三方登陆失败的问题
+## 2018-05-28
+* 测试环境部署调试eeboard-shop, eeboard-bbs
 
 ## 2018-05-25
 * 测试环境部署调试cirmall, cirmall-bbs 
