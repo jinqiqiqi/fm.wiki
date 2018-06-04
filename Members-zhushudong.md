@@ -7,7 +7,8 @@
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
 ## 2018-06-01
-* 测试环境部署调试eefocus-article, 编写基于docker部署的CI文档
+* 测试环境部署调试eefocus-article
+* 编写基于docker部署的CI文档
 ## 2018-05-31
 * 测试环境部署调试eefocus, eefocus-bbs 
 ## 2018-05-30
