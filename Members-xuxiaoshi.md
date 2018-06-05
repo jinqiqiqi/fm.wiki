@@ -4,6 +4,9 @@
 * gg上的eeboard商城广告跳转后面的参数丢失导致链接不对
     * url编码问题
     * 应该新建supplyframe banner然后把链接放在landing page url里，不能直接放在代码里。
+* 继续测试香港服务器
+    * resize web node to 8 cores 16 GB ram
+    * 发现exchangeRate跟lax不同
 
 #### 2018/06/04
 * 香港服务器各个服务测试
