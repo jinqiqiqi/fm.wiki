@@ -1,6 +1,36 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 20180605
+* 完善调查表单模块功能
+    * 优化移动端样式，兼容移动端常用浏览器
+    * 完善移动端调取输入法的问题
+    * 修改 `eeboard_forum_leads_notification` 模板的新增内容的样式
+* 社区技术需求1：各个社区添加百度站长统计代码
+    * adi、stmcu、nxpic、rf、rohm、microchip
+    * 无权限ledlight、analog、infineonic
+    * openhw后台暂无添加脚本处
+#### 20180604
+* 例会
+* 完善调查表单模块功能之调查表单移动端问题
+    * 安卓：输入框如果处于屏幕下方，当弹出输入法时，会将整个页面顶上去，然后整个页面就会被截断，无法恢复，解决办法：重新改写外层div的position：
+    ```
+    var myForm = window.parent.document.getElementById('aq_outside_myform');
+    $('body').on('touchstart', function(ev) {
+      myForm.style.position = 'fixed';
+      ev.stopPropagation(); 
+    });
+    ```
+    * 但是这样之后，屏幕下方的输入框会被输入法遮挡，解决如下：
+    ```
+    $('input[type="text"], textarea').focus(function() {
+      myForm.style.position = 'absolute';
+    });
+    ```
+    
+    * 结果：保证了表单的整体性，但是在切换状态时会出现定位不准的情形
+***
 #### 20180601
 * OpenHW社区logo更改
     * 底部配置需要将对应的图片资源投放至线上，然后替换对应图片资源的链接即可
