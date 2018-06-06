@@ -11,6 +11,7 @@
 *  **完善调查表单-本想这次改完，争取全部结束的，测试下来看问题依旧存在**
      *  上次提的bug主要改掉了自定义项目必填项的展示以及移动端的样式
      *  新的问题是，测试环境的表单无法提交
+     *  测试相关模版[测试-表单自定义模板相关](https://github.com/eefocus/deploy/wiki/%E6%B5%8B%E8%AF%95-%E8%A1%A8%E5%8D%95%E8%87%AA%E5%AE%9A%E4%B9%89%E6%A8%A1%E6%9D%BF%E7%9B%B8%E5%85%B3)
      *  另外，测试环境爱板无法调用表单，有跨域的错误
 ![image](https://user-images.githubusercontent.com/7843962/41028827-d44be25c-69ac-11e8-9bb2-4ed53c8fbcb2.png)
 
