@@ -3,7 +3,7 @@
 #### 2018/6/7
 *  **摩尔吧改版测试**
      *  本次测试出来的bug比较多，而且reopen的情况比较多。截止到现在的状况：  
-![image](https://user-images.githubusercontent.com/7843962/41088802-fcab0928-6a72-11e8-98d7-400aafec5c3f.png)
+![image](https://user-images.githubusercontent.com/7843962/41088875-27ce108c-6a73-11e8-9426-31cb721231a3.png)
 
 #### 2018/6/6
 *  **摩尔吧改版测试**
