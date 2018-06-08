@@ -6,6 +6,13 @@
 
 # Log Book
 
+#### 2018/6/8
+* Moore8改版bug修改
+* [CI升级问题](https://github.com/eefocus/oe/wiki/CI%E5%8D%87%E7%BA%A7)
+    * 库文件对比：Loader.php下可能引发安全的漏洞修改
+    * 翻译
+* CC直播 & 回放测试
+
 #### 2018/6/7
 * 直播迁移
     * CC直播相关接口调试
