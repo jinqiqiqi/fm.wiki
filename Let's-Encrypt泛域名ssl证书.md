@@ -8,5 +8,5 @@
 
 * 在原有证书上新增域名 
  
-      /usr/local/script/ssl/certbot-auto certonly -d *.eefocus.com -d *.cirmall.com -manual --preferred-challenges dns -- 
+      /usr/local/script/ssl/certbot-auto certonly -d *.eefocus.com -d *.cirmall.com --manual --preferred-challenges dns -- 
       server https://acme-v02.api.letsencrypt.org/directory
