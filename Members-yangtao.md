@@ -1,7 +1,18 @@
 **[>返回成员列表](Members)**
 
 # Log Book
-
+#### 20180608
+* ADI商业项目专题页面制作
+#### 20180607
+* 工程师节TDK修改需求
+* 直播活动模板优化需求
+* 电路城PC端微信去掉
+    * 经过了eehub的api：`<script src="http://www.eehub.cn/api/v1/js/qrcode?source=cirmallWeibo&title=<%= encodeURIComponent('电路城微博') %>&desc=<%= encodeURIComponent('有问题联系我们\\nQQ 群：575608632') %>"></script>`，在cndzz中的footer设置如上参数
+    * eehub中在`H:\github\eehub\client\assets\qrcode`目录下新增对应图片即可
+#### 20180606
+* 主站通用头部优化（待定）
+    * 将之前新增的样式由一行恢复成两行，并添加微信二维码版块
+* 完善调查表单模块功能测试修复
 #### 20180605
 * 完善调查表单模块功能
     * 优化移动端样式，兼容移动端常用浏览器
