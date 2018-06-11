@@ -6,6 +6,25 @@
 
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
+## 2018-06-08
+* 调研laravel５.６集成smalphp sso 方案并集成
+
+## 2018-06-07
+* 解决测试环境openhw ｓｓｏ登录失败的问题
+* 将openhw docker环境从php7降到php5 处理
+* 参加人事培训
+
+## 2018-06-06
+* 讨论基于docker部署测试环境方案
+* 解决测试环境openhw sso登录失败的问题
+
+## 2018-06-05
+* 测试环境部署调试eefocus-article
+
+## 2018-06-04
+* 上午请假
+* 整理和编写基于docker部署的CI文档
+
 ## 2018-06-01
 * 测试环境部署调试eefocus-article
 * 编写基于docker部署的CI文档
