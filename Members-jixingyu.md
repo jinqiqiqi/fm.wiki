@@ -6,6 +6,13 @@
 
 # Log Book
 
+#### 2018/6/11
+* 例会
+* Moore8改版BUG
+* ADI的视频代码
+
+---
+
 #### 2018/6/8
 * Moore8改版bug修改
 * [CI升级问题](https://github.com/eefocus/oe/wiki/CI%E5%8D%87%E7%BA%A7)
