@@ -1,4 +1,12 @@
 **[>返回成员列表](Members)**
+### 2018/06/14
+   * **更新代码**
+     * eeboard jingyan
+     * cirmall
+     * 社区
+     * moore8
+   * 导出sendy cirmall@eefocus.com一年的不同用户组打开邮件的用户
+   * 研究jenkins
 ### 2018/06/13
    * **更新代码**
      * eeboard
