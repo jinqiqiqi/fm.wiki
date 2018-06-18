@@ -8,6 +8,33 @@
 
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
+
+## 2018-06-15
+* laravel 集成opcache 并测试
+* laravel 性能调研
+* 测试环境集成 stmcu 项目 
+
+## 2018-06-14
+* 调研laravel 文件云存储的方案
+* 调研laravel 集成七牛云并编写demo
+* 调研wordpress discuz ci集成七牛云方案
+
+## 2018-06-13
+* 本地docker 环境集成composer
+* 调研laravel第三方包并集成 laravel debugBar
+* 调研laravel 文件云存储的方案
+
+## 2018-06-12
+* 编写 laravel MVCS 示例
+* laravel 集成redis demo
+* laravel 集成memcache demo
+* laravel 集成mysql demo
+* larave 使用memcache 作为session handler demo
+
+## 2018-06-11
+* 调研laravel５.６集成smalphp sso 方案
+* 编写demo并测试
+
 ## 2018-06-08
 * 调研laravel５.６集成smalphp sso 方案并集成
 
