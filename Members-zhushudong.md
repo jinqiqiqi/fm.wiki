@@ -12,7 +12,7 @@ jenkins addr.: http://192.168.0.196:8080/
 ## 2018-06-15
 * laravel 集成opcache 并测试
 * laravel 性能调研
-* 测试环境集成 stmcu 项目 
+* docker测试环境集成stmcu 
 
 ## 2018-06-14
 * 调研laravel 文件云存储的方案
