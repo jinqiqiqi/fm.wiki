@@ -1,4 +1,11 @@
 **[>返回成员列表](Members)**
+### 2018/06/15
+   * **更新代码**
+      * 社区
+      * eeboard/shop
+   * 筛选sendy邮件发送用户一年的打开情况
+   * 投放linear 7月份的banner
+   * 学习jenkins配置方法
 ### 2018/06/14
    * **更新代码**
      * eeboard jingyan
