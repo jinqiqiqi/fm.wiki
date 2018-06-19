@@ -23,7 +23,7 @@ jenkins addr.: http://192.168.0.196:8080/
 * 本地docker 环境集成composer
 * 调研laravel第三方包并集成 laravel debugBar
 * 调研laravel 文件云存储的方案
-
+* 调研laravel 前端脚手架并编写demo
 ## 2018-06-12
 * 编写 laravel MVCS 示例
 * laravel 集成redis demo
