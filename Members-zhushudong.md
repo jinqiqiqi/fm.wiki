@@ -9,6 +9,11 @@
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
 
+
+## 2018-06-19
+* stmcu-com-cn 测试环境搭建
+* stmcu-com-cn 本地开发环境搭建和适配
+
 ## 2018-06-15
 * laravel 集成opcache 并测试
 * laravel 性能调研
