@@ -3,7 +3,7 @@
 # Log Book
 #### 20180622
 * 完善调查表单模块功能
-    * iframe访问父页面DOM导致跨域问题：由于iframe子页面获取父页面的元素 window.parent.document.getElementById('aq_outside_myform')，发生了如下错误：Uncaught DOMException: Blocked a frame with origin "http://www.eefocus.com" from accessing a cross-origin frame.
+    * iframe访问父页面DOM导致跨域问题：由于iframe子页面获取父页面的元素 `window.parent.document.getElementById('aq_outside_myform')`，发生了如下错误：`Uncaught DOMException: Blocked a frame with origin "http://www.eefocus.com" from accessing a cross-origin frame`.
 #### 20180621
 * 与非头部图标异常 修复
 * 完善调查表单模块功能
