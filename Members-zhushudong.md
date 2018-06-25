@@ -17,7 +17,7 @@ jenkins addr.: http://192.168.0.196:8080/
 * ci测试环境解决社区项目bug
 * ci测试环境解决account项目bug
 ## 2018-06-20
-* ci测试环境调试社区项目
+* ci测试环境调搭建upload.semidata.info
 * ci测试环境解决社区项目bug
 ## 2018-06-19
 * stmcu-com-cn 测试环境搭建
