@@ -10,3 +10,4 @@
 ### 测试环境代码
    * 客户线上正式环境与测试环境和mysql 在同一台机器上，
    * 测试环境代码路径 /wwwroot/html/qa_st 
+   * 更新脚本 /wwwroot/html/qa_st/script/github.sh
