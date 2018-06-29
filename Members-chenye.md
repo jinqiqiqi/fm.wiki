@@ -1,6 +1,15 @@
 **[>返回成员列表](Members)**
+#### 2018/06/29
+* ST社区前台文章排序问题
+    * 改为按time_submit字段倒序，测试ok
+* ADI MENS页面
+    * 复测bug，测试表单
+* 摩尔吧改版
+    * 复测bug
 #### 2018/06/28
-* ADI MENS页面上线需求
+* 摩尔吧改版
+    * 复测bug
+* ADI MENS页面初步测算
 * TE Select Growth专区项目
     * 提出bug，未登录状态下再登录无法获取来源，目前bug复测ok，已上线
 * ST活动页面
