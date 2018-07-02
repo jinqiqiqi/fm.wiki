@@ -11,7 +11,7 @@
 #### 2018/06/28
 * 摩尔吧改版
     * 复测bug
-* ADI MENS页面初步测算
+* ADI MENS页面初步测试
 * TE Select Growth专区项目
     * 提出bug，未登录状态下再登录无法获取来源，目前bug复测ok，已上线
 * ST活动页面
