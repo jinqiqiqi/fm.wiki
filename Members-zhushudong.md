@@ -9,6 +9,23 @@
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
 
+## 2018-06-29
+* ci测试环境解决社区项目bug
+* 调研后台管理插件 laravel-adminlte
+## 2018-06-28
+* ci测试环境解决社区项目bug
+* 调研nodejs egg框架，memcached redis mysql 七牛云等集成方案
+* 调研后台管理插件 laravel-adminlte
+## 2018-06-27
+* 本地 nodejs 集成sso
+* 调研nodejs egg框架，memcached redis mysql 七牛云等方案
+## 2018-06-26
+* 调研nodejs egg框架，以及集成sso 方案
+* 本地 nodejs 集成sso
+## 2018-06-25
+* 例会
+* 解决stmcu 中文不保存的问题
+* docker 环境问题修复
 
 ## 2018-06-22
 * ci测试环境解决社区项目bug
