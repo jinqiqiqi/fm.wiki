@@ -1,6 +1,37 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180702
+* 爱板商城评论区展示异常修复
+    * 链接内容过长，部分浏览页面中无法折行
+* 爱板论坛活动中移动端下的【我要参加】---申请测试，申请上线
+***
+#### 20180629
+* 与非网工程师节活动名单公布需求
+* 爱板论坛活动中移动端下的【我要参加】
+    * 缺少许多组件函数 
+#### 20180628
+* 爱板论坛活动中移动端下的【我要参加】，点击无效，查看原因，新建调取的相关文件
+    * 新建`static/js/common-mobile.js` 
+    * Issues：[https://github.com/eefocus/deploy/issues/1988](https://github.com/eefocus/deploy/issues/1988)
+#### 20180627
+* 网站底部信息完善
+    * 备案信息ICP备案号修改
+* 与非迁移通知
+    * 删除各个网站PC、移动端添加网站迁移提示信息 
+* 完善调查表单模块功能
+    * 爱板论坛中的【我要参加】 ，点击无效，经查看，爱板模板问题，与本次leads模板修改并没有直接关系
+#### 20180626
+* 网站底部信息完善
+    * 主要是eefocus.com的备案信息修改
+* 与非迁移通知
+    * 各个网站PC、移动端添加网站迁移提示信息 
+
+#### 20180625
+* 直播活动模板优化需求 --- 更换0710直播链接
+* 主站新增资料下载频道和相关功能
+
+***
 #### 20180622
 * 完善调查表单模块功能
     * iframe访问父页面DOM导致跨域问题：由于iframe子页面获取父页面的元素 `window.parent.document.getElementById('aq_outside_myform')`，发生了如下错误：`Uncaught DOMException: Blocked a frame with origin "http://www.eefocus.com" from accessing a cross-origin frame`.
