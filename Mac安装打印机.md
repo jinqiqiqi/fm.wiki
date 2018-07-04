@@ -12,9 +12,9 @@
 	![安装1](http://ourn452f7.bkt.clouddn.com/printermac.png)
 	* 根据图中内容输入参数
 	* 选择软件
-	![安装2](http://ourn452f7.bkt.clouddn.com/printer1.png)
+	![安装2](https://user-images.githubusercontent.com/23627346/42253567-e5cae96e-7f74-11e8-9b14-cd825990ec55.png)
 	* 选 KONICA MINOLTA C360 PS
-	![安装3](http://ourn452f7.bkt.clouddn.com/printer2.png)
+	![安装3](https://user-images.githubusercontent.com/23627346/42253548-d0b7f724-7f74-11e8-8b19-6f8296fa7497.png)
 	* 完成
 
 	
