@@ -3,9 +3,9 @@
 
 * license.dat 到官网上去申请需要填写mac地址 xx-xx-xx-xx-xx-xx  
 &nbsp;&nbsp; # http://www.latticesemi.com/en/Support/Licensing.aspx  
-&nbsp;&nbsp;![第一步](http://ourn452f7.bkt.clouddn.com/fpga_license1.jpg)  
-&nbsp;&nbsp;![第二步](http://ourn452f7.bkt.clouddn.com/fpga3.jpg)  
-&nbsp;&nbsp;![第三步](http://ourn452f7.bkt.clouddn.com/fpga_license2.jpg)
+&nbsp;&nbsp;![第一步](https://user-images.githubusercontent.com/29887114/42254204-2f4bc6a0-7f78-11e8-8e53-4a67cb23698c.jpg)  
+&nbsp;&nbsp;![第二步](https://user-images.githubusercontent.com/29887114/42254206-328ef4f4-7f78-11e8-87c3-1181a826d004.jpg)  
+&nbsp;&nbsp;![第三步](https://user-images.githubusercontent.com/29887114/42254209-355c7ecc-7f78-11e8-8e8e-ce5a56e61555.jpg)
 
 * 将license.data 上传到目录/usr/local/diamond/3.7_x64/license  
 
