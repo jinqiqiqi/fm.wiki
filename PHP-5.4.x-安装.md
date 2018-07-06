@@ -34,6 +34,8 @@ tar xzf memcached-2.1.0.tgz
 cd memcached-2.1.0
 /usr/local/php-5.4.19/bin/phpize
 ./configure --with-php-config=/usr/local/php-5.4.19/bin/php-config
+如果报错 确保libmemcached已经安装，并用这个命令
+./configure --with-php-config=/usr/local/php-5.4.19/bin/php-config --with-libmemcached-dir=/usr/local/libmemcached
 make
 make install
 或者通过pecl安装，参加“错误排查”
