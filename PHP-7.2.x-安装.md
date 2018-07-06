@@ -1,5 +1,36 @@
 ### php7.2安装
 ```
+# Dependencies:
+# configure: error: no acceptable C compiler found in $PATH
+yum install gcc
+
+# configure: error: libxml2 not found. Please check your libxml2 installation.
+yum install libxml2-devel
+
+# configure: error: Cannot find OpenSSL's <evp.h> 
+yum install openssl openssl-devel
+
+# configure: error: Please reinstall the BZip2 distribution
+yum install bzip2 bzip2-devel
+
+# checking for cURL 7.10.5 or greater... configure: error: cURL version 7.10.5 or later is required to compile php with cURL support
+yum -y install curl-devel
+
+# configure: error: jpeglib.h not found.
+yum -y install libjpeg-devel
+
+# configure: error: png.h not found.
+yum install libpng libpng-devel
+
+# configure: error: freetype-config not found.
+yum install freetype-devel
+
+# configure: error: Unable to detect ICU prefix or /usr/bin/icu-config failed. Please verify ICU install prefix and make sure icu-config works.
+yum -y install libicu-devel
+
+# configure: error: C++ preprocessor "/lib/cpp" fails sanity check
+yum install glibc-headers gcc-c++
+
 yum install libicu*
 下载http://cn2.php.net/get/php-7.2.4.tar.bz2/from/this/mirror
 tar xzf php-7.2.4.tar.bz2
