@@ -4,6 +4,12 @@
 *  **罗姆插件修改测试**
      *  上线，线上验证；
 *  **协助摩尔吧运营建表单**
+*  **主站新增资料下载频道**
+     *  理解需求
+     *  [pc端测试用例](https://github.com/eefocus/deploy/issues/2000)
+     *  [移动端测试用例](https://github.com/eefocus/deploy/issues/2016)
+     *  pc端测试
+
 
 #### 2018/7/5
 *  **摩尔吧改版课程打包**
