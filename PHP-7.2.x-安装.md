@@ -60,67 +60,43 @@ cp /usr/local/php-7.2.4/etc/php-fpm.conf.default /etc/php-fpm/test-eefocus-com.c
 mkdir -p /var/log/php/
 ```
 ### 扩展安装
-#### PECL安装
 ```
-cd /usr/local/php-7.2.3/bin/
-./pecl install apcu
+# apcu
 ./pecl install apcu
 
-```
-```
-# APCU安装
-wget http://pecl.php.net/get/apcu-5.1.11.tgz
-tar xzf apcu-5.1.11.tgz
-
-cd apcu-5.1.11.tgz
-
-/usr/local/php-7.2.4/bin/phpize
-./configure --with-php-config=/usr/local/php-7.2.4/bin/php-config
-make
-make install
+# redis
+./pecl install redis
 
 #sphinx
 wget http://pecl.php.net/get/sphinx-9a3d08c.zip
-
 unzip sphinx-9a3d08c.zip
-
+cd sphinx-9a3d08c
 /usr/local/php-7.2.4/bin/phpize
 ./configure --with-php-config=/usr/local/php-7.2.4/bin/php-config
 make
 make install
 
-#libmemcached安装用于安装memcached
+# libmemcached 用于安装memcached
+yum install libmemcached-devel
+yum install libevent-devel
 tar -zxf libmemcached-1.0.18.tar.gz
-cd libmemcached-1.0.18.tar.gz
-
+cd libmemcached-1.0.18
 ./configure --prefix=/usr/local/libmemcached --with-memcached
 make
 make install
 
-#安装memcached
+# 安装memcached
 git clone https://github.com/php-memcached-dev/php-memcached memcached
 cd memcached/
 git checkout php7
-
 /usr/local/php-7.2.4/bin/phpize
 ./configure --with-php-config=/usr/local/php-7.2.4/bin/php-config --with-libmemcached-dir=/usr/local/libmemcached --disable-memcached-sasl
-
 make
 make install
 
-#安装memcache
+# memcache
 git clone https://github.com/websupport-sk/pecl-memcache memcache
 cd memcache
-
-/usr/local/php-7.2.4/bin/phpize
-./configure --with-php-config=/usr/local/php-7.2.4/bin/php-config
-make
-make install
-
-#安装redis
-git clone git://github.com/phpredis/phpredis.git
-cd phpredis
-
 /usr/local/php-7.2.4/bin/phpize
 ./configure --with-php-config=/usr/local/php-7.2.4/bin/php-config
 make
