@@ -1,3 +1,4 @@
+```
 #database backup 
 0 2 * * *  /bin/bash /pub/scripts/dbbackup/backupinit.sh 2>&1 >/dev/null
 */5 * * * * /bin/bash /root/check_top.sh 2>&1 >/dev/null
@@ -36,6 +37,7 @@
 
 #uptime
 */5 * * * * uptime >>/data/uptime_21.log
+```
 
 #delete cache
 #00 23 * * * /bin/bash /data/vhosts/main.eefocus.com/main.eefocus.com/var/delete_cache.sh 2>&1 >/dev/null
