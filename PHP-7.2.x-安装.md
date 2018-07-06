@@ -31,6 +31,11 @@ yum -y install libicu-devel
 # configure: error: C++ preprocessor "/lib/cpp" fails sanity check
 yum install glibc-headers gcc-c++
 
+# 其他
+# memcached扩展相关
+yum install libmemcached-devel
+yum install cyrus-sasl-devel
+
 yum install libicu*
 
 wget http://cn2.php.net/get/php-7.2.4.tar.bz2/from/this/mirror
@@ -55,6 +60,13 @@ cp /usr/local/php-7.2.4/etc/php-fpm.conf.default /etc/php-fpm/test-eefocus-com.c
 mkdir -p /var/log/php/
 ```
 ### 扩展安装
+#### PECL安装
+```
+cd /usr/local/php-7.2.3/bin/
+./pecl install apcu
+./pecl install apcu
+
+```
 ```
 # APCU安装
 wget http://pecl.php.net/get/apcu-5.1.11.tgz
