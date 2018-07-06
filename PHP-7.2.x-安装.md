@@ -32,7 +32,8 @@ yum -y install libicu-devel
 yum install glibc-headers gcc-c++
 
 yum install libicu*
-下载http://cn2.php.net/get/php-7.2.4.tar.bz2/from/this/mirror
+
+wget http://cn2.php.net/get/php-7.2.4.tar.bz2/from/this/mirror
 tar xzf php-7.2.4.tar.bz2
 
 cd php-7.2.4
