@@ -34,7 +34,7 @@ yum install glibc-headers gcc-c++
 yum install libicu*
 
 wget http://cn2.php.net/get/php-7.2.4.tar.bz2/from/this/mirror
-tar xzf php-7.2.4.tar.bz2
+tar xvf php-7.2.4.tar.bz2
 
 cd php-7.2.4
 ./configure --prefix=/usr/local/php-7.2.4 --enable-exif --enable-fpm --enable-mbstring --with-config-file-path=/etc/php --with-freetype-dir --with-gd --with-jpeg-dir --with-png-dir --with-iconv-dir  --with-mysqli --with-pdo-mysql --with-zlib --with-curl  --enable-intl  --with-icu-dir=/usr --with-fpm-user=www --with-fpm-group=www --with-libxml-dir --disable-rpath --enable-bcmath --enable-shmop --enable-sysvsem  --enable-mbregex --with-openssl --enable-soap  --enable-ftp --enable-pcntl --enable-sockets --with-xmlrpc --enable-zip --with-mhash --enable-calendar --with-bz2 --with-gettext --enable-wddx --enable-opcache
