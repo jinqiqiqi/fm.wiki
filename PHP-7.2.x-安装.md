@@ -67,6 +67,9 @@ mkdir -p /var/log/php/
 # redis
 ./pecl install redis
 
+# mcrypt
+./pecl install mcrypt-1.0.1
+
 #sphinx
 wget http://pecl.php.net/get/sphinx-9a3d08c.zip
 unzip sphinx-9a3d08c.zip
