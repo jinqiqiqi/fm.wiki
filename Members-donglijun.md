@@ -22,7 +22,7 @@
 # Log Book
 
 #### 2018/07/06
-* **与非快报**微信小程序
+* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
     * 完善功能
     * 提交第一个正式版本审核
 
@@ -30,7 +30,7 @@
 * 摩尔吧新需求讨论
 * STM托管讨论会
 * 摩尔吧改版测试总结讨论
-* **与非快报**微信小程序调试
+* [与非快报](https://github.com/eefocus/wx-eefocus-express/wiki)微信小程序调试
 * 简历筛选
 
 #### 2018/07/04
