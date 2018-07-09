@@ -9,6 +9,21 @@
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
 
+## 2018-06-06
+* ci测试环境解决电路城bbs相关 Bug
+* 学习了解 vue2 vuex adminlte-vue
+## 2018-06-05
+* ci测试环境解决电路城相关 Bug
+* 了解babel axios easy-mock 等
+## 2018-06-04
+* ci测试环境解决爱板相关 Bug
+* 学习前端构建工具gulp&webpack&bower
+## 2018-06-03
+* ci测试环境解决爱板相关 Bug
+* 了解学习前端技术栈
+## 2018-07-02
+* ci测试环境解决SSO&Account Bug
+
 ## 2018-06-29
 * ci测试环境解决社区项目bug
 * 调研后台管理插件 laravel-adminlte
