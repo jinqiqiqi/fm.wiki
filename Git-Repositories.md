@@ -1,5 +1,6 @@
 Repository | Branch | Site | Alive | Memo
 --- | --- | --- | --- | ---
+wx-eefocus-express | [master](/eefocus/wx-eefocus-express/tree/master) | 与非快报 | Y | 看与非新闻的微信小程序
 oe | [master](/eefocus/oe/tree/master) | 摩尔吧 | Y | 
 deploy | [article](/eefocus/deploy/tree/article) | 文章系统 | Y | 
  \- | [community](/eefocus/deploy/tree/community) | 社区 | Y |  
