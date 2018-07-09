@@ -27,7 +27,7 @@ sendy-eefocus-com | [master](/eefocus/sendy-eefocus-com/tree/master) | EDM发邮
 datasheet5 | [master](/eefocus/datasheet5/tree/master) | 集成电路查询网 | Y | 基于Xoops框架
 news_scraper | [master](/eefocus/news_scraper/tree/master) | 新闻抓取？ | | 基于CI框架
 stepfpga | [master](/eefocus/stepfpga/tree/master) | 小脚丫开发板 | Y | 
-eehub | [master](/eefocus/eehub/tree/master) | 电子信息港 | | 基于Node.js
+eehub | [eehub2](/eefocus/eehub/tree/eehub2) | 电子信息港 | | 基于Node.js
 ecbcamp | [master](/eefocus/ecbcamp/tree/master) | | | 
  \- | [ecbc-cms](/eefocus/ecbcamp/tree/master) | | | 基于WordPress
 tag | [master](/eefocus/tag/tree/master) | 标签系统 | | 基于CI框架，基于标签做内容推荐
