@@ -26,6 +26,10 @@
     * 完善设计文档
 * 简历筛选
 * 答复STM网站部署更新问题
+* `account.eefocus.com`适配HTTPS
+    * 主要更新了部分`theme`和`template`文件
+    * php代码有少量需要更新
+    * `var/config/host.php`需要更新
 
 ----
 
