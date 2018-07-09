@@ -21,6 +21,13 @@
 
 # Log Book
 
+#### 2018/07/09
+* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+    * 完善设计文档
+* 简历筛选
+
+----
+
 #### 2018/07/06
 * [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
     * 完善功能
