@@ -29,3 +29,4 @@
 ```
       /usr/local/script/ssl/certbot-auto certonly -d *.eefocus.com -d *.cirmall.com -d cirmall.com --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
 ```
+  * 将旧证书备份，将新证书放入指定目录。
