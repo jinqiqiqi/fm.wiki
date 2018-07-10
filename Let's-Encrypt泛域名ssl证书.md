@@ -29,4 +29,5 @@
 ```
       /usr/local/script/ssl/certbot-auto certonly *.eefocus.com -d *.cirmall.com -d cirmall.com --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
 ```
+  * 到dnspod里添加记录，做dns认证。参见前面一部分。
   * 将旧证书备份，将新证书放入指定目录。
