@@ -21,6 +21,12 @@
 
 # Log Book
 
+#### 2018/07/10
+* 年中总结
+* 简历筛选
+* 安排处理谷歌广告脚本容易卡住页面的问题
+    * OpenX产生广告代码的方式也有问题，使用了`document.write`方式，容易阻塞页面
+
 #### 2018/07/09
 * [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
     * 完善设计文档
