@@ -25,7 +25,7 @@
    - ./certbot-auto renew
 
 * 在原有证书上新增域名 
-  * *.eefocus.com 是原有域名，一下命令代表将 *.cirmall.com 加到原有域名证书下。
+  * *.eefocus.com 是原有域名，一下命令代表将 *.cirmall.com 和 cirmall.com 加到原有域名证书下。根域名不能忘。
 ```
-      /usr/local/script/ssl/certbot-auto certonly -d *.eefocus.com -d *.cirmall.com --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
+      /usr/local/script/ssl/certbot-auto certonly -d *.eefocus.com -d *.cirmall.com -d cirmall.com --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
 ```
