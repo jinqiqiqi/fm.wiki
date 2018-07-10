@@ -5,8 +5,7 @@
   * 课程目录调整及需求修改说明
   * 嵌入切片（便于前端直接下载配图）
   * 整理[功能框架图](https://github.com/eefocus/deploy/wiki/%E6%91%A9%E5%B0%94%E5%90%A7%E6%96%B0%E5%A2%9E%E8%AF%BE%E7%A8%8B%E6%A8%A1%E6%9D%BF%E5%8A%9F%E8%83%BD%E6%A1%86%E6%9E%B6%E5%9B%BE)
-  * [设计交互及需求说明]
-（https://pro.modao.cc/app/6KfNsTM3ZvhRYvdJT86Iv9kYRzLPGiv）
+  * [设计交互及需求说明](https://pro.modao.cc/app/6KfNsTM3ZvhRYvdJT86Iv9kYRzLPGiv)
 
 ***
 #### 2018/07/06 周五
