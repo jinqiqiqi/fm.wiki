@@ -1,6 +1,21 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180712
+* 主站新增资料下载频道和相关功能
+    * PC端申请上线，线上安装失败
+    * 移动端申请测试
+* 与非页头改动需求---主站后台已设置为可配置
+#### 20180711
+* 主站新增资料下载频道和相关功能
+    * 移动端模板完善 
+#### 20180710
+* 例会
+* 主站新增资料下载频道和相关功能
+    * 测试修复[Issues](https://github.com/eefocus/deploy/milestone/40) 
+    * 移动端模板填充
+    * 主要模板：`\\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\eefocus\template\layout-document.phtml`
+    * 各个详情文件`..\usr\custom\module\document\template\front\`下的`article-m.phtml`、`acticle-detail-m`、以及`list-index-m`
 #### 20180709
 * 主站文章系统bug
 * 与非页头改动需求---已制作完毕，需要更新至各个分支
