@@ -3,7 +3,8 @@
 #### 2018/07/12
 * cirmall和D5的右侧边的二维码替换
   * 需要把要替换的图片资源更新到eehub上，以sourse为图片的标识引用
-  * <script src="http://www.eehub.cn/api/v1/js/qrcode?source=eefocus&title=<%= encodeURIComponent('关注电路设计技能') %>&desc=<%= encodeURIComponent('练成硬件高手的秘诀\\nQQ 群：575608632') %>"></script>
+  ``<script src="http://www.eehub.cn/api/v1/js/qrcode?source=eefocus&title=<%= encodeURIComponent('关注电路设计技能') %>&desc=<%= encodeURIComponent('练成硬件高手的秘诀\\nQQ 群：575608632') %>"></script>  ``
+* moore8修改http:// 和https:// 为  //  本地测试可以使用，但是测试环境因为是dev无法测试，，修改暂时放在master-zm下
 
 #### 2018/07/11
 * moore8课程编辑页无法像上一版一样自由拖动的bug
