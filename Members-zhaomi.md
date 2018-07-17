@@ -1,10 +1,23 @@
 **[>返回成员列表](Members)**
 
+#### 2018/07/17
+* 和后端协商行业活动上的问题，总结后提交到oe-wiki,并生成pdf给运营确认
+* 开始moore8移动端调整
+
+
+#### 2018/07/16
+* moore8遗留bug修改
+* cirmall换完二维码之后，苏总说有一个地方显示不对，但是我们经过测试，找不到不对的地方，需要找苏总问一下什么机子下，哪个页面才可以
+* 行业活动设计图上有一些需求问题需要整理和调整，总结了一下
+
+
+****
+
 #### 2018/07/12
 * cirmall和D5的右侧边的二维码替换
   * 需要把要替换的图片资源更新到eehub上，以sourse为图片的标识引用
   ``<script src="http://www.eehub.cn/api/v1/js/qrcode?source=eefocus&title=<%= encodeURIComponent('关注电路设计技能') %>&desc=<%= encodeURIComponent('练成硬件高手的秘诀\\nQQ 群：575608632') %>"></script>  ``
-* moore8修改http:// 和https:// 为  //  本地测试可以使用，但是测试环境因为是dev无法测试，，修改暂时放在master-zm下
+* moore8->view下修改http:// 和https:// 为  //  本地测试可以使用，但是测试环境因为是dev无法测试，，修改暂时放在master-zm下
 
 #### 2018/07/11
 * moore8课程编辑页无法像上一版一样自由拖动的bug
