@@ -1,7 +1,7 @@
 **[>返回成员列表](Members)**
 
 #### 2018/07/17
-* 和后端协商行业活动上的问题，总结后提交到oe-wiki,并生成pdf给运营确认
+* 和后端协商行业活动上的问题，总结后提交到oe-wiki,并生成[wiki改版需求确认文档](https://github.com/eefocus/oe/wiki/yl-new)给运营确认
 * 开始moore8移动端调整
 
 
