@@ -20,7 +20,7 @@ openhw | [master](/eefocus/openhw/tree/master) | 开源硬件社区 | Y | 基于
 DevOps | [master](/eefocus/DevOps/tree/master) | 一些运维脚本 | Y | 
  \- | [dev-env-based-on-docker](/eefocus/DevOps/tree/dev-env-based-on-docker) | 基于Docker的开发测试环境方案 | Y | 
 bom2buy | [master](/eefocus/bom2buy/tree/master) | 旧版的买芯片网站 | | 基于CI框架，可能仍在运行
-eefocus_seaerch | [master](/eefocus/eefocus_search/tree/master) | 与非全站搜索 | Y | 基于阿里云搜索和CI框架，整合各主要网站项目的资源
+eefocus_search | [master](/eefocus/eefocus_search/tree/master) | 与非全站搜索 | Y | 基于阿里云搜索和CI框架，整合各主要网站项目的资源
 sso | [master-sync-with-prod](/eefocus/sso/tree/master-sync-with-prod) | 单点登录 | Y | 基于SimpleSAMLphp二次开发，待升级
  \- | [idp](/eefocus/sso/tree/idp) | 供服务端升级用的分支 | | 
  \- | [ssp-client](/eefocus/sso/tree/ssp-client) | 供客户端升级用的分支 | | 
