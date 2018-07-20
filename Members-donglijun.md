@@ -21,6 +21,10 @@
 
 # Log Book
 
+#### 2018/07/20
+* 面试
+* `url.eefocus.com`适配HTTPS
+
 #### 2018/07/19
 * 简历筛选
 * `search.eefocus.com`适配HTTPS
