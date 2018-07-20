@@ -27,6 +27,7 @@
     * `url.eefocus.com`
     * `www.eehub.cn`
     * `openhw.org`
+    * Pi文章系统
 
 #### 2018/07/19
 * 简历筛选
