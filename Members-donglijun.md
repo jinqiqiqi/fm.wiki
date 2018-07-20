@@ -23,7 +23,9 @@
 
 #### 2018/07/20
 * 面试
-* `url.eefocus.com`适配HTTPS
+* 适配HTTPS
+    * `url.eefocus.com`
+    * `www.eehub.cn`
 
 #### 2018/07/19
 * 简历筛选
