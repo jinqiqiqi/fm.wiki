@@ -26,6 +26,7 @@
 * 适配HTTPS
     * `url.eefocus.com`
     * `www.eehub.cn`
+    * `openhw.org`
 
 #### 2018/07/19
 * 简历筛选
