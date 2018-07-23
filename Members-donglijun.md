@@ -21,6 +21,12 @@
 
 # Log Book
 
+#### 2018/07/23
+* 适配HTTPS
+    * 爱板网商城
+
+----
+
 #### 2018/07/20
 * 面试
 * 适配HTTPS
@@ -32,14 +38,16 @@
 
 #### 2018/07/19
 * 简历筛选
-* `search.eefocus.com`适配HTTPS
+* 适配HTTPS
+    * `search.eefocus.com`
 * 更新`与非快报`服务端接口
 
 #### 2018/07/18
 * 面试
 * 开启测试环境HTTPS
-* `www.datasheet5.com`适配HTTPS
-    * 主要集中在模板和主题文件中
+* 适配HTTPS
+    * `www.datasheet5.com`
+        * 主要集中在模板和主题文件中
 
 #### 2018/07/17
 * 部门例会
@@ -69,10 +77,11 @@
     * 完善设计文档
 * 简历筛选
 * 答复STM网站部署更新问题
-* `account.eefocus.com`适配HTTPS
-    * 主要更新了部分`theme`和`template`文件
-    * php代码有少量需要更新
-    * `var/config/host.php`需要更新
+* 适配HTTPS
+    * `account.eefocus.com`
+        * 主要更新了部分`theme`和`template`文件
+        * php代码有少量需要更新
+        * `var/config/host.php`需要更新
 
 ----
 
