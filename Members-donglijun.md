@@ -23,30 +23,30 @@
 
 #### 2018/07/23
 * 适配HTTPS
-    * 爱板网商城
+    * 爱板网商城：`eeboard-shop`分支
 
 ----
 
 #### 2018/07/20
 * 面试
 * 适配HTTPS
-    * `url.eefocus.com`
-    * `www.eehub.cn`
-    * `openhw.org`
-    * Pi文章系统
-    * 爱板网经验频道
+    * `url.eefocus.com`：`master`分支
+    * `www.eehub.cn`：`eehub2`分支
+    * `openhw.org`：`master`分支
+    * Pi文章系统：`article`分支
+    * 爱板网经验频道：`experience`分支
 
 #### 2018/07/19
 * 简历筛选
 * 适配HTTPS
-    * `search.eefocus.com`
+    * `search.eefocus.com`：`master`分支
 * 更新`与非快报`服务端接口
 
 #### 2018/07/18
 * 面试
 * 开启测试环境HTTPS
 * 适配HTTPS
-    * `www.datasheet5.com`
+    * `www.datasheet5.com`：`master-donglijun`分支
         * 主要集中在模板和主题文件中
 
 #### 2018/07/17
