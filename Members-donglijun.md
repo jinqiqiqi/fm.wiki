@@ -25,6 +25,7 @@
 * 适配HTTPS
     * 爱板网商城：`eeboard-shop`分支
     * 电路城：`master`分支
+    * 爱板网：`master`分支
 
 ----
 
