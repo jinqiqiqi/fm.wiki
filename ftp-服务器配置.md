@@ -2,6 +2,7 @@
 ```
 sudo apt-get update
 sudo apt-get install vsftpd
+```
 * 修改配置 /etc/vsftpd.conf
 ```
 write_enable=YES
