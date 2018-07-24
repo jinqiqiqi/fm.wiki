@@ -1,5 +1,9 @@
 
 **[>返回成员列表](Members)**
+## 2018/7/23
+*  请假
+*  整理问题[问题](https://github.com/eefocus/DevOps/wiki/UI-Design-Tutorial)
+***
 ## 2018/7/20
 *  每日一惠banner
 ## 2018/7/19
@@ -9,7 +13,6 @@
     *  英文文字排版
 *  凌力尔特社区8月份banner
     *  修改
-
 ***
 ## 2018/7/12
 *  ADI MEMS banner（100%）
