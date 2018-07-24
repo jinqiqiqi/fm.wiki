@@ -1,6 +1,12 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180723
+* 与非页头改动需求
+    * 制作了全站通用与非二维码js接口：`\\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\eefocus\asset\js\eefocusWXCode.js`
+    * 引入方式：`<script id="wxCodeScript" src="http://www.eefocus.com/asset/theme-eefocus/js/eefocusWXCode.js?v=2018-<?php echo time(); ?>&title=技术交流群&desc=添加小编微信，我们会将你拉到相应的技术讨论群&wxcode=code-eefocus&img_width=138&img_height=138" type="text/javascript"></script>`
+    * 首次放在了sso、search等进行测试，并通过测试
+***
 #### 20180720
 * 主站设计技巧栏目页优化---申请测试、已上线
 * 与非页头改动需求
