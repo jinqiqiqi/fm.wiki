@@ -2,7 +2,7 @@
 
 
 #### 2018/07/25
-* [morre8移动端projects](https://github.com/eefocus/oe/projects/3)
+* [morre8移动端projects](https://github.com/eefocus/oe/projects/3)  ,[同步更新wiki](https://github.com/eefocus/oe/wiki/master-mobile)
 
 #### 2018/07/24
 * moore8移动端首页完成
