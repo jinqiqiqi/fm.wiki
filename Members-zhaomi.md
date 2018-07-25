@@ -1,7 +1,12 @@
 **[>返回成员列表](Members)**
 
+
+#### 2018/07/25
+* [morre8移动端projects](https://github.com/eefocus/oe/projects/3)
+
 #### 2018/07/24
 * moore8移动端首页完成
+* morre8移动端课程详情页开始
 
 
 #### 2018/07/23
