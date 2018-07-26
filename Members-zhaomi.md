@@ -1,5 +1,9 @@
 **[>返回成员列表](Members)**
 
+#### 2018/07/26
+* morre8移动端课程详情页结束，发现设计稿上的疑问点还是挺多的，我整理了一份文档，准备本周提交一版给设计，希望她下周可以抽空统一修改确认一下。主要是数据获取的方式会改变，以及通用模板里的布局改变，以及一些交互的展示变化比较大，需要协商一下，基础的样式适配已经完成，但是还有需要打开新页面的几个模块（提问页面、评分页面、单个问题的回答列表页面、全部评分、全部问题），需要后端同学协助才能完成；
+*  [课程详情页issues](https://github.com/eefocus/oe/issues/915)
+
 
 #### 2018/07/25
 * [morre8移动端projects](https://github.com/eefocus/oe/projects/3)  ,[同步更新wiki](https://github.com/eefocus/oe/wiki/master-mobile)
