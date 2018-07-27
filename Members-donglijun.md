@@ -21,6 +21,10 @@
 
 # Log Book
 
+#### 2018/07/27
+* 适配HTTPS
+    * Bug fix
+
 #### 2018/07/26
 * 适配HTTPS
     * Bug fix
