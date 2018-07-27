@@ -24,6 +24,7 @@
     * [陈烨](Members-chenye)
     * [张佳惠](Members-zhangjiahui)
     * [范美琴](Members-fanmeiqin)
+    * [刘雨晨](Members-liuyuchen)
 * 运维
     * [徐晓诗](Members-xuxiaoshi)
     * [卢朋](Members-lupeng)
