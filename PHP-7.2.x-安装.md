@@ -89,7 +89,7 @@ make
 make install
 
 # 安装memcached
-git clone https://github.com/php-memcached-dev/php-memcached memcached
+git clone git@github.com:php-memcached-dev/php-memcached memcached
 cd memcached/
 git checkout php7
 /usr/local/php-7.2.4/bin/phpize
@@ -98,7 +98,7 @@ make
 make install
 
 # memcache
-git clone https://github.com/websupport-sk/pecl-memcache memcache
+git clone git@github.com:websupport-sk/pecl-memcache memcache
 cd memcache
 /usr/local/php-7.2.4/bin/phpize
 ./configure --with-php-config=/usr/local/php-7.2.4/bin/php-config
