@@ -1,6 +1,27 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180727
+* 与非页头改动需求之 __爱板经验频道__
+    * primary测试代码在`\\192.168.0.21`下，experience测试代码在`\\192.168.0.60`下 
+    * `\\192.168.0.60\public\jingyan.eeboard.com\www\eeboard\views\common`下新建头部通用文件`_top-bar.php`
+* 与非页头改动需求之 __爱板论坛__
+    * `..\bbs\template\eeb_style\common\header.htm` && `header_new.htm` 
+#### 20180726
+* [主站及全站通用头部持续优化](https://github.com/eefocus/deploy/projects/8)
+#### 20180725
+* 与非页头改动需求之 __爱板__
+    * 首页：`..\wp-content\themes\eeboard\header_h.php`
+    * `eeb_login.php`修改登录注册模块与主站保持一致，但是没有用户头像，引入了一张默认头像
+    * 解决社区论坛样式冲突及其他问题[社区论坛 #2031](https://github.com/eefocus/deploy/issues/2031)
+#### 20180724
+* 例会
+* 与非页头改动需求之 __主站社区+社区论坛__
+    * 由于各个社区都有单独的一个`../template/layout-front.phtml`，修改头部内容需要各个单独处理，所以在theme下建立了通用头部文件`../theme/commons/top-bar.phtml`，删除多余代码
+    * 更新了登录注册`system-user-bar`，路径：`..\usr\custom\module\system\template\block\user-bar.phtml`
+    * 社区主题引用：microchip.eefocus.com -> `atmel`，www.stmcu.org -> `stm_new`，adi.eefocus.com -> `adi`，analog.eefocus.com -> `default_community`
+    * 论坛也是类似于社区，将他们单独拎出来`..\www\module\forum\template\commons\top-bar-forum.phtml`
+    * 各个论坛引入通用头部：`<!--{eval include '/opt/vhosts/sns.eefocus.com/release/www/module/forum/template/commons/top-bar-forum.phtml';}-->`
 #### 20180723
 * 与非页头改动需求
     * 制作了全站通用与非二维码js接口：`\\192.168.0.31\vhosts\www.eefocus.com\release\usr\theme\eefocus\asset\js\eefocusWXCode.js`
