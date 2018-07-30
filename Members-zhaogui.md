@@ -1,5 +1,17 @@
 
 **[>返回成员列表](Members)**
+## 2018/7/27
+*   Mathworks 大连 线下活动
+## 2018/7/26
+*  Cypress直播banner
+    *  预约直播已经完成，根据运营反馈需要修改，还没有预留空时间修改
+## 2018/7/25
+*  RF社区 7月26日edm banner
+*  2018NI射频全国巡回研讨会banner修改
+## 2018/7/24
+*  2018NI射频全国巡回研讨会banner
+    *  和运营沟通了再文案部分并且提供优化方案
+***
 ## 2018/7/23
 *  请假
 *  整理问题[问题](https://github.com/eefocus/DevOps/wiki/UI-Design-Tutorial)
