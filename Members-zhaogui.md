@@ -1,5 +1,10 @@
 
 **[>返回成员列表](Members)**
+## 2018/7/30
+*   Cypress直播EDM（100%）
+*   Cypress直播banner因排期还未修改
+*   banner 整理后的安排[整理后](https://github.com/eefocus/DevOps/wiki/UI-Design-Tutorial)
+***
 ## 2018/7/27
 *   Mathworks 大连 线下活动
 ## 2018/7/26
