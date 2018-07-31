@@ -14,6 +14,7 @@ jenkins addr.: http://192.168.0.196:8080/
 
 ## 2018-07-27
 * 解决线上search 项目响应慢的问题
+* 线上search 项目升级到php7
 * ci测试环境bug fix
 ## 2018-07-26
 * ci测试环境bug fix
