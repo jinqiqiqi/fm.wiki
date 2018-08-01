@@ -5,7 +5,8 @@
 * 线上cirmall修复
 * 研究并导出sendy数据
   * 在82里有/data/select_file/mail_open.sh 脚本，修改脚本内的开始和结束日期，运行，输入选项和appid。
-* 研究并导入罗姆论坛数据
+* 研究并导入罗姆论坛用户数据
+  * https://github.com/eefocus/DevOps/wiki/%E7%94%A8%E6%88%B7%E5%AF%BC%E5%85%A5
 
 #### 2018/07/16 一周
 * 日常运维
