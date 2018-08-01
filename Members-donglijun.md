@@ -21,6 +21,18 @@
 
 # Log Book
 
+#### 2018/08/01
+* 简历筛选
+* 适配HTTPS
+    * Bug fix
+* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+    * 发布新版本
+
+#### 2018/07/31
+* 简历筛选
+* 适配HTTPS
+    * Bug fix
+
 #### 2018/07/30
 * 简历筛选
 * 面试
