@@ -27,6 +27,9 @@
     * Bug fix
 * [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
     * 发布新版本
+* 开启兖州人网站
+    * 去掉首页里的论坛内容
+    * 所有到论坛的访问404
 
 #### 2018/07/31
 * 简历筛选
