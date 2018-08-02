@@ -21,6 +21,11 @@
 
 # Log Book
 
+#### 2018/08/02
+* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+    * 微信公众平台认证
+    * 缺少互联网新闻资质，需要改名
+
 #### 2018/08/01
 * 简历筛选
 * 适配HTTPS
