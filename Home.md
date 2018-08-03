@@ -29,7 +29,7 @@
 * [Git Repositories](Git-Repositories)
 
 # 前端
-* 常用规范文档
+* [[常用规范文档]]
 
 
 
