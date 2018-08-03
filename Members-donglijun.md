@@ -62,7 +62,7 @@
 * 简历筛选
 * 三网合一继续讨论
 * 适配HTTPS
-    * 与非主站：`community`分支
+    * 与非主站：`community-donglijun`分支
 
 #### 2018/07/24
 * 简历筛选
