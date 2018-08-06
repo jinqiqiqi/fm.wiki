@@ -1,5 +1,9 @@
 
 **[>返回成员列表](Members)**
+## 2018/8/04
+*   凌力尔特社区9月份banner制作
+*   Cypress直播banner（预计）
+    *  正在直播版本
 ## 2018/8/02~03
 *   关于盗版软件不能破解的原因调研
     *  Adobe Acrobat Reader DC 和 福昕阅读
