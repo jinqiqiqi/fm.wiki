@@ -16,6 +16,7 @@ jenkins addr.: http://192.168.0.196:8080/
 * CI环境解决bug
 ## 2018-08-02
 * CI 环境解决bug
+* 调研 https://www.hackster.io/
 ## 2018-08-01
 * CI 环境部署gg.eefocus.com
 ## 2018-07-31
