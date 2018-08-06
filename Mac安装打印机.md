@@ -58,7 +58,7 @@
 * 然后在软件里的Account部分添加一个新用户和密码。
 * 进入路由器界面配置本机静态ip 添加端口转发 21到21 ip是本机的ip
 * 进入192.168.0.65 添加扫描用户，类型ftp，账号密码是刚刚在FTP软件里设置的账号密码。
-![image](https://user-images.githubusercontent.com/23627346/43701956-fd8308e6-990c-11e8-8e61-70013f637f93.png)
+![image](https://user-images.githubusercontent.com/23627346/43702223-f8544924-990d-11e8-8a11-393dcf0e45ca.png)
 ![image](https://user-images.githubusercontent.com/23627346/43701970-0e54f2a6-990d-11e8-950a-0a8e0e8068db.png)
 ![image](https://user-images.githubusercontent.com/23627346/43702006-2fa5518a-990d-11e8-9d82-69678b7b8a1c.png)
 * 注意：这时候打印机端的路径配置需要设置成 / 。这样文件才能顺利地扫描进在FTP软件里设定的文件夹下。
