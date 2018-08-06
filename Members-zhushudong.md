@@ -6,6 +6,7 @@
 
 [Docker CI测试进度和计划](https://github.com/eefocus/DevOps/projects/7)
 
+[CI 环境问题清单](https://github.com/eefocus/DevOps/issues/assigned/zhuhank)
 jenkins addr.: http://192.168.0.196:8080/
 # 日报
 
