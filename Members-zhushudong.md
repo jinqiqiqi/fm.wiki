@@ -14,6 +14,7 @@ jenkins addr.: http://192.168.0.196:8080/
 
 ## 2018-08-03
 * CI环境解决bug
+* CI环境适配线上最新代码分支  
 ## 2018-08-02
 * CI 环境解决bug
 * 调研 https://www.hackster.io/
