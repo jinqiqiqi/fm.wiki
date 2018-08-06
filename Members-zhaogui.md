@@ -1,5 +1,19 @@
 
 **[>返回成员列表](Members)**
+## 2018/8/02~03
+*   关于盗版软件不能破解的原因调研
+    *  Adobe Acrobat Reader DC 和 福昕阅读
+*   Adobe Animate CC 2018
+    *  MAC OS系统遇到的问题
+    *  Windows 系统遇到的问题
+*   凌力尔特社区9月份banner制作
+## 2018/8/01
+*   英飞凌商业项目banner
+    *  14个
+## 2018/7/31
+*   摩尔吧课程 banner-野火带你零死角玩转STM32 
+*   2018NI射频全国巡回研讨会banner制作
+    *  运营沟通新增尺寸
 ## 2018/7/30
 *   Cypress直播EDM（100%）
 *   Cypress直播banner因排期还未修改
