@@ -4,7 +4,7 @@
 + **并且测试环境已经验证了所有处于resolved状态的issue**
 - **线上确认爱板网相关评论，相关经验最多显示5条**
 - **测试环境测试npi静态模板，主要包含各浏览器兼容性测试以及视频用哪种代码格式比较通用**
-  *目前发现如果使用js或者iframe的视频嵌入代码比较通用，html或者embed的视频嵌入代码在firefox上显示有个兼容性bug：https://github.com/eefocus/eefocus/issues/110*
+  * 目前发现如果使用js或者iframe的视频嵌入代码比较通用，html或者embed的视频嵌入代码在firefox上显示有个兼容性bug：https://github.com/eefocus/eefocus/issues/110*
    
 
 #### 2018/8/08
