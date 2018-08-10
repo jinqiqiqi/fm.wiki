@@ -1,6 +1,13 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+
+#### 20180810
+* 注册流程优化
+* 凌力尔特社区9月份banner制作 --- 添加着陆页
+#### 20180809
+* 注册流程优化
+    * `..\usr\custom\module\user\template\front\register-index.phtml` 
 #### 20180808
 * 爱板网评论区修改意见 --- 测试修复，已上线
     * [爱板资讯正文评论区改版及布局整理Wiki](https://github.com/eefocus/eeboard/wiki/%E7%88%B1%E6%9D%BF%E8%B5%84%E8%AE%AF%E6%AD%A3%E6%96%87%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%94%B9%E7%89%88%E5%8F%8A%E5%B8%83%E5%B1%80%E6%95%B4%E7%90%86)
