@@ -21,6 +21,11 @@
 
 # Log Book
 
+#### 2018/08/13
+* 部门例会
+* 适配HTTPS
+    * 摩尔吧：`master-donglijun`分支
+
 #### 2018/08/10
 * [与非网资讯](https://github.com/eefocus/wx-eefocus-express)微信小程序
     * 增加`专栏`
