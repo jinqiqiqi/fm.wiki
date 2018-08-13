@@ -21,6 +21,10 @@
 
 # Log Book
 
+#### 2018/08/10
+* [与非网资讯](https://github.com/eefocus/wx-eefocus-express)微信小程序
+    * 增加`专栏`
+
 #### 2018/08/09
 * 新办公室审标/定标讨论
 
