@@ -1,4 +1,16 @@
 **[>返回成员列表](Members)**
+***
+### check list快速链接
+* [注册有礼](https://github.com/eefocus/deploy/issues/2058)
+* [NPI](https://github.com/eefocus/deploy/issues/2043)
+* [ST 托管项目](https://github.com/eefocus/stmcu-com-cn/issues/23)
+* [摩尔吧套餐课程](https://github.com/eefocus/oe/issues/903)
+* [摩尔吧改版-发布课程](https://github.com/eefocus/oe/issues/895)
+* [摩尔吧改版-课程详情](https://github.com/eefocus/oe/issues/896)
+* [主站资料下载-PC端](https://github.com/eefocus/deploy/issues/2000)
+* [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
+* [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
+***
 #### 2018/08/10
 * 摩尔吧
     * 套餐模板，复测bug，已上线，线上模板样式已确认ok，购买流程待运营确认，移动端漏做
