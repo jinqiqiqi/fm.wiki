@@ -18,6 +18,8 @@ userid:3470578
 | 社区-analog论坛 | http://analog.eefocus.com/module/forum/forum.php | 管理员账号前台登陆进入 |
 | 社区-rf | --- | http://rf.eefocus.com/admin |
 | 社区-rf论坛 | http://rf.eefocus.com/module/forum/forum.php | 管理员账号前台登陆进入 |
+| 社区-rohm | --- | http://rohm.eefocus.com/admin |
+| 社区-rohm论坛 | http://rohm.eefocus.com/module/forum/forum.php | 管理员账号前台登陆进入 |
 | 社区-infineonic | --- | http://www.infineonic.org/admin |
 | 社区-infineonic论坛 | http://www.infineonic.org/module/forum/forum.php | 管理员账号前台登陆进入 |
 | 社区-microchip | --- | http://microchip.eefocus.com/admin |
