@@ -11,6 +11,11 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/08/17
+* 摩尔吧改版
+    * 遗留的bug以及一些优化问题
+* 各社区注册内容修改
+    * 各个社区注册第二步内容修改
 #### 2018/08/16
 * 摩尔吧注册抽奖活动
     * 写测试用例
