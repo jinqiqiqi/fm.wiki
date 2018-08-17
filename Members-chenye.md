@@ -1,6 +1,7 @@
 **[>返回成员列表](Members)**
 ***
 ### check list快速链接
+* [摩尔吧抽奖活动](https://github.com/eefocus/oe/issues/965)
 * [注册有礼](https://github.com/eefocus/deploy/issues/2058)
 * [NPI](https://github.com/eefocus/deploy/issues/2043)
 * [ST 托管项目](https://github.com/eefocus/stmcu-com-cn/issues/23)
