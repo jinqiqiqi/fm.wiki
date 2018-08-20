@@ -12,6 +12,14 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/08/20
+* SSO iframe 检查 优化
+    * 已上线，线上确认ok，涉及到优化的站有eeboard,moore8,jsedu，此三个站未登录情况下，sso不再返回整个页面，改为“not authed”
+* 摩尔吧问题优化
+    * 已上线，线上确认ok
+* 例会
+* 零散的bug分配给对应开发
+***
 #### 2018/08/17
 * 摩尔吧改版
     * 遗留的bug以及一些优化问题，测试环境ok，待周一上线
