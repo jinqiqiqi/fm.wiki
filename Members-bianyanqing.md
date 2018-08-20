@@ -18,7 +18,7 @@
 * 摩尔吧移动端调整
 
 #### 2018/08/14 周二
-* [摩尔吧套餐模板移动端]100% 【已确认】9(https://pro.modao.cc/app/k8wYyHljQi6VlfkcxUt0OifC5mRfLKU)
+* [摩尔吧套餐模板移动端](https://pro.modao.cc/app/k8wYyHljQi6VlfkcxUt0OifC5mRfLKU)100% 【已确认】
 
 #### 2018/08/13 周一
 * 例会
