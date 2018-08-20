@@ -24,6 +24,13 @@
 #### 2018/08/18
 * 简历筛选
 * 部门例会
+* stmcu.com.cn托管项目电话会议
+* HTTPS适配第二阶段，待测试
+    * datasheet5.com
+    * account.eefocus.com
+    * search.eefocus.com
+    * cirmall.com
+    * eehub.cn
 
 ----
 
@@ -49,6 +56,8 @@
 * 部门例会
 * 适配HTTPS
     * 摩尔吧：`master-donglijun`分支
+
+----
 
 #### 2018/08/10
 * [与非网资讯](https://github.com/eefocus/wx-eefocus-express)微信小程序
