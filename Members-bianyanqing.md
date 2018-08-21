@@ -4,7 +4,7 @@
 
 
 #### 2018/08/14 周二
-* [TE 工业博览会](https://pro.modao.cc/app/k8wYyHljQi6VlfkcxUt0OifC5mRfLKU)状态页面设计 100% 【已确认】
+* [TE 工业博览会](https://pro.modao.cc/app/OdtaXV3tcWv443PgIxM6DE6QSGBt165)状态页面设计 100% 【已确认】
 * 沟通并上传至墨刀整理需求
 
 #### 2018/08/20 周一
