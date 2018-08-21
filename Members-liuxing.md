@@ -2,6 +2,15 @@
 
 # Log Book
 
+#### 2018-08-21(Wed)
+* 修复deploy issue #2083 No.2 及移动端bug ;
+* ionic空白项目添加provider、interface及粗结构搭建 ;
+* 
+
+#### 2018-08-21(Tue)
+* 修复deploy issue #2083 并提交测试申请 ;
+* 配置ionic开发环境并新建ionic空白项目 ;
+
 #### 2018-08-20(Mon)
 * 参与周例会 ;
 * 修复deploy的 issue-#2083 已提交到article-issues-zm分支并发布到测试环境，明天自测过后发邮件申请测试的同事来测试 ;
