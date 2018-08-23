@@ -2,10 +2,13 @@
 
 # Log Book
 
-#### 2018-08-21(Wed)
-* 修复deploy issue #2083 No.2 及移动端bug ;
-* ionic空白项目添加provider、interface及粗结构搭建 ;
+#### 2018-08-22(Thu)
+* 封装angular http模块，提供一个新http-service的模块 ;
 * 
+
+#### 2018-08-21(Wed)
+* 修复deploy 移动端bug #2085 ;
+* ionic空白项目添加provider、interface及粗结构搭建 ;
 
 #### 2018-08-21(Tue)
 * 修复deploy issue #2083 并提交测试申请 ;
