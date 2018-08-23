@@ -75,7 +75,7 @@
 ----
 
 #### 2018/08/10
-* [与非网资讯](https://github.com/eefocus/wx-eefocus-express)微信小程序
+* [与非网资讯](/eefocus/wx-eefocus-express)微信小程序
     * 增加`专栏`
 
 #### 2018/08/09
@@ -106,7 +106,7 @@
     * 合并代码测试
 
 #### 2018/08/02
-* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+* [与非快报](/eefocus/wx-eefocus-express)微信小程序
     * 微信公众平台认证
     * 缺少互联网新闻资质，需要改名
 * 简历筛选
@@ -115,7 +115,7 @@
 * 简历筛选
 * 适配HTTPS
     * Bug fix
-* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+* [与非快报](/eefocus/wx-eefocus-express)微信小程序
     * 发布新版本
 * 开启兖州人网站
     * 去掉首页里的论坛内容
@@ -211,7 +211,7 @@
     * OpenX产生广告代码的方式也有问题，使用了`document.write`方式，容易阻塞页面
 
 #### 2018/07/09
-* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+* [与非快报](/eefocus/wx-eefocus-express)微信小程序
     * 完善设计文档
 * 简历筛选
 * 答复STM网站部署更新问题
@@ -224,7 +224,7 @@
 ----
 
 #### 2018/07/06
-* [与非快报](https://github.com/eefocus/wx-eefocus-express)微信小程序
+* [与非快报](/eefocus/wx-eefocus-express)微信小程序
     * 完善功能
     * 提交第一个正式版本审核
 
@@ -232,7 +232,7 @@
 * 摩尔吧新需求讨论
 * STM托管讨论会
 * 摩尔吧改版测试总结讨论
-* [与非快报](https://github.com/eefocus/wx-eefocus-express/wiki)微信小程序调试
+* [与非快报](/eefocus/wx-eefocus-express/wiki)微信小程序调试
 * 简历筛选
 
 #### 2018/07/04
