@@ -1,9 +1,21 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180824
+* TE工博会活动页面设计 --- 申请测试、测试修复、移动端制作
+#### 20180823
+* TE工博会活动页面设计 --- PC端制作
+#### 20180822
+* TE工博会活动页面设计 --- PC端制作
+#### 20180821
+* TE工博会活动页面设计
+    * 开发环境url：`http://www.eefocus.com/activity/teConnectivity/ciif`
+    * 线上环境url：`http://www.eefocus.com/te_connectivity/ciif`
+* 爱板商城微信支付 + logo跳转问题 --- 已上线
 #### 20180820
 * 例会
 * 爱板商城微信支付 --- 需求更改
+* 查看并关注[开发环境适配HTTPS #67](https://github.com/eefocus/DevOps/issues/67)
 ***
 #### 20180817
 * 罗姆社区排版细节修改 --- PC、移动new字样调节
