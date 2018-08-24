@@ -1,6 +1,7 @@
 Repository | Branch | Site | Alive | Memo
 --- | --- | --- | --- | ---
-eefcdn-com | [master](/eefocus/eefcdn-com/tree/master) | 与非静态资源 | 
+operation-platform | [master](/eefocus/operation-platform/tree/master) | 新运营平台 | Y | 
+eefcdn-com | [master](/eefocus/eefcdn-com/tree/master) | 与非静态资源 | Y | 
 wx-eefocus-express | [master](/eefocus/wx-eefocus-express/tree/master) | 与非快报 | Y | 看与非新闻的微信小程序
 oe | [master](/eefocus/oe/tree/master) | 摩尔吧 | Y | 
 deploy | [article](/eefocus/deploy/tree/article) | 文章系统 | Y | 
