@@ -2,9 +2,13 @@
 
 # Log Book
 
+#### 2018-08-23(Fri)
+* 引入eefocus登录页 ;
+* 
+
 #### 2018-08-22(Thu)
 * 封装angular http模块，提供一个新http-service的模块 ;
-* 
+* 完善dev、本地和生产环境区分的结构 ;
 
 #### 2018-08-21(Wed)
 * 修复deploy 移动端bug #2085 ;
