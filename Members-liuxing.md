@@ -2,9 +2,12 @@
 
 # Log Book
 
+#### 2018-08-27(Mon)
+* 解决eefocus登录页跳转跨域问题 ;
+
 #### 2018-08-23(Fri)
 * 引入eefocus登录页 ;
-* 
+* 基本框架已搭建完成 ;
 
 #### 2018-08-22(Thu)
 * 封装angular http模块，提供一个新http-service的模块 ;
