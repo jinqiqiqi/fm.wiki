@@ -8,6 +8,7 @@
 * TE工博会活动页面设计 --- PC端制作
 #### 20180822
 * TE工博会活动页面设计 --- PC端制作
+* 参加设计分享学习理论篇（2）
 #### 20180821
 * TE工博会活动页面设计
     * 开发环境url：`http://www.eefocus.com/activity/teConnectivity/ciif`
