@@ -27,7 +27,7 @@
     * [刘雨晨](Members-liuyuchen)
 * 运维
     * [徐晓诗](Members-xuxiaoshi)
-
+    * [袁帅](Members-yuanshuai)
 [Leaving Office Members](Leaving-Office-Members)
 
 ## 座位
