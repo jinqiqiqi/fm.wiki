@@ -13,3 +13,8 @@
 ###### !/bin/bash  
 /pub/scripts/freescale-bbs/ftp.sh /pub/scripts/freescale-bbs/context/ eefocus/context eefocus_context_`date -d '-1 day' +%Y%m%d`.txt ftp1.freescale.com eefocus ")8Gl6v%0k"  
  /pub/scripts/freescale-bbs/ftp.sh /pub/scripts/freescale-bbs/topic/ eefocus/topic_total eefocus_topic_total_`date -d '-1 day' +%Y%m%d`.txt ftp1.freescale.com eefocus ")8Gl6v%0k"  
+
+## 每月freescale月报邮件
+* 在 61.155.217.120 上
+* /usr/local/script/bbs_freescale.sh
+* 可以在这个文件里添加收件人
