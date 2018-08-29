@@ -12,7 +12,11 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
-#### 2018/08/27
+#### 2018/08/29
+* 线上各站bug统计
+* TE工博会
+    * 线上测试，目前ok，除了运营暂未给到的文档
+#### 2018/08/28
 * https适配第二阶段
     * 开始测试D5
 * 硬来改版讨论会
