@@ -13,6 +13,8 @@
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
 #### 2018/08/30
+* 爱板网首页友情链接的显示问题
+    * 样式问题，已上线，线上确认ok
 * eehub前端功能迁移
     * 目前线上 accout，主站，主站文章，爱板，爱板经验，电路城，D5，所有页面右侧的二维码来源均指向 eefcdn，确认ok
     * 其余：sso，search，社区，各站论坛，cndzz，jsedu，moore8等网站都未引用该二维码
