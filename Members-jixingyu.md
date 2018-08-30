@@ -6,8 +6,13 @@
 
 # Log Book
 
+#### 2018/8/30
+* 爱板论坛头像问题
+    * uc_server/avatar.php => getavatar.php
+
+
 #### 2018/8/29
-* 爱板商城插件头像不显示
+* 爱板论坛插件头像不显示
 * Moore8测试bug修改
 * Moore8后台无法视频无法上传问题：https
 
