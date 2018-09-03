@@ -12,6 +12,10 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/03
+* 摩尔吧课程套餐移动端
+    * 已上线，线上测试ok
+***
 #### 2018/08/31
 * https适配第二阶段
     * 测试完D5，bug提交在git
