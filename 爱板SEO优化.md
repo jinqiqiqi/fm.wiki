@@ -8,6 +8,8 @@
 2. sitemap：聚合链接提供给搜索引擎。目前状态：稳定运行。
 ![image](https://user-images.githubusercontent.com/23627346/44895374-a7c70280-ad26-11e8-91da-ac37b297497b.png)
 ### 百度抓取
+* 经统计，八月共发表约1100篇文章。
+* 其中
 
 ## 可改进的方向
 ### SEO方面
