@@ -19,6 +19,12 @@
 
 # Log Book
 
+#### 2018/09/04
+* 三网合一讨论会
+* HTTPS适配第二阶段，修复bug
+    * datasheet5
+    * cirmall
+
 #### 2018/09/03
 * 部门例会
 * HTTPS适配第二阶段，修复bug
