@@ -1,9 +1,15 @@
 **[>返回成员列表](Members)**
 
+
+#### 2018/09/6
+* moore8行业活动 -- 活动简介 [切图与布局](https://github.com/eefocus/oe/projects/2) 
+* 全站的eehub迁移 [oe]
+
+
 #### 2018/09/5
 * 全站的eehub迁移
-  * 替换原有的jiathis  [**oe和爱板相关**]
-* moore8行业活动 -- 活动简介 [切图与布局](https://github.com/eefocus/oe/projects/2) 
+  * 替换原有的jiathis  **爱板、论坛，sso 相关**    [除oe未修改，其它均已上线]
+* 修改商城的后台bug [已上线]
 
 
 #### 2018/09/4
