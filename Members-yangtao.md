@@ -1,6 +1,18 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180905
+* [NI页面](http://www.eefocus.com/activity/NiTec)制作需求 --- 新增抽奖环节
+#### 20180904
+* 爱板seo问题修复 
+    * 论坛首页tdk: `header_common.htm` ，进入管理员后台设置：`http://www.eeboard.com/bbs/admin.php`
+    * 编辑专题：`http://www.eeboard.com/bbs/portal.php?mod=portalcp&ac=topic&topicid=2`
+    * `{if empty($nobbname)},$_G['setting']['bbname']{/if}`
+#### 20180903
+* 例会
+* 摩尔吧套餐模板移动端制作 --- 上线
+* ADI直播edm制作 --- 申请测试
+***
 #### 20180831
 * 摩尔吧套餐模板移动端制作 --- 测试修复
 * 摩尔吧版权声明部分文字更新
