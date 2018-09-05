@@ -6,6 +6,11 @@
 
 # Log Book
 
+#### 2018/9/5
+* 特惠商品添加排序
+    * 原特惠商品字段保存在商品表中，无法排序
+* [Moore8移动端接口](https://github.com/eefocus/oe/wiki/api-mobile_api)
+
 #### 2018/9/4
 * 爱板商城后台优化提交测试
 * Moore8移动端设计图问题讨论
