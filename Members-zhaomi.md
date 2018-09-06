@@ -1,10 +1,12 @@
 **[>返回成员列表](Members)**
 
+#### 2018/09/7
+
 
 #### 2018/09/6
 * moore8行业活动 -- 活动简介 [切图与布局](https://github.com/eefocus/oe/projects/2) 
-* 全站的eehub迁移 [oe]
-
+* 全站的eehub迁移 [oe上线]
+* 全站https适配 -- 之百度资源适配
 
 #### 2018/09/5
 * 全站的eehub迁移
