@@ -21,7 +21,8 @@
 
 #### 2018/09/06
 * HTTPS适配第二阶段，修复bug
-    * cirmall
+    * cirmall - `master-donglijun`
+    * sso - `master-donglijun`
 * 运营平台权限设计讨论会
 
 #### 2018/09/05
