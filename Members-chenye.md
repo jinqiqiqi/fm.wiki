@@ -12,7 +12,13 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/05
+* eehub前端迁移
+    * 主站，文章，社区，爱板，商城，经验，爱板论坛，cirmall，cirmall论坛，D5，search，sso，测试ok，已上线，确认ok
+    * 目前还剩摩尔吧
 #### 2018/09/04
+* eehub前端迁移
+    * 初步测试D5，cirmall，主站，bug已提交
 * 爱板seo问题修复
     * 需求3已经上线，确认ok
 * 线上表单导出问题修改
