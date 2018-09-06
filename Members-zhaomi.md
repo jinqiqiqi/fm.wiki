@@ -4,6 +4,7 @@
 
 
 #### 2018/09/6
+* 三网合并讲座第三弹
 * moore8行业活动 -- 活动简介 [切图与布局](https://github.com/eefocus/oe/projects/2) 
 * 全站的eehub迁移 [oe上线]
 * 全站https适配 -- 之百度资源适配
