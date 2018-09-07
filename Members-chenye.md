@@ -12,6 +12,12 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/07
+#### 2018/09/06
+* https适配
+    * cirmall测试
+* gg广告异步加载
+    * 测了D5和cirmall，bug已提交
 #### 2018/09/05
 * eehub前端迁移
     * 主站，文章，社区，爱板，商城，经验，爱板论坛，cirmall，cirmall论坛，D5，search，sso，测试ok，已上线，确认ok
