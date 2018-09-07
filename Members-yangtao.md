@@ -2,15 +2,15 @@
 
 # Log Book
 #### 20180907
-* TE工博会活动页面设计 --- 已上线
-* NI页面制作需求 --- 已上线
+* [TE工博会活动页面设计](http://www.eefocus.com/te_connectivity/ciif) --- 已上线
+* [NI页面](http://www.eefocus.com/activity/NiTec)制作需求 --- 已上线
 
 #### 20180906
-* [NI页面](http://www.eefocus.com/activity/NiTec)制作需求 --- 制作完成、申请测试
+* NI页面制作需求 --- 制作完成、申请测试
 * TE工博会活动页面设计 --- 需求更改
 * 参加朱澍东的运营后台权限设计讨论
 #### 20180905
-* [NI页面](http://www.eefocus.com/activity/NiTec)制作需求 --- 新增抽奖环节
+* NI页面制作需求 --- 新增抽奖环节
 #### 20180904
 * 爱板seo问题修复 
     * 论坛首页tdk: `header_common.htm` ，进入管理员后台设置：`http://www.eeboard.com/bbs/admin.php`
