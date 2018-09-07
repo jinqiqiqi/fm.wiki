@@ -13,6 +13,8 @@
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
 #### 2018/09/07
+* NXP前台视频上传功能去除
+    * 线上已经确认此功能隐藏，且相关页面无法再打开
 #### 2018/09/06
 * https适配
     * cirmall测试
