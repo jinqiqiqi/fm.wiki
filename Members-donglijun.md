@@ -19,6 +19,11 @@
 
 # Log Book
 
+#### 2018/09/07
+* HTTPS适配第二阶段，修复bug
+    * cirmall - `master-donglijun`
+* 运维工作安排
+
 #### 2018/09/06
 * HTTPS适配第二阶段，修复bug
     * cirmall - `master-donglijun`
