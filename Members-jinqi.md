@@ -1,5 +1,19 @@
 **[>返回成员列表](Members)**
 
+### 2018-09-10
+* 192.168.0.140服务器负载高问题查看中
+    * 改动与尝试：
+        * 启用php-fpm慢日志（之前没有开启）;
+        * 尝试加大pm.max_children, pm.start_servers等值，但是修改后服务器负载直冲60~70,放弃;
+        * 停用/usr/local/script/check_httpd-new.sh脚本，它会让fpm无故重启，已经改用Supervisord监控fpm;
+        * 停用SWAP，调整部分Kernel参数
+        * 开启fpm的status页面，供调试参考
+    * 发现：
+        * vmstat 结果发现cs与in值偏高，暂时没有深入追查引起偏高的具体原因
+        * netstat 统计发现TIME_WAIT状态的连接明显高于其他状态连接
+        
+
+------------
 
 
 ### 2018-09-07
