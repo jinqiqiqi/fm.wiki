@@ -12,6 +12,12 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/10
+* 摩尔吧后台课程导出部分课程主题缺失
+    * 标题中含特殊字符无法导出，修改已上线，确认ok
+* 电路城论坛数据导出丢失
+    * 历史遗留，导出数据缺少，目前线上已经ok
+***
 #### 2018/09/07
 * 网站HTTPS适配
     * 此次修改：统计(api.js)/百度站长(push.js)/底部公安备案（govicon.js）
