@@ -28,7 +28,8 @@
   * eefocus.com 是原有域名，一下命令代表将 *.cirmall.com 和 cirmall.com 加到原有域名证书下。根域名不能忘。
   * 注意！需要将所有域名都列出，这个命令会提示你正在添加或删除哪些域名。
 ```
-      /usr/local/script/ssl/certbot-auto certonly --cert-name eefocus.com  --expand  -d *.cirmall.com,*.cndzz.com,*.datasheet5.com,*.ecbcamp.com,*.eeboard.com,*.eefocus.com,*.eehub.cn,*.infineonic.org,*.moore8.com,*.nxpic.org,*.openhw.com,*.openhw.org,*.semidata.info,*.stepfpga.com,*.stmcu.org,*.yanzhouren.org,cirmall.com,cndzz.com,datasheet5.com,ecbcamp.com,eeboard.com,eefocus.com,eehub.cn,infineonic.org,moore8.com,nxpic.org,openhw.com,openhw.org,semidata.info,stepfpga.com,stmcu.org,yanzhouren.org,eefcdn.com,*.eefcdn.com,stmcu.org.cn,*stmcu.org.cn,global.stats.eefocus.com --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
+      /usr/local/script/ssl/certbot-auto certonly --cert-name eefocus.com  --expand  -d *.cirmall.com,*.cndzz.com,*.datasheet5.com,*.ecbcamp.com,*.eeboard.com,*.eefocus.com,*.eehub.cn,*.moore8.com,*.openhw.com,*.semidata.info,*.stepfpga.com,cirmall.com,cndzz.com,datasheet5.com,ecbcamp.com,eeboard.com,eefocus.com,eehub.cn,moore8.com,openhw.com,semidata.info,stepfpga.com,eefcdn.com,*.eefcdn.com,stmcu.org.cn,*.stmcu.org.cn,global.stats.eefocus.com --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory
+
 ```
   * 到dnspod里添加记录，做dns认证。参见前面一部分。
   * 将旧证书备份，将新证书放入指定目录。参见入口cron
