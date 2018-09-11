@@ -19,6 +19,10 @@
 
 # Log Book
 
+#### 2018/09/11
+* HTTPS适配第二阶段
+    * 爱板网WordPress - `master-donglijun`
+
 #### 2018/09/10
 * 部门例会
 * HTTPS适配第二阶段
