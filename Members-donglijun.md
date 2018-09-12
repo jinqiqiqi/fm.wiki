@@ -23,6 +23,7 @@
 * HTTPS适配第二阶段，修复bug
     * account - `user-donglijun`
     * eefocus_search - `master-donglijun`
+    * cirmall - `master-donglijun`
 * 合并阶段代码
 * `stmcu.org.cn`备案完成，预计下周一迁移
 
