@@ -19,6 +19,13 @@
 
 # Log Book
 
+#### 2018/09/12
+* HTTPS适配第二阶段，修复bug
+    * account - `user-donglijun`
+    * eefocus_search - `master-donglijun`
+* 合并阶段代码
+* `stmcu.org.cn`备案完成，预计下周一迁移
+
 #### 2018/09/11
 * HTTPS适配第二阶段，修复bug
     * 爱板网WordPress - `master-donglijun`
