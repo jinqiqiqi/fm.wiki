@@ -12,6 +12,14 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/12
+* 爱板首页侧边二维码替换
+    * 已上线，线上确认ok
+* 网站HTTPS适配
+    * 此次修改：统计(api.js)/百度站长(push.js)/底部公安备案（govicon.js）
+    * 已上线，确认ok，此次涉及：主站，文章系统，社区，cirmall，cirmall论坛，d5，Moore8，爱板
+* 硬来导出名单排序问题
+    * bug已提交，待开发修改
 #### 2018/09/11
 * 网站HTTPS适配
     * 记录sso，account，search三个站的bug
