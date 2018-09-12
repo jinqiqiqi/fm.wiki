@@ -20,8 +20,10 @@
 # Log Book
 
 #### 2018/09/11
-* HTTPS适配第二阶段
+* HTTPS适配第二阶段，修复bug
     * 爱板网WordPress - `master-donglijun`
+    * 爱板经验频道 - `experience-donglijun`
+    * account - `user-donglijun`
 
 #### 2018/09/10
 * 部门例会
