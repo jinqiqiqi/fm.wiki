@@ -12,7 +12,11 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/13
+* 请假半天
 #### 2018/09/12
+* https适配
+    * 复测sso，account，目前已经没有问题
 * 爱板首页侧边二维码替换
     * 已上线，线上确认ok
 * 网站HTTPS适配
