@@ -13,6 +13,12 @@
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
 #### 2018/09/13
+* https适配
+    * search复测，提出bug
+    * D5复测，提出bug
+* 摩尔吧bug
+    * 摩尔吧首页轮播banner尺寸bug及底部“名师精英”部分指向链接更改，已上线，确认ok
+    * 硬来导出名单排序问题，已上线，确认ok
 * 请假半天
 #### 2018/09/12
 * https适配
