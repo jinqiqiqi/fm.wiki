@@ -1,6 +1,21 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180913
+* [IADC项目页面制作](http://dev.qa.moore8.com:3000/campaign/index/iadc2018) --- 申请测试
+* 凌力尔特社区10月份banner着陆页投放
+#### 20180912
+* 爱板首页侧边二维码替换
+    * 首页及其他：通用底部更换，设置`initOptions`属性即可：`eef_qrcode.init(initOptions);`
+    * 经验频道通过后台配置即可
+* IADC项目页面制作准备
+#### 20180911
+* 关于制作edm分享会的资料准备
+* 爱板网资讯频道bug修复 --- 1. 经验频道搜素框兼容Mac；2.直播课堂样式丢失
+#### 20180910
+* 例会
+* 关于制作edm分享会的资料准备
+***
 #### 20180907
 * [TE工博会活动页面设计](http://www.eefocus.com/te_connectivity/ciif) --- 已上线
 * [NI页面](http://www.eefocus.com/activity/NiTec)制作需求 --- 已上线
