@@ -22,6 +22,9 @@
 #### 2018/09/13
 * HTTPS适配第二阶段，修复bug
     * 与非主站 - `primary-donglijun`
+    * datasheet5 - 适配数据库
+    * cirmall - 适配数据库
+    * moore8 - 适配数据库
 
 #### 2018/09/12
 * HTTPS适配第二阶段，修复bug
