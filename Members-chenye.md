@@ -12,6 +12,11 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/14
+* 爱板网SEO优化
+    * 文章详情页标题改为h1，已上线，线上确认ok
+* IADC项目页面制作
+    * PC端+移动端测试，已上线，线上确认ok
 #### 2018/09/13
 * https适配
     * search复测，提出bug
