@@ -1,6 +1,8 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180914
+* [IADC项目页面制作](http://www.moore8.com/campaign/index/iadc2018) --- 移动端制作，已上线
 #### 20180913
 * [IADC项目页面制作](http://dev.qa.moore8.com:3000/campaign/index/iadc2018) --- 申请测试
 * 凌力尔特社区10月份banner着陆页投放
