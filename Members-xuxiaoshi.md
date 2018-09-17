@@ -13,6 +13,14 @@ npm i
 ionic build
 /bin/chown -R www:www $new_release_path
 ```
+* gg因为tls termination所以https的请求里调用的还是http
+  * 入口nginx加一些header
+```
+proxy_set_header Host $host;
+proxy_set_header X-Real-IP $remote_addr;
+proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+proxy_set_header X-Forwarded-Proto https;
+```
 
 #### 2018/08/01
 * 上午请假
