@@ -13,6 +13,8 @@
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
 #### 2018/09/14
+* https适配
+    * 测试摩尔吧
 * 爱板网SEO优化
     * 文章详情页标题改为h1，已上线，线上确认ok
 * IADC项目页面制作
