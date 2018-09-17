@@ -2,8 +2,17 @@
 
 #### 2018/09/17
 * 测试环境配置摩尔吧移动版
-  * node环境
-  * ionic
+  * node环境，然后 ionic https://blog.csdn.net/wh211212/article/details/69523645
+  * gyp遇到问题的话， npm install -g node-gyp
+  * 修改脚本，添加以下内容
+```
+# mobile
+# node
+cd  $new_release_path/moore8_mobile
+npm i
+ionic build
+/bin/chown -R www:www $new_release_path
+```
 
 #### 2018/08/01
 * 上午请假
