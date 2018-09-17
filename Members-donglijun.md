@@ -19,6 +19,13 @@
 
 # Log Book
 
+#### 2018/09/14
+* HTTPS适配第二阶段，修复bug
+    * datasheet5
+    * eefocus_search
+* 爱板网简单SEO优化
+* 计算器微信小程序讨论
+
 #### 2018/09/13
 * HTTPS适配第二阶段，修复bug
     * 与非主站 - `primary-donglijun`
