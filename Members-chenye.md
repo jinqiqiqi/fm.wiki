@@ -12,6 +12,17 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/18
+* https适配
+    * 复测cirmall，D5
+    * 测试摩尔吧，提出bug
+* 爱板首页侧边二维码替换
+    * 爱板商城的替换，已上线，线上确认ok
+#### 2018/09/17
+* 摩尔吧后台系列课程-html页面“文件下载”丢失
+    * bug已经提交到git
+* 例会
+***
 #### 2018/09/14
 * https适配
     * 测试摩尔吧
