@@ -13,6 +13,13 @@ npm i
 ionic build
 /bin/chown -R www:www $new_release_path
 ```
+  * nginx要做一些改动
+```
+rewrite ^/m$ /m/ permanent;
+location ~ /m/ {
+    alias /opt/vhosts/dev.qa.moore8.com/www/moore8_mobile/www/;
+}
+```
 * gg因为tls termination所以https的请求里调用的还是http
   * 入口nginx加一些header
 ```
