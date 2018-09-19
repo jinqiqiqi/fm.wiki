@@ -12,6 +12,10 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/19
+* EDM分享会
+* https适配
+    * 摩尔吧测试，前后台，提出bug
 #### 2018/09/18
 * https适配
     * 复测cirmall，D5
