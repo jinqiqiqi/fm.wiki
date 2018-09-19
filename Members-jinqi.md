@@ -1,6 +1,23 @@
 **[>返回成员列表](Members)**
 
 
+### 2018-09-19
+* 基于docker环境部署jumpserver的Ansible程序调试（CentOS 6），遇到Docker-CE已经不支持CentOS 6问题，放弃CentOS的Docker环境，改用CentOS 7
+* 内网创建CentOS 7环境，调整部分Ansible程序来适配CentOS 7
+
+
+---
+
+### 2018-09-18
+* eeboard日志分析（页面访问量统计）
+* 基于docker环境部署jumpserver的Ansible程序调试（CentOS 6）
+
+----
+
+### 2018-09-17
+* eeboard日志分析（ip/访问量，UserAgent/访问量统计）
+* jumpserver线上环境数据备份（备用）
+
 ----
 ### 2018-09-14
 * 192.168.0.140服务器高负载问题追踪
