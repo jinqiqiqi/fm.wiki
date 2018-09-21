@@ -19,6 +19,11 @@
 
 # Log Book
 
+#### 2018/09/21
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，Bug复核
+    * 电路城
+    * 摩尔吧
+
 #### 2018/09/20
 * [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)
     * 与非社区
