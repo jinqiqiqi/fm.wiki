@@ -20,7 +20,7 @@
 # Log Book
 
 #### 2018/09/20
-* [HTTPS适配第二阶段](/issues/67)
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)
     * 与非社区
     * 与非用户中心
     * 与非文章系统
@@ -28,14 +28,14 @@
     * 爱板经验
 
 #### 2018/09/19
-* HTTPS适配第二阶段，数据库更新
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，数据库更新
     * 爱板网论坛
     * 摩尔吧
 * 跟七牛技术人员讨论CDN和存储的应用
 * ST官网托管讨论会
 
 #### 2018/09/18
-* HTTPS适配第二阶段，数据库更新
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，数据库更新
     * 与非用户中心
     * 与非文章系统
     * 与非主站
@@ -49,21 +49,21 @@
 ----
 
 #### 2018/09/14
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * datasheet5
     * eefocus_search
 * 爱板网简单SEO优化
 * 计算器微信小程序讨论
 
 #### 2018/09/13
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * 与非主站 - `primary-donglijun`
     * datasheet5 - 适配数据库
     * cirmall - 适配数据库
     * moore8 - 适配数据库
 
 #### 2018/09/12
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * account - `user-donglijun`
     * eefocus_search - `master-donglijun`
     * cirmall - `master-donglijun`
@@ -71,43 +71,43 @@
 * `stmcu.org.cn`备案完成，预计下周一迁移
 
 #### 2018/09/11
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * 爱板网WordPress - `master-donglijun`
     * 爱板经验频道 - `experience-donglijun`
     * account - `user-donglijun`
 
 #### 2018/09/10
 * 部门例会
-* HTTPS适配第二阶段
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)
     * 爱板论坛 - `eeboard-bbs-donglijun`
 
 ----
 
 #### 2018/09/07
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * cirmall - `master-donglijun`
 * 运维工作安排
 
 #### 2018/09/06
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * cirmall - `master-donglijun`
     * sso - `master-donglijun`
 * 运营平台权限设计讨论会
 
 #### 2018/09/05
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * cirmall
 * 面聊七牛云业务人员
 
 #### 2018/09/04
 * 三网合一讨论会
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * datasheet5
     * cirmall
 
 #### 2018/09/03
 * 部门例会
-* HTTPS适配第二阶段，修复bug
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，修复bug
     * datasheet5
 
 ----
@@ -130,7 +130,7 @@
 
 #### 2018/08/27
 * 部门例会
-* HTTPS适配第二阶段，待测试
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，待测试
     * 与非文章系统
     * 与非主站
     * 社区
@@ -162,7 +162,7 @@
 * 简历筛选
 * 部门例会
 * stmcu.com.cn托管项目电话会议
-* HTTPS适配第二阶段，待测试
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，待测试
     * datasheet5.com
     * account.eefocus.com
     * search.eefocus.com
