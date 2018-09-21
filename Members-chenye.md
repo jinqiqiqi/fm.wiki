@@ -12,6 +12,11 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/21
+* ST roadshow深圳场时间变更通知
+    * 线上把通知下线，确认ok
+* EDM测试
+    * 格式异常，蜜姐修改后，测试ok，已经交给运营
 #### 2018/09/20
 * 广告适配测试
     * 爱板已完成
