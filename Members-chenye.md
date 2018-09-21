@@ -13,6 +13,8 @@
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
 #### 2018/09/21
+* TE工博会活动页面设计
+    * 新增5点需求，涉及到逻辑，测试ok，已上线
 * ST roadshow深圳场时间变更通知
     * 线上把通知下线，确认ok
 * EDM测试
