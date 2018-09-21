@@ -1,6 +1,23 @@
 **[>返回成员列表](Members)**
 
 
+### 2018-09-21
+* 完成内网Jumpserver问题调试, 域名：j.eefocus.qa (192.168.0.201)
+* 完成内网Nextcloud搭建，域名：f.eefocus.qa (192.168.0.201)
+* 完成内网Docker Registry搭建, 域名：h.eefocus.qa (192.168.0.201)
+
+> 192.168.0.201同时是个域名服务器，如果把本机的dns指向201，可以省去上述hosts配置过程
+
+
+---
+
+### 2018-09-20
+* 完成内网Jumpserver安装的Ansible程序
+* 日志分析结果
+
+
+---
+
 ### 2018-09-19
 * 基于docker环境部署jumpserver的Ansible程序调试（CentOS 6），遇到Docker-CE已经不支持CentOS 6问题，放弃CentOS的Docker环境，改用CentOS 7
 * 内网创建CentOS 7环境，调整部分Ansible程序来适配CentOS 7
