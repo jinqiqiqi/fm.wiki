@@ -1,6 +1,26 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180921
+* [Digi-Key页面](http://dev.qa.moore8.com:3000/digi-key/activity)需求 --- pc端申请测试及修改
+    * 新增九宫格抽奖
+* ST roadshow深圳场时间变更通知 --- 取消变更通知
+* [TE工博会活动页面设计](http://www.eefocus.com/activity/teConnectivity/ciifdraw?from=moore8)需求更改
+    * 主要新增了用户可查询中奖信息及新用户的表单是否已填写，如未填写添加了可再次填写的入口
+    * 测试出现的主要问题：由于使用了统一的弹窗，所以在不同情况下绑定给确认按钮的不同事件，导致点击事件错位
+    * 解决：单独分离出来，每次绑定事件前先取消绑定事件
+#### 20180920
+* Digi-Key页面需求 --- 制作
+#### 20180919
+* Digi-Key页面需求 --- 准备工作
+* [制作edm分享会](https://github.com/eefocus/DevOps/wiki/%E4%BB%8E%E9%9B%B6%E5%88%B6%E4%BD%9Cedm%E9%82%AE%E4%BB%B6%EF%BC%8C%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E7%9A%84%E4%B8%80%E4%BA%9B%E8%A7%84%E5%88%99)
+#### 20180918
+* 爱板首页侧边二维码替换 --- 爱板首页、经验频道、商城
+#### 20180917
+* 例会
+* 直播活动模板优化需求更改
+* ST roadshow深圳场时间变更通知 --- 官网及社区添加cookie
+***
 #### 20180914
 * [IADC项目页面制作](http://www.moore8.com/campaign/index/iadc2018) --- 移动端制作，已上线
 #### 20180913
