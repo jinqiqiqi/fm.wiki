@@ -2,7 +2,6 @@
 
 # TODO List
 * Moore8移动端
-* 爱板商城转账支付功能
 * Moore8 & 硬来：百度编辑器产生的无效图片清理脚本
 
 # Log Book
