@@ -1,6 +1,9 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20180925
+* Digi-Key页面需求 --- 移动端制作及测试修改
+***
 #### 20180921
 * [Digi-Key页面](http://dev.qa.moore8.com:3000/digi-key/activity)需求 --- pc端申请测试及修改
     * 新增九宫格抽奖
