@@ -18,9 +18,6 @@
     * [季星宇](Members-jixingyu)
     * [殷管中](Members-guanzhong)
     * [朱澍东](Members-zhushudong)
-* 实习生
-    * [刘雷](Members-liulei)
-    * [齐雪媛](Members-xueyuan)
 * QA
     * [陈烨](Members-chenye)
     * [张佳惠](Members-zhangjiahui)
