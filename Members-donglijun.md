@@ -19,6 +19,12 @@
 
 # Log Book
 
+#### 2018/09/25
+* [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)
+    * 爱板网商城
+
+----
+
 #### 2018/09/21
 * [HTTPS适配第二阶段](/eefocus/DevOps/issues/67)，Bug复核
     * 电路城
