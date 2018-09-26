@@ -12,6 +12,14 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/26
+* 广告适配
+    * 测试上周剩余网站，全部ok，待上线
+* ST Roadshow项目后续
+    * 线上修改报名提示语，确认ok
+#### 2018/09/25
+* 请假
+***
 #### 2018/09/21
 * IADC页面改动 需求
     * 文案修改，已上线，确认ok
