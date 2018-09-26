@@ -31,6 +31,10 @@ yum -y install libicu-devel
 # configure: error: C++ preprocessor "/lib/cpp" fails sanity check
 yum install glibc-headers gcc-c++
 
+# configure: error: mcrypt.h not found. Please reinstall libmcrypt.
+yum install -y epel-release
+yum install -y libmcrypt-devel
+
 # 其他
 # memcached扩展相关
 yum install libmemcached-devel
