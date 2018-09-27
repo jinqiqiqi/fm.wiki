@@ -12,6 +12,11 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/09/27
+* 广告适配，各站上线
+* 摩尔吧ADI edm
+    * 测试了5版，已经交给运营投入使用
+* 请假1.5h
 #### 2018/09/26
 * 广告适配
     * 测试上周剩余网站，全部ok，待上线
