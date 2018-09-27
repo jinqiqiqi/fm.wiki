@@ -7,7 +7,7 @@
 
 yum install ncurses-libs-5.7-4.20090207.el6.i686.rpm  
 
-tar xf 91modelsimae_linux.tar  
+tar xf 91_modelsim_ae_linux.tar  
 
 cd modelsim_ae  
 
@@ -21,7 +21,7 @@ cd modelsim_ae
 
 将ModelSim65KeyGen.rar解压将MentorKG.exe复制到windows下安装的目录中,双击运行生成的LICENSE.TXT 复制到LINUX下相对应的目录/usr/local/altera9.1/modelsim_ae/  
 
-导出路径 export LMLICENSEFILE=/usr/local/altera9.1/modelsim_ae/LICENSE.TXT  
+导出路径 export LM_LICENSE_FILE=/usr/local/altera9.1/modelsim_ae/LICENSE.TXT  
 
 export PATH=$PATH:/usr/local/altera9.1/modelsim_ae/linux  
 
