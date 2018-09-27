@@ -16,7 +16,7 @@
 * Digi-Key页面需求 --- 制作
 #### 20180919
 * Digi-Key页面需求 --- 准备工作
-* [制作edm分享会](https://github.com/eefocus/DevOps/wiki/%E4%BB%8E%E9%9B%B6%E5%88%B6%E4%BD%9Cedm%E9%82%AE%E4%BB%B6%EF%BC%8C%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E7%9A%84%E4%B8%80%E4%BA%9B%E8%A7%84%E5%88%99)
+* 制作edm分享会[从零制作edm邮件，需要了解的一些规则](https://github.com/eefocus/DevOps/wiki/%E4%BB%8E%E9%9B%B6%E5%88%B6%E4%BD%9Cedm%E9%82%AE%E4%BB%B6%EF%BC%8C%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E7%9A%84%E4%B8%80%E4%BA%9B%E8%A7%84%E5%88%99)
 #### 20180918
 * 爱板首页侧边二维码替换 --- 爱板首页、经验频道、商城
 #### 20180917
