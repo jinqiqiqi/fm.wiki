@@ -2,6 +2,10 @@
 
 #### 2018/09/29
 * cndzz线上bug修改
+* 主站和文章系统后台广告修改[备注](https://github.com/eefocus/DevOps/issues/62)  【线上全部修改完】
+  * 目前有一个org.openx.SWFObject的错误，不知道有什么作用，已注释
+* st会议+三网合一技术评审会议
+* st回顾模板bug修改  【测试完成】
 
 
 #### 2018/09/28
