@@ -1,5 +1,8 @@
 **[>返回成员列表](Members)**
 
+#### 2018/09/30
+* 计划学习webpack的准备工作
+
 #### 2018/09/29
 * cndzz线上bug修改
 * 主站和文章系统后台广告修改[备注](https://github.com/eefocus/DevOps/issues/62)  【线上全部修改完】
