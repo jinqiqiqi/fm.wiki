@@ -1,14 +1,13 @@
 **[>返回成员列表](Members)**
 
 #### 2018/09/29
-
+* cndzz线上bug修改
 
 
 #### 2018/09/28
 * st回顾新模板添加  【提交测试】
 * 社区广告、cirmallbbs/爱板bbs
   * 主要nxp和microchip社区需要在后台一个个修改[备注](https://github.com/eefocus/DevOps/issues/62)
-* cndzz线上bug修改
 * 三网合并会议  【一下午】
 
 #### 2018/09/27
