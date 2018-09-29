@@ -21,6 +21,11 @@
 
 #### 2018/09/29
 * 沟通st社区百度改版申请问题
+* 开源所见即所得编辑器
+    * [TinyMCE](https://www.tiny.cloud)
+    * [CKEditor](https://ckeditor.com/ckeditor-5/)
+    * [StackEdit](https://stackedit.io/) - Markdown
+    * [editor.md](https://github.com/pandao/editor.md) - Markdown
 
 #### 2018/09/28
 * ST网站托管
