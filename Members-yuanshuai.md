@@ -1,6 +1,11 @@
 **[< 返回成员列表](Members)**
 
 #### 2018/09/28
+* 上线old-cndzz
+* 测试抓取url
+* 测试docker-compose ansible
+
+#### 2018/09/28
 * 测试certbot manual模式下调用钩子修改dnspod _acme-challenge 值，限定数量为2时，先删除再添加，其他数量时直接添加
 * certbot 查找参数解决记录ip时交互问题
 * 将七牛操作融入脚本中，限定上传名称，避免误删除
