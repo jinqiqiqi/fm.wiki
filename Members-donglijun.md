@@ -21,6 +21,8 @@
 
 #### 2018/09/30
 * 新项目开发规范
+    * [数据库设计规范](/eefocus/DevOps/wiki/Language-Reference#mysql)
+* 安排假期值班
 
 #### 2018/09/29
 * 沟通st社区百度改版申请问题
