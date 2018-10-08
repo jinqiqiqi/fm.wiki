@@ -1,4 +1,38 @@
 **[>返回成员列表](Members)**
+### 2018-09-30
+* 搭建并启用openldap web工具phpLdapAdmin, 域名：ldap.eefocus.qa (192.168.0.201)
+* 尝试Jumpserver的OpenLDAP登录，进行中...
+* 所有配置相关的Ansible代码已经上传到 http://git.eefocus.qa/eefocus/playbooks 
+
+
+----
+
+### 2018-09-29
+* Confluence wiki服务搭建，域名：wiki.eefocus.qa(192.168.0.201)
+* 调试并完成Confluence使用OpenLdap账号登录功能
+
+
+----
+
+### 2018-09-28
+* 调试并完成Nextcloud使用openldap账号登录功能
+* 调试并完成Gitlab使用OpenLdap账号登录功能
+* 尝试调试并使用OpenLDAP账号登录Jumpserver服务，但是尚未成功（配置反馈已经成功，但是登录貌似没有默认开启，待查）
+
+
+----
+
+
+### 2018-09-27
+* openldap账号管理研究
+* 完成内网gitlab搭建, 域名：git.eefocus.qa (192.168.0.201)
+
+----
+
+### 2018-09-26
+* 完成openldap服务搭建
+
+----
 
 ### 2018-09-25
 * 完成内网gitlab搭建, 域名：git.eefocus.qa (192.168.0.201)
