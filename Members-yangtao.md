@@ -1,6 +1,11 @@
 **[>返回成员列表](Members)**
 
 # Log Book
+#### 20181008
+* 例会
+* Cirmall D5广告适配问题 --- 提交测试，已完成
+* 教师大会页面制作及Banner --- PC端制作
+***
 #### 20180930
 * Cirmall D5广告适配问题
     * 修改文件：`H:\github\datasheet5\Modules\d5\templates\service_ad.html`，增加移动端适配
