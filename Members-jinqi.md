@@ -1,4 +1,15 @@
 **[>返回成员列表](Members)**
+
+### 2018-10-08
+* Jumpserver ldap登录尝试（未成功）
+* Jumpserver内网数据整理
+    - 整理机器（已经完成）
+    - 查找密码（待验证）
+
+
+----
+
+
 ### 2018-09-30
 * 搭建并启用openldap web工具phpLdapAdmin, 域名：ldap.eefocus.qa (192.168.0.201)
 * 尝试Jumpserver的OpenLDAP登录，进行中...
