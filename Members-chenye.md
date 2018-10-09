@@ -12,6 +12,16 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/10/09
+* Cirmall D5广告适配问题
+    * 上线测试，确认ok
+#### 2018/10/08
+* Cirmall D5广告适配问题
+    * PC+移动端测试，确认ok，待上线
+* https适配
+    * 复测cirmall，摩尔吧
+* 例会
+***
 #### 2018/09/30
 * ST Roadshow回顾展示页面
     * 测试环境确认OK
