@@ -19,6 +19,13 @@
 
 # Log Book
 
+#### 2018/10/08
+* 电子硬件助手小程序讨论
+* 部门例会
+* 三网合一CMS功能讨论
+
+----
+
 #### 2018/09/30
 * 新项目开发规范
     * [数据库设计规范](/eefocus/DevOps/wiki/Language-Reference#mysql)
