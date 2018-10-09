@@ -1,8 +1,8 @@
 Repository | Branch | Site | Alive | Memo
 --- | --- | --- | --- | ---
-basic-services | [master](/eefocus/basic-services/tree/master) | 新基础服务集合 | Y | 基于Egg.js
+basic-services | [master](/eefocus/basic-services/tree/master) | 基础服务集合（新） | Y | 基于Egg.js
 wx-ee-assistant | [master](/eefocus/wx-ee-assistant/tree/master) | 电子硬件助手 | Y | 微信小程序
-operation-platform | [master](/eefocus/operation-platform/tree/master) | 新运营平台 | Y | 基于Egg.js
+operation-platform | [master](/eefocus/operation-platform/tree/master) | 运营平台（新） | Y | 基于Egg.js
 eefcdn-com | [master](/eefocus/eefcdn-com/tree/master) | 与非静态资源 | Y | 
 wx-eefocus-express | [master](/eefocus/wx-eefocus-express/tree/master) | 与非快报 | Y | 看与非新闻的微信小程序
 oe | [master](/eefocus/oe/tree/master) | 摩尔吧 | Y | 
@@ -20,7 +20,7 @@ cndzz | [master](/eefocus/cndzz/tree/master) | 电路城 | Y | 基于Node.js的E
  \- | [bbs](/eefocus/cndzz/tree/bbs) | 电路城论坛 | Y | 基于Discuz
  \- | [old-cndzz](/eefocus/cndzz/old-cndzz) | 电子电路网 | Y | 电路城项目的前身，仍在运行
 eehub | [eehub2](/eefocus/eehub/tree/eehub2) | 电子信息港 | | 基于Node.js
- \- | [eehub3](/eefocus/eehub/tree/eehub3)| 三网合一 | Y | 基于egg.js
+ \- | [eehub3](/eefocus/eehub/tree/eehub3)| 三网合一 | Y | 基于Egg.js
 openhw | [master](/eefocus/openhw/tree/master) | 开源硬件社区 | Y | 基于CI框架
 DevOps | [master](/eefocus/DevOps/tree/master) | 一些运维脚本 | Y | 
  \- | [dev-env-based-on-docker](/eefocus/DevOps/tree/dev-env-based-on-docker) | 基于Docker的开发测试环境方案 | Y | 
