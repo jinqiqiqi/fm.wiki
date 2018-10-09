@@ -1,11 +1,22 @@
 **[>返回成员列表](Members)**
 
+### 2018-10-09
+* Jumpserver terminal 问题排查
+    - 重新注册terminal(已经完成)
+* Gitlab runner完成ansible部署程序
+* 升级Gitlab到11.3.4
+* 取消Jira的Ansible部署方案（涉及版权）
+
+_明天整理已经完成服务部分的文档整理；启动docker部署研究_
+
+----
+
+
 ### 2018-10-08
 * Jumpserver ldap登录尝试（未成功）
 * Jumpserver内网数据整理
     - 整理机器（已经完成）
     - 查找密码（待验证）
-
 
 ----
 
