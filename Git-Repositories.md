@@ -1,7 +1,8 @@
 Repository | Branch | Site | Alive | Memo
 --- | --- | --- | --- | ---
+basic-services | [master](/eefocus/basic-services/tree/master) | 新基础服务集合 | Y | 基于Egg.js
 wx-ee-assistant | [master](/eefocus/wx-ee-assistant/tree/master) | 电子硬件助手 | Y | 微信小程序
-operation-platform | [master](/eefocus/operation-platform/tree/master) | 新运营平台 | Y | 
+operation-platform | [master](/eefocus/operation-platform/tree/master) | 新运营平台 | Y | 基于Egg.js
 eefcdn-com | [master](/eefocus/eefcdn-com/tree/master) | 与非静态资源 | Y | 
 wx-eefocus-express | [master](/eefocus/wx-eefocus-express/tree/master) | 与非快报 | Y | 看与非新闻的微信小程序
 oe | [master](/eefocus/oe/tree/master) | 摩尔吧 | Y | 
@@ -18,6 +19,8 @@ openx | [master](/eefocus/openx/tree/master) | 广告系统 | Y | 基于OpenX，
 cndzz | [master](/eefocus/cndzz/tree/master) | 电路城 | Y | 基于Node.js的Express框架
  \- | [bbs](/eefocus/cndzz/tree/bbs) | 电路城论坛 | Y | 基于Discuz
  \- | [old-cndzz](/eefocus/cndzz/old-cndzz) | 电子电路网 | Y | 电路城项目的前身，仍在运行
+eehub | [eehub2](/eefocus/eehub/tree/eehub2) | 电子信息港 | | 基于Node.js
+ \- | [eehub3](/eefocus/eehub/tree/eehub3)| 三网合一 | Y | 基于egg.js
 openhw | [master](/eefocus/openhw/tree/master) | 开源硬件社区 | Y | 基于CI框架
 DevOps | [master](/eefocus/DevOps/tree/master) | 一些运维脚本 | Y | 
  \- | [dev-env-based-on-docker](/eefocus/DevOps/tree/dev-env-based-on-docker) | 基于Docker的开发测试环境方案 | Y | 
@@ -30,8 +33,6 @@ sendy-eefocus-com | [master](/eefocus/sendy-eefocus-com/tree/master) | EDM发邮
 datasheet5 | [master](/eefocus/datasheet5/tree/master) | 集成电路查询网 | Y | 基于Xoops框架
 news_scraper | [master](/eefocus/news_scraper/tree/master) | 新闻抓取？ | | 基于CI框架
 stepfpga | [master](/eefocus/stepfpga/tree/master) | 小脚丫开发板 | Y | 
-eehub | [eehub2](/eefocus/eehub/tree/eehub2) | 电子信息港 | | 基于Node.js
- \- | [eehub3](/eefocus/eehub/tree/eehub3)| 三网合一 | Y | 基于egg.js
 ecbcamp | [master](/eefocus/ecbcamp/tree/master) | | | 
  \- | [ecbc-cms](/eefocus/ecbcamp/tree/master) | | | 基于WordPress
 tag | [master](/eefocus/tag/tree/master) | 标签系统 | | 基于CI框架，基于标签做内容推荐
