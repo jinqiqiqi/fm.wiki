@@ -2,7 +2,7 @@
 
 #### 2018/10/9
 * 主站/文章移动端ios兼容性问题，主要麻烦是ios调试不方便，以及测试机匮乏导致问题在线上才会暴露出来 【已上线】
-* 处理moore8后台个别js问题[#190](https://github.com/eefocus/DevOps/issues/190) 【】
+* 处理moore8后台个别js问题[#190](https://github.com/eefocus/DevOps/issues/190) 【已处理】
 
 
 #### 2018/10/8
