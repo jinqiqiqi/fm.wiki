@@ -12,7 +12,15 @@
 * [主站资料下载-移动端](https://github.com/eefocus/deploy/issues/2016)
 * [爱板商城微信支付](https://github.com/eefocus/eeboard/issues/775)
 ***
+#### 2018/10/10
+* SEO分享会
+* https适配
+    * 主站，文章，前后台测试，bug已经提交
 #### 2018/10/09
+* https适配
+    * 初步测试主站
+* 教师大会，页面制作及Banner
+    * PC+移动端测试，待运营提供剩余资料
 * Cirmall D5广告适配问题
     * 上线测试，确认ok
 #### 2018/10/08
