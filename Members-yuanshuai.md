@@ -2,7 +2,7 @@
 
 #### 2018/10/10
 * 桌面支持工作
-* ansible playbook 更改yum 安装 epel、nagios-plugin 以及 nrpe
+* 测试ansible playbook roles 更改yum 安装 epel、nagios-plugin 以及 nrpe
 * 准备测试zabbix 4.0 trapper
 
 #### 2018/10/09
