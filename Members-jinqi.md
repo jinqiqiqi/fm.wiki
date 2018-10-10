@@ -1,11 +1,26 @@
 **[>返回成员列表](Members)**
 
+### 2018-10-10
+* GitLab Shared Runner创建
+* 已经完成搭建服务的文档整理，详见[这里](工具配置)
+  - [GitLab](工具配置/GitLab)
+  - [GitLab-CI](工具配置/GitLabCi)
+  - [Docker Registry](工具配置/Docker-Registry)
+  - [Jumpserver](工具配置/Jumpserver)
+  - [Ansible](工具配置/Ansible)
+  - [NextCloud](工具配置/NextCloud)
+  - [OpenLDAP](工具配置/OpenLDAP)
+  - [wiki](工具配置/wiki)
+* 由于Jumpserver coco不能自动推送服务器用户账号，所以会改用Ansible方式对服务器进行账号推送（进行中）
+_明天继续整理未完成部分文档；完成Ansible管理服务器账号功能代码；熟悉dockerize__
+----
+
 ### 2018-10-09
 * Jumpserver terminal 问题排查
     - 重新注册terminal(已经完成)
 * Gitlab runner完成ansible部署程序
 * 升级Gitlab到11.3.4
-* 取消Jira的Ansible部署方案（涉及版权）
+* ~~取消Jira的Ansible部署方案（涉及版权）~~
 
 _明天整理已经完成服务部分的文档整理；启动docker部署研究_
 
@@ -24,7 +39,7 @@ _明天整理已经完成服务部分的文档整理；启动docker部署研究_
 ### 2018-09-30
 * 搭建并启用openldap web工具phpLdapAdmin, 域名：ldap.eefocus.qa (192.168.0.201)
 * 尝试Jumpserver的OpenLDAP登录，进行中...
-* 所有配置相关的Ansible代码已经上传到 http://git.eefocus.qa/eefocus/playbooks 
+* 所有配置相关的Ansible代码已经上传到 http://git.eefocus.qa/eefocus/playbooks
 
 
 ----
@@ -190,7 +205,7 @@ _明天整理已经完成服务部分的文档整理；启动docker部署研究_
     * 发现：
         * vmstat 结果发现cs与in值偏高，暂时没有深入追查引起偏高的具体原因
         * netstat 统计发现TIME_WAIT状态的连接明显高于其他状态连接
-        
+
 
 ------------
 
