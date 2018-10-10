@@ -1,6 +1,11 @@
 **[< 返回成员列表](Members)**
 
-#### 2018/10/08
+#### 2018/10/10
+* 桌面支持工作
+* ansible playbook 更改yum 安装 epel、nagios-plugin 以及 nrpe
+* 准备测试zabbix 4.0 trapper
+
+#### 2018/10/09
 * 测试中 certbot 使用dns验证时出现一次验证失败
   * 解决方式 让钩子脚本等待5秒，目前测试 dnspod txt值生效时间为秒级，不确认是否有更长时间生效的可能
 * 脚本添加子域名支持
