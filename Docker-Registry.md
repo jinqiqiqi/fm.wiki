@@ -1,7 +1,7 @@
 ### Docker Registry服务
 
 ##### 服务相关信息
-- 域名[<sup>[1]</sup>](#1)：http://h.eefocus.qa/ (**暂定**)[<sup>[2]</sup>](#2)
+- 域名[<sup>[1]</sup>](#1)：`http://h.eefocus.qa/` (**暂定**)[<sup>[2]</sup>](#2)
 - 登录方式： docker login h.eefocus.qa
 - 登录账号: `ek`
 - 登录密码: `ek`

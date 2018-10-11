@@ -7,12 +7,12 @@
 
 ##### 客户端程序
 - Desktop Clients
-  - [Windows](https://download.nextcloud.com/desktop/releases/Windows/Nextcloud-2.3.3.1-setup.exe)
-  - [MacOS](https://download.nextcloud.com/desktop/releases/Mac/Installer/Nextcloud-2.3.3.84.pkg)
-  - [Linux](https://download.nextcloud.com/desktop/releases/Linux/Nextcloud-2.3.3-x86_64.AppImage)
+  - [Windows 🔗](https://download.nextcloud.com/desktop/releases/Windows/Nextcloud-2.3.3.1-setup.exe)
+  - [MacOS 🔗](https://download.nextcloud.com/desktop/releases/Mac/Installer/Nextcloud-2.3.3.84.pkg)
+  - [Linux 🔗](https://download.nextcloud.com/desktop/releases/Linux/Nextcloud-2.3.3-x86_64.AppImage)
 - Mobile Clients
-  - [Android](https://f-droid.org/packages/com.nextcloud.client/)
-  - [iOS](https://itunes.apple.com/us/app/nextcloud/id1125420102?mt=8)
+  - [Android 🔗](https://f-droid.org/packages/com.nextcloud.client/)
+  - [iOS 🔗](https://itunes.apple.com/us/app/nextcloud/id1125420102?mt=8)
 
 ----
     本服务目前以Docker方式运行在内网`192.68.0.201`上。
