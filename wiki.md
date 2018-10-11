@@ -1,4 +1,3 @@
-
 #### 使用GitHub/GitLab系统自带的wiki。
 ##### Wiki本地编辑方案：
 鉴于GitHub/GitLab的wiki可以通过git的方式拉到本地，所以可以在本地完成编辑后再用git推到服务器的方式，来提高wiki编写效率。[^1]
@@ -20,6 +19,7 @@ cd <wiki repository>
 ```
 gollum --adapter rugged
 ```
+> 添加对中文的支持
 
 #### ~~尝试过使用Confluence，但是因为版权问题，已经放弃对破解版的使用。~~
 
