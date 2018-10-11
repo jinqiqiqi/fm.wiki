@@ -1,6 +1,6 @@
 [工具配置](工具配置) ▶ [GitLabCi](GitLabCi)
 
-### GitLab Runner 服务
+### GitLab CI/CD 服务
 
 ##### 服务相关信息
 - 服务用于结合[GitLab](GitLab)系统的CI功能，对项目完成自动化构建、测试发布等处理。详细请参考
