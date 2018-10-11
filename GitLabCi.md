@@ -1,3 +1,5 @@
+[工具配置](工具配置) ▶ [GitLabCi](GitLabCi)
+
 ### GitLab Runner 服务
 
 ##### 服务相关信息

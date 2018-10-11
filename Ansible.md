@@ -1,3 +1,5 @@
+[工具配置](工具配置) ▶ [Ansible](Ansible)
+
 ### Ansible工具
 
 ##### 工具介绍
