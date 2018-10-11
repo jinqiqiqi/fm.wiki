@@ -1,7 +1,7 @@
 ### Jumpserver服务
 
 ##### 服务相关信息
-- 域名[<sup>[1]</sup>](#1)：http://j.eefocus.qa/ (**暂定**)[<sup>[2]</sup>](#2)
+- 域名[<sup>[1]</sup>](#1)：`http://j.eefocus.qa/` (**暂定**)[<sup>[2]</sup>](#2)
 - 管理账号: `admin`
 - 账号密码: `jumpserveradmin`
 

@@ -10,7 +10,7 @@
 
 如果通过上述方式登录出现如下问题：
 
-> Error response from daemon: Get https://h.eefocus.qa/v2/: `x509`: certificate signed by unknown authority
+> Error response from daemon: Get `https://h.eefocus.qa/v2/: x509`: certificate signed by unknown authority
 
 方法一（`实测有效`）：
   1. 从[这里](http://f.eefocus.qa/s/K9WY6XerPAoQXfc)下载证书
