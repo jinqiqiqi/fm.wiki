@@ -1,7 +1,7 @@
 ### GitLab服务
 
 ##### 服务相关信息
-- 域名[<sup>1</sup>](#1)：http://git.eefocus.qa/ (**暂定**)[<sup>2</sup>](#2)
+- 域名[<sup>[1]</sup>](#1)：http://git.eefocus.qa/ (**暂定**)[<sup>[2]</sup>](#2)
 - 管理账号: `root`
 - 账号密码: `rootpassword`
 
