@@ -3,14 +3,14 @@
 ### 2018-10-10
 * GitLab Shared Runner创建
 * 已经完成搭建服务的文档整理，详见[这里](工具配置)
-  - [GitLab](工具配置/GitLab)
-  - [GitLab-CI](工具配置/GitLabCi)
-  - [Docker Registry](工具配置/Docker-Registry)
-  - [Jumpserver](工具配置/Jumpserver)
-  - [Ansible](工具配置/Ansible)
-  - [NextCloud](工具配置/NextCloud)
-  - [OpenLDAP](工具配置/OpenLDAP)
-  - [wiki](工具配置/wiki)
+  - [GitLab](GitLab)
+  - [GitLab-CI](GitLabCi)
+  - [Docker Registry](Docker-Registry)
+  - [Jumpserver](Jumpserver)
+  - [Ansible](Ansible)
+  - [NextCloud](NextCloud)
+  - [OpenLDAP](OpenLDAP)
+  - [wiki](wiki)
 * 由于Jumpserver coco不能自动推送服务器用户账号，所以会改用Ansible方式对服务器进行账号推送（进行中）
 _明天继续整理未完成部分文档；完成Ansible管理服务器账号功能代码；熟悉dockerize__
 ----
